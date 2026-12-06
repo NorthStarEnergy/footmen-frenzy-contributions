@@ -1,0 +1,398 @@
+Complete numeric object-field ledger, grouped by changed rank. Base and skin layers are kept separate.
+
+• Cold Strike [C049] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Cold Strike [C049] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Cold Strike [C049] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Death Coil [C050] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Death Coil [C050] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Death Coil [C050] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Death Coil [C050] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Healing Wave [C051] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Healing Wave [C051] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Healing Wave [C051] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Healing Wave [C051] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Endurance Aura [C052] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Endurance Aura [C052] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Endurance Aura [C052] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Endurance Aura [C052] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Command Aura [C053] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Command Aura [C053] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Command Aura [C053] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Command Aura [C053] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Trueshot Aura [C054] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Trueshot Aura [C054] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Trueshot Aura [C054] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Trueshot Aura [C054] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Unholy Aura [C055] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Unholy Aura [C055] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Unholy Aura [C055] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Unholy Aura [C055] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Devotion Aura [C056] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Devotion Aura [C056] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Devotion Aura [C056] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Devotion Aura [C056] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Tichmeh Armorz Aura [C057] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Tichmeh Armorz Aura [C057] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Tichmeh Armorz Aura [C057] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Shadow Strike [C058] — Gold Cost [igol], Base, from — to 275. war3map.w3t.
+• Shadow Strike [C058] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Shadow Strike [C058] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Shadow Strike [C058] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Devour Magic [C059] — Gold Cost [igol], Base, from — to 250. war3map.w3t.
+• Devour Magic [C059] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Devour Magic [C059] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Devour Magic [C059] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Serpent Ward [C060] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Serpent Ward [C060] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Serpent Ward [C060] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Serpent Ward [C060] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Summon Bear [C061] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Summon Bear [C061] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Summon Bear [C061] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Summon Bear [C061] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Summon Quilbeast [C062] — Gold Cost [igol], Base, from — to 250. war3map.w3t.
+• Summon Quilbeast [C062] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Summon Quilbeast [C062] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Summon Quilbeast [C062] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Summon Hawk [C063] — Gold Cost [igol], Base, from — to 225. war3map.w3t.
+• Summon Hawk [C063] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Summon Hawk [C063] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Summon Hawk [C063] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Carrion Beetles [C064] — Gold Cost [igol], Base, from — to 275. war3map.w3t.
+• Carrion Beetles [C064] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Carrion Beetles [C064] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Carrion Beetles [C064] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Feral Spirit [C065] — Gold Cost [igol], Base, from — to 275. war3map.w3t.
+• Feral Spirit [C065] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Feral Spirit [C065] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Feral Spirit [C065] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Force Of Nature [C066] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Force Of Nature [C066] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Force Of Nature [C066] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Force Of Nature [C066] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Summon Clockwerks [C067] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Summon Clockwerks [C067] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Summon Clockwerks [C067] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Summon Clockwerks [C067] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Feedback [C068] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Feedback [C068] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Feedback [C068] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Feedback [C068] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Critical Strike [C069] — Gold Cost [igol], Base, from — to 375. war3map.w3t.
+• Critical Strike [C069] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Critical Strike [C069] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Critical Strike [C069] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Spell Shield [C070] — Gold Cost [igol], Base, from — to 375. war3map.w3t.
+• Spell Shield [C070] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Spell Shield [C070] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Spell Shield [C070] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Spell Resistance [C071] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Spell Resistance [C071] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Spell Resistance [C071] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Spell Resistance [C071] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Slow Poison [C072] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Slow Poison [C072] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Slow Poison [C072] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Slow Poison [C072] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Ring of J33Bus [I002] — Gold Cost [igol], Base, from 30000 to 50000. war3map.w3t.
+• Overdrive [I01E] — Gold Cost [igol], Base, from 2000 to —. war3map.w3t.
+• Overdrive [I01E] — Stock Replenish Interval [istr], Base, from 1200 to —. war3map.w3t.
+• Overdrive [I01E] — Button Position (X) [ubpx], Base, from 2 to —. war3mapskin.w3t.
+• Overdrive [I01E] — Button Position (Y) [ubpy], Base, from 1 to —. war3mapskin.w3t.
+• I02V [I02V] — Gold Cost [igol], Base, from — to 750. war3map.w3t.
+• I02V [I02V] — Max Stacks [ista], Base, from — to 2. war3map.w3t.
+• I02V [I02V] — Number of Charges [iuse], Base, from — to 1. war3map.w3t.
+• Scroll of Global Silence [IGs1] — Gold Cost [igol], Base, from — to 6000. war3map.w3t.
+• Scroll of Global Silence [IGs1] — Lumber Cost [ilum], Base, from — to 0. war3map.w3t.
+• Scroll of Global Silence [IGs1] — Perishable [iper], Base, from — to 1. war3map.w3t.
+• Scroll of Global Silence [IGs1] — Include As Random Choice [iprn], Base, from — to 1. war3map.w3t.
+• Scroll of Global Silence [IGs1] — Stock Start Delay [isst], Base, from — to 1. war3map.w3t.
+• Scroll of Global Silence [IGs1] — Stock Maximum [isto], Base, from — to 1. war3map.w3t.
+• Scroll of Global Silence [IGs1] — Stock Replenish Interval [istr], Base, from — to 99999. war3map.w3t.
+• Scroll of Global Silence [IGs1] — Actively Used [iusa], Base, from — to 1. war3map.w3t.
+• Scroll of Global Silence [IGs1] — Number of Charges [iuse], Base, from — to 1. war3map.w3t.
+• CHIMERA [V073] — Gold Cost [igol], Base, from — to 750. war3map.w3t.
+• CHIMERA [V073] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• CHIMERA [V073] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• CHIMERA [V073] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Transmute [V074] — Gold Cost [igol], Base, from — to 700. war3map.w3t.
+• Transmute [V074] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Transmute [V074] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Transmute [V074] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Death And Decay [V075] — Gold Cost [igol], Base, from — to 700. war3map.w3t.
+• Death And Decay [V075] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Death And Decay [V075] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Death And Decay [V075] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Transmute [V076] — Gold Cost [igol], Base, from — to 700. war3map.w3t.
+• Transmute [V076] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Transmute [V076] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Transmute [V076] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Inferno [V077] — Gold Cost [igol], Base, from — to 750. war3map.w3t.
+• Inferno [V077] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Inferno [V077] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Inferno [V077] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Resurrection [V078] — Gold Cost [igol], Base, from — to 650. war3map.w3t.
+• Resurrection [V078] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Resurrection [V078] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Resurrection [V078] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Tranquility [V079] — Gold Cost [igol], Base, from — to 650. war3map.w3t.
+• Tranquility [V079] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Tranquility [V079] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Tranquility [V079] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Camato Yannon [V080] — Gold Cost [igol], Base, from — to 800. war3map.w3t.
+• Camato Yannon [V080] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Camato Yannon [V080] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Camato Yannon [V080] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Torrential Tribute [V081] — Gold Cost [igol], Base, from — to 800. war3map.w3t.
+• Torrential Tribute [V081] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Torrential Tribute [V081] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Torrential Tribute [V081] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Call of the Gods [V082] — Gold Cost [igol], Base, from — to 800. war3map.w3t.
+• Call of the Gods [V082] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Call of the Gods [V082] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Call of the Gods [V082] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Monsoon [V083] — Gold Cost [igol], Base, from — to 850. war3map.w3t.
+• Monsoon [V083] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Monsoon [V083] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Monsoon [V083] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Avatar [V084] — Gold Cost [igol], Base, from — to 650. war3map.w3t.
+• Avatar [V084] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Avatar [V084] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Avatar [V084] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Doom [V085] — Gold Cost [igol], Base, from — to 650. war3map.w3t.
+• Doom [V085] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Doom [V085] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Doom [V085] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Animate Dead [V086] — Gold Cost [igol], Base, from — to 700. war3map.w3t.
+• Animate Dead [V086] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Animate Dead [V086] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Animate Dead [V086] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Absinthe [V087] — Gold Cost [igol], Base, from — to 800. war3map.w3t.
+• Absinthe [V087] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Absinthe [V087] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Absinthe [V087] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Stampede [V088] — Gold Cost [igol], Base, from — to 750. war3map.w3t.
+• Stampede [V088] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Stampede [V088] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Stampede [V088] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• No Pool/No Share [V089] — Gold Cost [igol], Base, from — to 800. war3map.w3t.
+• No Pool/No Share [V089] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• No Pool/No Share [V089] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• No Pool/No Share [V089] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Starfall [V090] — Gold Cost [igol], Base, from — to 800. war3map.w3t.
+• Starfall [V090] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Starfall [V090] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Starfall [V090] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Big Bad Voodoo [V091] — Gold Cost [igol], Base, from — to 700. war3map.w3t.
+• Big Bad Voodoo [V091] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Big Bad Voodoo [V091] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Big Bad Voodoo [V091] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Phoenix [V092] — Gold Cost [igol], Base, from — to 750. war3map.w3t.
+• Phoenix [V092] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Phoenix [V092] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Phoenix [V092] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Summon Druids [V093] — Gold Cost [igol], Base, from — to 750. war3map.w3t.
+• Summon Druids [V093] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Summon Druids [V093] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Summon Druids [V093] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Locust Swarm [V094] — Gold Cost [igol], Base, from — to 700. war3map.w3t.
+• Locust Swarm [V094] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Locust Swarm [V094] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Locust Swarm [V094] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Serpent Ward [V095] — Gold Cost [igol], Base, from — to 750. war3map.w3t.
+• Serpent Ward [V095] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Serpent Ward [V095] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Serpent Ward [V095] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Reincarnation [V096] — Gold Cost [igol], Base, from — to 850. war3map.w3t.
+• Reincarnation [V096] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Reincarnation [V096] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Reincarnation [V096] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Silence [X025] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Silence [X025] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Silence [X025] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Silence [X025] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Hex [X026] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Hex [X026] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Hex [X026] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Hex [X026] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Drunken Haze [X027] — Gold Cost [igol], Base, from — to 275. war3map.w3t.
+• Drunken Haze [X027] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Drunken Haze [X027] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Drunken Haze [X027] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Frost Armor [X028] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Frost Armor [X028] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Frost Armor [X028] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Frost Armor [X028] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Thunder Clap [X029] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Thunder Clap [X029] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Thunder Clap [X029] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Thunder Clap [X029] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Howl of Terror [X030] — Gold Cost [igol], Base, from — to 250. war3map.w3t.
+• Howl of Terror [X030] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Howl of Terror [X030] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Howl of Terror [X030] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Death Ward [X031] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Death Ward [X031] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Death Ward [X031] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Death Ward [X031] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Blink [X032] — Gold Cost [igol], Base, from — to 250. war3map.w3t.
+• Blink [X032] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Blink [X032] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Blink [X032] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Banish [X033] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Banish [X033] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Banish [X033] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Banish [X033] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Healing Spray [X034] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Healing Spray [X034] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Healing Spray [X034] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Healing Spray [X034] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Divine Shield [X035] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Divine Shield [X035] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Divine Shield [X035] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Divine Shield [X035] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Sleep [X036] — Gold Cost [igol], Base, from — to 275. war3map.w3t.
+• Sleep [X036] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Sleep [X036] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Sleep [X036] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Thorns Aura [X037] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Thorns Aura [X037] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Thorns Aura [X037] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Thorns Aura [X037] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Vampiric Aura [X038] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Vampiric Aura [X038] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Vampiric Aura [X038] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Vampiric Aura [X038] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Brilliance Aura [X039] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Brilliance Aura [X039] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Brilliance Aura [X039] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Brilliance Aura [X039] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Pocket Factory [X040] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Pocket Factory [X040] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Pocket Factory [X040] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Preserve [X041] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Preserve [X041] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Preserve [X041] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Preserve [X041] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Evasion [X042] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Evasion [X042] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Evasion [X042] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Evasion [X042] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Bloodlust [X043] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Bloodlust [X043] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Bloodlust [X043] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Bloodlust [X043] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Bash [X044] — Gold Cost [igol], Base, from — to 375. war3map.w3t.
+• Bash [X044] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Bash [X044] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Bash [X044] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Spiked Carapace [X045] — Gold Cost [igol], Base, from — to 275. war3map.w3t.
+• Spiked Carapace [X045] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Spiked Carapace [X045] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Spiked Carapace [X045] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Incinerate [X046] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Incinerate [X046] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Incinerate [X046] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Incinerate [X046] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Wind Walk [X047] — Gold Cost [igol], Base, from — to 275. war3map.w3t.
+• Wind Walk [X047] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Wind Walk [X047] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Wind Walk [X047] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Polymorph [X048] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Polymorph [X048] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Polymorph [X048] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Polymorph [X048] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Cold Strike [Z001] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Cold Strike [Z001] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Cold Strike [Z001] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Cold Strike [Z001] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Breath of Fire [Z002] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Breath of Fire [Z002] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Breath of Fire [Z002] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Breath of Fire [Z002] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Fan of Knives [Z003] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Fan of Knives [Z003] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Fan of Knives [Z003] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Fan of Knives [Z003] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Thunder Axe [Z004] — Gold Cost [igol], Base, from — to 375. war3map.w3t.
+• Thunder Axe [Z004] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Thunder Axe [Z004] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Thunder Axe [Z004] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Chain Lightning [Z005] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Chain Lightning [Z005] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Chain Lightning [Z005] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Chain Lightning [Z005] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Forked Lightning [Z006] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Forked Lightning [Z006] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Forked Lightning [Z006] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Forked Lightning [Z006] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Carrion Swarm [Z007] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Carrion Swarm [Z007] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Carrion Swarm [Z007] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Carrion Swarm [Z007] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Shockwave [Z008] — Gold Cost [igol], Base, from — to 275. war3map.w3t.
+• Shockwave [Z008] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Shockwave [Z008] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Shockwave [Z008] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Flame Strike [Z009] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Flame Strike [Z009] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Flame Strike [Z009] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Blizzard [Z010] — Gold Cost [igol], Base, from — to 500. war3map.w3t.
+• Blizzard [Z010] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Blizzard [Z010] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Blizzard [Z010] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Cluster Rockets [Z011] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Cluster Rockets [Z011] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Cluster Rockets [Z011] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Cluster Rockets [Z011] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Acid Bomb [Z012] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Acid Bomb [Z012] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Acid Bomb [Z012] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Acid Bomb [Z012] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Storm Bolt [Z013] — Gold Cost [igol], Base, from — to 275. war3map.w3t.
+• Storm Bolt [Z013] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Storm Bolt [Z013] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Storm Bolt [Z013] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Impale [Z014] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• Impale [Z014] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Impale [Z014] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Impale [Z014] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Firebolt [Z015] — Gold Cost [igol], Base, from — to 150. war3map.w3t.
+• Firebolt [Z015] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Firebolt [Z015] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Firebolt [Z015] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Flaming Lasso [Z016] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Flaming Lasso [Z016] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Flaming Lasso [Z016] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Justice Hook [Z017] — Gold Cost [igol], Base, from — to 350. war3map.w3t.
+• Justice Hook [Z017] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Justice Hook [Z017] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Justice Hook [Z017] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Firestorm [Z018] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Firestorm [Z018] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Firestorm [Z018] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Wind Walk [Z019] — Gold Cost [igol], Base, from — to 250. war3map.w3t.
+• Wind Walk [Z019] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Wind Walk [Z019] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Wind Walk [Z019] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Death Coil [Z020] — Gold Cost [igol], Base, from — to 250. war3map.w3t.
+• Death Coil [Z020] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Death Coil [Z020] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Death Coil [Z020] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Shadow Strike [Z021] — Gold Cost [igol], Base, from — to 225. war3map.w3t.
+• Shadow Strike [Z021] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Shadow Strike [Z021] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Shadow Strike [Z021] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Thunder Clap [Z022] — Gold Cost [igol], Base, from — to 300. war3map.w3t.
+• Thunder Clap [Z022] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Thunder Clap [Z022] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Thunder Clap [Z022] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• War Stomp [Z023] — Gold Cost [igol], Base, from — to 325. war3map.w3t.
+• War Stomp [Z023] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• War Stomp [Z023] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• War Stomp [Z023] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Howl of Terror [Z024] — Gold Cost [igol], Base, from — to 225. war3map.w3t.
+• Howl of Terror [Z024] — Max Stacks [ista], Base, from — to 1. war3map.w3t.
+• Howl of Terror [Z024] — Stock Maximum [isto], Base, from — to 4. war3map.w3t.
+• Howl of Terror [Z024] — Stock Replenish Interval [istr], Base, from — to 60. war3map.w3t.
+• Soldier's Mask [hval] — Gold Cost [igol], Base, from 350 to 425. war3map.w3t.

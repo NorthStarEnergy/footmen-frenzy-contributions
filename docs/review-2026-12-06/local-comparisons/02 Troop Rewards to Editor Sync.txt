@@ -1,0 +1,27 @@
+Every switched bounty compared with its regular tier. Gold per kill before modifiers.
+
+• Rifleman [hrif], Human Tier 1 [h02N], slot 26 — switched gold from 40–42 to 42–44. Regular slot 21 stays 42–44.
+• Headhunter [ohun], Orc Tier 1 [h023], slot 27 — switched gold unchanged at 39–41. Regular slot 23 stays 39–41.
+• Huntress [esen], Night Elf Tier 2 [h027], slot 28 — switched gold from 41–43 to 45–47. Regular slot 22 stays 45–47.
+• Tauren [otau], Orc Tier 4 [h026], slot 29 — switched gold from 57–60 to 59–62. Regular slot 24 stays 59–62.
+• Dark Tauren [o009], Orc Tier 5 [h02M], slot 30 — switched gold from 97–107 to 107–117. Regular slot 25 stays 107–117.
+• Archer [earc], Night Elf Tier 1 [h022], slot 31 — switched gold from 39–41 to 35–37. Regular slot 3 stays 35–37.
+• Dryad [e00I], Night Elf Tier 4 [h02K], slot 32 — switched gold from 58–62 to 64–68. Regular slot 4 stays 64–68.
+• Dark Dryad [e004], Night Elf Tier 5 [h02L], slot 33 — switched gold from 107–117 to 127–137. Regular slot 5 stays 127–137.
+• Knight [hkni], Human Tier 4 [h041], slot 34 — switched gold unchanged at 56–59. Regular slot 1 stays 56–59.
+• Dark Knight [h014], Human Tier 5 [h042], slot 35 — switched gold from 97–107 to 104–114. Regular slot 2 stays 104–114.
+• Crypt Fiend [ucry], Undead Tier 2 [h03J], slot 36 — switched gold from 41–43 to 43–45. Regular slot 13 stays 43–45.
+• Abomination [uabo], Undead Tier 4 [h03L], slot 37 — switched gold from 54–58 to 55–59. Regular slot 7 stays 55–59.
+• Dark Abomination [u009], Undead Tier 5 [h03W], slot 38 — switched gold from 97–107 to 107–117. Regular slot 8 stays 107–117.
+• Banshee [uban], Elintian Tier 1 [u011], slot 39 — switched gold unchanged at 39–41. Regular slot 9 stays 39–41.
+• Warlock [n04X], Elintian Tier 3 [e013], slot 40 — switched gold from 43–45 to 50–52. Regular slot 10 stays 50–52.
+• Mortar Bombers [hdhw], Elintian Tier 4 [h04C], slot 41 — switched gold from 56–61 to 64–69. Regular slot 11 stays 64–69.
+• Dark Mortar Bombers [h018], Elintian Tier 5 [h04G], slot 42 — switched gold from 97–107 to 127–137. Regular slot 12 stays 127–137.
+• Raider [orai], Orc Tier 3 [h025], slot 43 — switched gold from 43–45 to 52–54. Regular slot 6 stays 52–54.
+• Ghoul [ugho], Undead Tier 1 [h02O], slot 44 — switched gold unchanged at 33–35. Regular slot 17 stays 33–35.
+• Skeletal Mage [uskm], Undead Tier 3 [h03K], slot 45 — switched gold from 43–45 to 52–54. Regular slot 19 stays 52–54.
+• Druid of the Talon [e00H], Night Elf Tier 3 [h028], slot 46 — switched gold from 43–45 to 54–56. Regular slot 15 stays 54–56.
+• Wraith [ngh2], Elintian Tier 2 [n01M], slot 47 — switched gold unchanged at 40–42. Regular slot 20 stays 40–42.
+• Militia [hmil], Human Tier 2 [h03X], slot 48 — switched gold from 41–42 to 40–41. Regular slot 18 stays 40–41.
+• Spellbreaker [hspt], Human Tier 3 [h040], slot 49 — switched gold from 43–45 to 50–52. Regular slot 14 stays 50–52.
+• Berserker [otbk], Orc Tier 2 [h024], slot 50 — switched gold unchanged at 40–42. Regular slot 16 stays 40–42.

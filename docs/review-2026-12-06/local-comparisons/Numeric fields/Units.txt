@@ -1,0 +1,1170 @@
+Complete numeric object-field ledger, grouped by changed rank. Base and skin layers are kept separate.
+
+• Demon Hunter [E000] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Demon Hunter [E001] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Keeper of the Grove [E002] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Priestess of the Moon [E003] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Warden [E005] — Button Position (X) [ubpx], Base, from — to 3. war3map.w3u.
+• Warden [E005] — Button Position (X) [ubpx], Base, from — to 3. war3mapskin.w3u.
+• Warden [E005] — Button Position (Y) [ubpy], Base, from 2* to 0. war3map.w3u.
+• Warden [E005] — Button Position (Y) [ubpy], Base, from 2 to 0. war3mapskin.w3u.
+• Warden [E005] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Edge [E007] — Button Position (X) [ubpx], Base, from — to 2. war3map.w3u.
+• Edge [E007] — Button Position (X) [ubpx], Base, from — to 2. war3mapskin.w3u.
+• Edge [E007] — Button Position (Y) [ubpy], Base, from 2* to 0. war3map.w3u.
+• Edge [E007] — Button Position (Y) [ubpy], Base, from 2 to 0. war3mapskin.w3u.
+• Edge [E007] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Poubelle [E008] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Demon Hunter [E009] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Jaood [E00A] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Falcon [E00E] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Demon Hunter [E00F] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Fox [E00J] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Fox [E00K] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Fox [E00L] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Shadow [E00O] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Ship's Doctor [E00P] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Heavenly Death Healer [E00T] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• The Craziest Cat Ever [E00U] — Button Position (X) [ubpx], Base, from 2* to 3. war3map.w3u.
+• The Craziest Cat Ever [E00U] — Button Position (X) [ubpx], Base, from 2 to 3. war3mapskin.w3u.
+• The Craziest Cat Ever [E00U] — Button Position (Y) [ubpy], Base, from 2* to 1. war3map.w3u.
+• The Craziest Cat Ever [E00U] — Button Position (Y) [ubpy], Base, from 2 to 1. war3mapskin.w3u.
+• The Craziest Cat Ever [E00U] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Angel of Doom [E00V] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Drunken Templar [E00Y] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Akama [E00Z] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• The Guard [E010] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Ratling Gunner [E011] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Shredder [E018] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Falcon [E01G] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Demon Hunter [Edmm] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Paladin [H005] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Archmage [H008] — Button Position (X) [ubpx], Base, from 2* to 1. war3map.w3u.
+• Archmage [H008] — Button Position (X) [ubpx], Base, from 2 to 1. war3mapskin.w3u.
+• Archmage [H008] — Button Position (Y) [ubpy], Base, from — to 1. war3map.w3u.
+• Archmage [H008] — Button Position (Y) [ubpy], Base, from — to 1. war3mapskin.w3u.
+• Archmage [H008] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Blood Mage [H009] — Button Position (X) [ubpx], Base, from 2* to 1. war3map.w3u.
+• Blood Mage [H009] — Button Position (X) [ubpx], Base, from 2 to 1. war3mapskin.w3u.
+• Blood Mage [H009] — Button Position (Y) [ubpy], Base, from 2* to 1. war3map.w3u.
+• Blood Mage [H009] — Button Position (Y) [ubpy], Base, from 2 to 1. war3mapskin.w3u.
+• Blood Mage [H009] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Mountain King [H00A] — Button Position (X) [ubpx], Base, from — to 0. war3map.w3u.
+• Mountain King [H00A] — Button Position (X) [ubpx], Base, from — to 0. war3mapskin.w3u.
+• Mountain King [H00A] — Button Position (Y) [ubpy], Base, from — to 1. war3map.w3u.
+• Mountain King [H00A] — Button Position (Y) [ubpy], Base, from — to 1. war3mapskin.w3u.
+• Mountain King [H00A] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Halpmeh [H00E] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Halpmeh [H00K] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Strongest Man Ever [H00T] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Death Sheep [H00U] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Corruptor [H015] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Warrior Mage [H01B] — Button Position (X) [ubpx], Base, from 1* to 2. war3map.w3u.
+• Warrior Mage [H01B] — Button Position (X) [ubpx], Base, from 1 to 2. war3mapskin.w3u.
+• Warrior Mage [H01B] — Button Position (Y) [ubpy], Base, from 2* to 0. war3map.w3u.
+• Warrior Mage [H01B] — Button Position (Y) [ubpy], Base, from 2 to 0. war3mapskin.w3u.
+• Warrior Mage [H01B] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Footgirl [H01F] — Button Position (X) [ubpx], Base, from — to 0. war3map.w3u.
+• Footgirl [H01F] — Button Position (X) [ubpx], Base, from — to 0. war3mapskin.w3u.
+• Footgirl [H01F] — Button Position (Y) [ubpy], Base, from 2* to 1. war3map.w3u.
+• Footgirl [H01F] — Button Position (Y) [ubpy], Base, from 2 to 1. war3mapskin.w3u.
+• Footgirl [H01F] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Hydralisk [H01H] — Button Position (X) [ubpx], Base, from — to 1. war3map.w3u.
+• Hydralisk [H01H] — Button Position (X) [ubpx], Base, from — to 1. war3mapskin.w3u.
+• Hydralisk [H01H] — Button Position (Y) [ubpy], Base, from 2* to 0. war3map.w3u.
+• Hydralisk [H01H] — Button Position (Y) [ubpy], Base, from 2 to 0. war3mapskin.w3u.
+• Hydralisk [H01H] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Jaina [H01I] — Button Position (X) [ubpx], Base, from 1* to 2. war3map.w3u.
+• Jaina [H01I] — Button Position (X) [ubpx], Base, from 1 to 2. war3mapskin.w3u.
+• Jaina [H01I] — Button Position (Y) [ubpy], Base, from 2* to 1. war3map.w3u.
+• Jaina [H01I] — Button Position (Y) [ubpy], Base, from 2 to 1. war3mapskin.w3u.
+• Jaina [H01I] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Ghostly Archmage [H01Q] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Dark Necromancer [H01R] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Expohate [H01U] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Thrall [H02C] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Ranger [H02D] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• The Summoner [H02E] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Pirate [H02G] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• YETI [H02I] — Button Position (X) [ubpx], Base, from 2* to 3. war3map.w3u.
+• YETI [H02I] — Button Position (X) [ubpx], Base, from 2 to 3. war3mapskin.w3u.
+• YETI [H02I] — Button Position (Y) [ubpy], Base, from 2* to 1. war3map.w3u.
+• YETI [H02I] — Button Position (Y) [ubpy], Base, from 2 to 1. war3mapskin.w3u.
+• YETI [H02I] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Pander Prospero [H02J] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• W-a-r-l-o-c-k [H02R] — Button Position (X) [ubpx], Base, from 1* to 2. war3map.w3u.
+• W-a-r-l-o-c-k [H02R] — Button Position (X) [ubpx], Base, from 1 to 2. war3mapskin.w3u.
+• W-a-r-l-o-c-k [H02R] — Button Position (Y) [ubpy], Base, from 2* to 0. war3map.w3u.
+• W-a-r-l-o-c-k [H02R] — Button Position (Y) [ubpy], Base, from 2 to 0. war3mapskin.w3u.
+• W-a-r-l-o-c-k [H02R] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• DA KILLA [H02W] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Tactician [H02Z] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Soviet Sniper [H036] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Dragon Tamer [H03I] — Button Position (X) [ubpx], Base, from 2* to 2. war3map.w3u.
+• Dragon Tamer [H03I] — Button Position (Y) [ubpy], Base, from — to 1. war3map.w3u.
+• Dragon Tamer [H03I] — Button Position (Y) [ubpy], Base, from — to 1. war3mapskin.w3u.
+• Dragon Tamer [H03I] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• WooJ [H03N] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Man's Best Friend [H03Q] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Archangel [H03U] — Button Position (X) [ubpx], Base, from 1* to 0. war3map.w3u.
+• Archangel [H03U] — Button Position (X) [ubpx], Base, from 1 to 0. war3mapskin.w3u.
+• Archangel [H03U] — Button Position (Y) [ubpy], Base, from — to 1. war3map.w3u.
+• Archangel [H03U] — Button Position (Y) [ubpy], Base, from — to 1. war3mapskin.w3u.
+• Archangel [H03U] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Guardian [H043] — Animation - Cast Backswing [ucbs], Base, from 0.40000001 to 0.050000001. war3map.w3u.
+• Guardian [H043] — Animation - Cast Point [ucpt], Base, from 0.2 to 0.050000001. war3map.w3u.
+• Guardian [H043] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Thor [H048] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Chieftan's Companion [H04F] — Button Position (X) [ubpx], Base, from 2* to 0. war3map.w3u.
+• Chieftan's Companion [H04F] — Button Position (X) [ubpx], Base, from 2 to 0. war3mapskin.w3u.
+• Chieftan's Companion [H04F] — Button Position (Y) [ubpy], Base, from 0* to 0. war3map.w3u.
+• Chieftan's Companion [H04F] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Zeus [H04T] — Button Position (X) [ubpx], Base, from — to 2. war3map.w3u.
+• Zeus [H04T] — Button Position (X) [ubpx], Base, from — to 2. war3mapskin.w3u.
+• Zeus [H04T] — Button Position (Y) [ubpy], Base, from 2* to 0. war3map.w3u.
+• Zeus [H04T] — Button Position (Y) [ubpy], Base, from 2 to 0. war3mapskin.w3u.
+• Zeus [H04T] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Medivh [H04U] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Deadeye [H04W] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Nerubian Queen [H04X] — Attack 1 - Cooldown Time [ua1c], Base, from 1.8 to 1.9. war3map.w3u.
+• Nerubian Queen [H04X] — Attack 1 - Range [ua1r], Base, from 650 to 600. war3map.w3u.
+• Nerubian Queen [H04X] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Witch Doctor [H04Y] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Corruptor [H05E] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Witch Doctor [H05N] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Random Hero [H0R0] — Gold Bounty Awarded - Base [ubba], Base, from — to 250. war3map.w3u.
+• Random Hero [H0R0] — Button Position (X) [ubpx], Base, from — to 0. war3map.w3u.
+• Random Hero [H0R0] — Button Position (Y) [ubpy], Base, from — to 0. war3map.w3u.
+• Random Hero [H0R0] — Animation - Cast Backswing [ucbs], Base, from — to 1. war3map.w3u.
+• Random Hero [H0R0] — Animation - Cast Point [ucpt], Base, from — to 0.40000001. war3map.w3u.
+• Random Hero [H0R0] — Defense Base [udef], Base, from — to 0. war3map.w3u.
+• Random Hero [H0R0] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Random Hero [H0R0] — Gold Cost [ugol], Base, from — to 0. war3map.w3u.
+• Random Hero [H0R0] — Lumber Cost [ulum], Base, from — to 0. war3map.w3u.
+• Random Hero [H0R0] — Speed Base [umvs], Base, from — to 320. war3map.w3u.
+• Random Hero [H0R0] — Requirements - Tiers Used [urqc], Base, from — to 0. war3map.w3u.
+• Random Hero [H0R0] — Stock Maximum [usma], Base, from — to 1. war3map.w3u.
+• Random Hero [H0R0] — Stock Replenish Interval [usrg], Base, from — to 1. war3map.w3u.
+• Random Hero [H0R0] — Stock Start Delay [usst], Base, from — to 0. war3map.w3u.
+• Gragas [HGr1] — Attack 1 - Cooldown Time [ua1c], Base, from — to 2.177. war3map.w3u.
+• Gragas [HGr1] — Starting Agility [uagi], Base, from — to 18. war3map.w3u.
+• Gragas [HGr1] — Agility per Level [uagp], Base, from — to 1.7. war3map.w3u.
+• Gragas [HGr1] — Gold Bounty Awarded - Base [ubba], Base, from — to 250. war3map.w3u.
+• Gragas [HGr1] — Button Position (X) [ubpx], Base, from — to 0. war3map.w3u.
+• Gragas [HGr1] — Button Position (Y) [ubpy], Base, from — to 1. war3map.w3u.
+• Gragas [HGr1] — Animation - Cast Backswing [ucbs], Base, from — to 0. war3map.w3u.
+• Gragas [HGr1] — Animation - Cast Point [ucpt], Base, from — to 0. war3map.w3u.
+• Gragas [HGr1] — Can Flee [ufle], Base, from — to 0. war3map.w3u.
+• Gragas [HGr1] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Gragas [HGr1] — Formation Rank [ufor], Base, from — to 0. war3map.w3u.
+• Gragas [HGr1] — Gold Cost [ugol], Base, from — to 0. war3map.w3u.
+• Gragas [HGr1] — Hit Points Maximum (Base) [uhpm], Base, from — to 100. war3map.w3u.
+• Gragas [HGr1] — Hit Points Regeneration Rate [uhpr], Base, from — to 1. war3map.w3u.
+• Gragas [HGr1] — Intelligence per Level [uinp], Base, from — to 1.8. war3map.w3u.
+• Gragas [HGr1] — Starting Intelligence [uint], Base, from — to 17. war3map.w3u.
+• Gragas [HGr1] — Lumber Cost [ulum], Base, from — to 0. war3map.w3u.
+• Gragas [HGr1] — Mana Initial Amount [umpi], Base, from — to 500. war3map.w3u.
+• Gragas [HGr1] — Mana Maximum [umpm], Base, from — to 500. war3map.w3u.
+• Gragas [HGr1] — Mana Regeneration [umpr], Base, from — to 1. war3map.w3u.
+• Gragas [HGr1] — Turn Rate [umvr], Base, from — to 1. war3map.w3u.
+• Gragas [HGr1] — Speed Base [umvs], Base, from — to 330. war3map.w3u.
+• Gragas [HGr1] — Orientation Interpolation [uori], Base, from — to 0. war3map.w3u.
+• Gragas [HGr1] — Proper Names Used [upru], Base, from — to 1. war3map.w3u.
+• Gragas [HGr1] — Requirements - Tiers Used [urqc], Base, from — to 0. war3map.w3u.
+• Gragas [HGr1] — Stock Maximum [usma], Base, from — to 3. war3map.w3u.
+• Gragas [HGr1] — Stock Replenish Interval [usrg], Base, from — to 3600. war3map.w3u.
+• Gragas [HGr1] — Stock Start Delay [usst], Base, from — to 0. war3map.w3u.
+• Gragas [HGr1] — Strength per Level [ustp], Base, from — to 2.5999999. war3map.w3u.
+• Gragas [HGr1] — Starting Strength [ustr], Base, from — to 22. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Starting Agility [uagi], Base, from — to 16. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Agility per Level [uagp], Base, from — to 1.5. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Hit Points Maximum (Base) [uhpm], Base, from — to 1200. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Intelligence per Level [uinp], Base, from — to 3. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Starting Intelligence [uint], Base, from — to 20. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Mana Initial Amount [umpi], Base, from — to 1500. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Mana Maximum [umpm], Base, from — to 1500. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Mana Regeneration [umpr], Base, from — to 8. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Speed Base [umvs], Base, from — to 300. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Proper Names Used [upru], Base, from — to 1. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Scaling Value [usca], Base, from — to 1.15. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Strength per Level [ustp], Base, from — to 1.5. war3map.w3u.
+• Lux (Spell Test) [HLx1] — Starting Strength [ustr], Base, from — to 18. war3map.w3u.
+• Gul'dan [HOr1] — Attack 1 - Damage Base [ua1b], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.9. war3map.w3u.
+• Gul'dan [HOr1] — Attack 1 - Damage Number of Dice [ua1d], Base, from — to 2. war3map.w3u.
+• Gul'dan [HOr1] — Attack 1 - Range [ua1r], Base, from — to 650. war3map.w3u.
+• Gul'dan [HOr1] — Attack 1 - Damage Sides per Die [ua1s], Base, from — to 6. war3map.w3u.
+• Gul'dan [HOr1] — Attack 1 - Projectile Speed [ua1z], Base, from — to 900. war3map.w3u.
+• Gul'dan [HOr1] — Acquisition Range [uacq], Base, from — to 600. war3map.w3u.
+• Gul'dan [HOr1] — Attacks Enabled [uaen], Base, from — to 1. war3map.w3u.
+• Gul'dan [HOr1] — Starting Agility [uagi], Base, from — to 17. war3map.w3u.
+• Gul'dan [HOr1] — Agility per Level [uagp], Base, from — to 1.6. war3map.w3u.
+• Gul'dan [HOr1] — Gold Bounty Awarded - Base [ubba], Base, from — to 250. war3map.w3u.
+• Gul'dan [HOr1] — Animation - Blend Time (seconds) [uble], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Button Position (X) [ubpx], Base, from — to 3. war3map.w3u.
+• Gul'dan [HOr1] — Button Position (Y) [ubpy], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.40000001. war3map.w3u.
+• Gul'dan [HOr1] — Animation - Cast Backswing [ucbs], Base, from — to 1.033. war3map.w3u.
+• Gul'dan [HOr1] — Animation - Cast Point [ucpt], Base, from — to 0.5. war3map.w3u.
+• Gul'dan [HOr1] — Defense Base [udef], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.2. war3map.w3u.
+• Gul'dan [HOr1] — Defense Upgrade Bonus [udup], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Formation Rank [ufor], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Gold Cost [ugol], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Hit Points Maximum (Base) [uhpm], Base, from — to 100. war3map.w3u.
+• Gul'dan [HOr1] — Hit Points Regeneration Rate [uhpr], Base, from — to 2. war3map.w3u.
+• Gul'dan [HOr1] — Intelligence per Level [uinp], Base, from — to 2.5. war3map.w3u.
+• Gul'dan [HOr1] — Starting Intelligence [uint], Base, from — to 22. war3map.w3u.
+• Gul'dan [HOr1] — Projectile Launch - X [ulpx], Base, from — to 30. war3map.w3u.
+• Gul'dan [HOr1] — Lumber Cost [ulum], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Attack 1 - Projectile Arc [uma1], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Attack 1 - Projectile Homing Enabled [umh1], Base, from — to 1. war3map.w3u.
+• Gul'dan [HOr1] — Mana Initial Amount [umpi], Base, from — to 100. war3map.w3u.
+• Gul'dan [HOr1] — Mana Maximum [umpm], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Mana Regeneration [umpr], Base, from — to 0.0099999998. war3map.w3u.
+• Gul'dan [HOr1] — Turn Rate [umvr], Base, from — to 0.60000002. war3map.w3u.
+• Gul'dan [HOr1] — Speed Base [umvs], Base, from — to 310. war3map.w3u.
+• Gul'dan [HOr1] — Maximum Pitch Angle (degrees) [umxp], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Maximum Roll Angle (degrees) [umxr], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Orientation Interpolation [uori], Base, from — to 9999999. war3map.w3u.
+• Gul'dan [HOr1] — Proper Names Used [upru], Base, from — to 1. war3map.w3u.
+• Gul'dan [HOr1] — Propulsion Window (degrees) [uprw], Base, from — to 180. war3map.w3u.
+• Gul'dan [HOr1] — Requirements - Tiers Used [urqc], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Animation - Run Speed [urun], Base, from — to 325. war3map.w3u.
+• Gul'dan [HOr1] — Shadow Image - Height [ushh], Base, from — to 150. war3map.w3u.
+• Gul'dan [HOr1] — Shadow Image - Width [ushw], Base, from — to 150. war3map.w3u.
+• Gul'dan [HOr1] — Shadow Image - Center X [ushx], Base, from — to 55. war3map.w3u.
+• Gul'dan [HOr1] — Shadow Image - Center Y [ushy], Base, from — to 55. war3map.w3u.
+• Gul'dan [HOr1] — Sight Radius (Day) [usid], Base, from — to 1800. war3map.w3u.
+• Gul'dan [HOr1] — Sight Radius (Night) [usin], Base, from — to 800. war3map.w3u.
+• Gul'dan [HOr1] — Stock Maximum [usma], Base, from — to 3. war3map.w3u.
+• Gul'dan [HOr1] — Stock Replenish Interval [usrg], Base, from — to 3600. war3map.w3u.
+• Gul'dan [HOr1] — Stock Start Delay [usst], Base, from — to 0. war3map.w3u.
+• Gul'dan [HOr1] — Strength per Level [ustp], Base, from — to 1.7. war3map.w3u.
+• Gul'dan [HOr1] — Starting Strength [ustr], Base, from — to 17. war3map.w3u.
+• Gul'dan [HOr1] — Animation - Walk Speed [uwal], Base, from — to 325. war3map.w3u.
+• Paladin [Hpal] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Sea Witch [N00C] — Button Position (X) [ubpx], Base, from 1* to 3. war3map.w3u.
+• Sea Witch [N00C] — Button Position (X) [ubpx], Base, from 1 to 3. war3mapskin.w3u.
+• Sea Witch [N00C] — Button Position (Y) [ubpy], Base, from 2* to 0. war3map.w3u.
+• Sea Witch [N00C] — Button Position (Y) [ubpy], Base, from 2 to 0. war3mapskin.w3u.
+• Sea Witch [N00C] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Beastmaster [N00D] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Sylvanus [N00H] — Button Position (X) [ubpx], Base, from — to 2. war3map.w3u.
+• Sylvanus [N00H] — Button Position (Y) [ubpy], Base, from 0* to 0. war3map.w3u.
+• Sylvanus [N00H] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Brewmaster [N00I] — Button Position (X) [ubpx], Base, from 1* to 3. war3map.w3u.
+• Brewmaster [N00I] — Button Position (X) [ubpx], Base, from 1 to 3. war3mapskin.w3u.
+• Brewmaster [N00I] — Button Position (Y) [ubpy], Base, from 2* to 0. war3map.w3u.
+• Brewmaster [N00I] — Button Position (Y) [ubpy], Base, from 2 to 0. war3mapskin.w3u.
+• Brewmaster [N00I] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• CattleBruiser [N00N] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Avalanche [N00O] — Button Position (X) [ubpx], Base, from 2* to 2. war3map.w3u.
+• Avalanche [N00O] — Button Position (Y) [ubpy], Base, from — to 1. war3map.w3u.
+• Avalanche [N00O] — Button Position (Y) [ubpy], Base, from — to 1. war3mapskin.w3u.
+• Avalanche [N00O] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Avalanche [N00O] — Starting Strength [ustr], Base, from 20 to 19. war3map.w3u.
+• Pit Lord [N00P] — Button Position (X) [ubpx], Base, from 2* to 1. war3map.w3u.
+• Pit Lord [N00P] — Button Position (X) [ubpx], Base, from 2 to 1. war3mapskin.w3u.
+• Pit Lord [N00P] — Button Position (Y) [ubpy], Base, from — to 1. war3map.w3u.
+• Pit Lord [N00P] — Button Position (Y) [ubpy], Base, from — to 1. war3mapskin.w3u.
+• Pit Lord [N00P] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Tinker [N00Z] — Button Position (X) [ubpx], Base, from 1* to 1. war3map.w3u.
+• Tinker [N00Z] — Button Position (Y) [ubpy], Base, from — to 0. war3map.w3u.
+• Tinker [N00Z] — Button Position (Y) [ubpy], Base, from — to 0. war3mapskin.w3u.
+• Tinker [N00Z] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• HatoUP [N015] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Alchemist [N01C] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Firelord [N01D] — Starting Agility [uagi], Base, from 24 to 20. war3map.w3u.
+• Firelord [N01D] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Firelord [N01D] — Starting Intelligence [uint], Base, from 16 to 17. war3map.w3u.
+• Alchemist [N01G] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Alchemist [N01H] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Alchemist [N01I] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Shadow Shifter [N01L] — Button Position (X) [ubpx], Base, from 2* to 1. war3map.w3u.
+• Shadow Shifter [N01L] — Button Position (X) [ubpx], Base, from 2 to 1. war3mapskin.w3u.
+• Shadow Shifter [N01L] — Button Position (Y) [ubpy], Base, from 2* to 1. war3map.w3u.
+• Shadow Shifter [N01L] — Button Position (Y) [ubpy], Base, from 2 to 1. war3mapskin.w3u.
+• Shadow Shifter [N01L] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Mad Wizard [N027] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Myrmidon Warrior [N02O] — Button Position (X) [ubpx], Base, from — to 2. war3map.w3u.
+• Myrmidon Warrior [N02O] — Button Position (X) [ubpx], Base, from — to 2. war3mapskin.w3u.
+• Myrmidon Warrior [N02O] — Button Position (Y) [ubpy], Base, from — to 1. war3map.w3u.
+• Myrmidon Warrior [N02O] — Button Position (Y) [ubpy], Base, from — to 1. war3mapskin.w3u.
+• Myrmidon Warrior [N02O] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Architect [N035] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Wheelchair Warlock [N03B] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• The NooK [N03J] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Dark Ranger [N05H] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Elder Sage [Naka] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Alchemist [Nal2] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Alchemist [Nal3] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Alchemist [Nalc] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Alchemist [Nalm] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Dark Ranger [Nbrn] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Firelord [Nfir] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Sea Witch [Nngs] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Brewmaster [Npbm] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Sea Witch [Nswt] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Ravage [O000] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Blademaster [O003] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Far Seer [O004] — Button Position (X) [ubpx], Base, from 0* to 3. war3map.w3u.
+• Far Seer [O004] — Button Position (X) [ubpx], Base, from 0 to 3. war3mapskin.w3u.
+• Far Seer [O004] — Button Position (Y) [ubpy], Base, from — to 0. war3map.w3u.
+• Far Seer [O004] — Button Position (Y) [ubpy], Base, from — to 0. war3mapskin.w3u.
+• Far Seer [O004] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Tauren Chieftain [O005] — Button Position (X) [ubpx], Base, from 0* to 2. war3map.w3u.
+• Tauren Chieftain [O005] — Button Position (X) [ubpx], Base, from 0 to 2. war3mapskin.w3u.
+• Tauren Chieftain [O005] — Button Position (Y) [ubpy], Base, from — to 0. war3map.w3u.
+• Tauren Chieftain [O005] — Button Position (Y) [ubpy], Base, from — to 0. war3mapskin.w3u.
+• Tauren Chieftain [O005] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Shadow Hunter [O006] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Fox [O008] — Button Position (X) [ubpx], Base, from 2* to 3. war3map.w3u.
+• Fox [O008] — Button Position (X) [ubpx], Base, from 2 to 3. war3mapskin.w3u.
+• Fox [O008] — Button Position (Y) [ubpy], Base, from — to 1. war3map.w3u.
+• Fox [O008] — Button Position (Y) [ubpy], Base, from — to 1. war3mapskin.w3u.
+• Fox [O008] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Dino Din [O00D] — Food Cost [ufoo], Base, from 5 to 0. war3map.w3u.
+• Blooddancer [O00G] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Elemental Spirit [O00I] — Button Position (X) [ubpx], Base, from — to 0. war3map.w3u.
+• Elemental Spirit [O00I] — Button Position (X) [ubpx], Base, from — to 0. war3mapskin.w3u.
+• Elemental Spirit [O00I] — Button Position (Y) [ubpy], Base, from — to 1. war3map.w3u.
+• Elemental Spirit [O00I] — Button Position (Y) [ubpy], Base, from — to 1. war3mapskin.w3u.
+• Elemental Spirit [O00I] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Lawyer [O00O] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Reptile [O00T] — Button Position (X) [ubpx], Base, from 2* to 3. war3map.w3u.
+• Reptile [O00T] — Button Position (X) [ubpx], Base, from 2 to 3. war3mapskin.w3u.
+• Reptile [O00T] — Button Position (Y) [ubpy], Base, from — to 1. war3map.w3u.
+• Reptile [O00T] — Button Position (Y) [ubpy], Base, from — to 1. war3mapskin.w3u.
+• Reptile [O00T] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Shere-Khan [O00X] — Starting Agility [uagi], Base, from 20 to 19. war3map.w3u.
+• Shere-Khan [O00X] — Agility per Level [uagp], Base, from 2.5999999 to 2.5. war3map.w3u.
+• Shere-Khan [O00X] — Button Position (X) [ubpx], Base, from — to 3. war3map.w3u.
+• Shere-Khan [O00X] — Button Position (X) [ubpx], Base, from — to 3. war3mapskin.w3u.
+• Shere-Khan [O00X] — Button Position (Y) [ubpy], Base, from — to 1. war3map.w3u.
+• Shere-Khan [O00X] — Button Position (Y) [ubpy], Base, from — to 1. war3mapskin.w3u.
+• Shere-Khan [O00X] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Shere-Khan [O00X] — Intelligence per Level [uinp], Base, from 1.2 to 1.5. war3map.w3u.
+• Shere-Khan [O00X] — Strength per Level [ustp], Base, from 2.2 to 2. war3map.w3u.
+• Shere-Khan [O00X] — Starting Strength [ustr], Base, from 18 to 17. war3map.w3u.
+• Dark Sorceress [O010] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Troll [O016] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Monkey King [O01B] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Sea Giant [O01L] — Button Position (X) [ubpx], Base, from 1* to 1. war3map.w3u.
+• Sea Giant [O01L] — Button Position (Y) [ubpy], Base, from 1* to 0. war3map.w3u.
+• Sea Giant [O01L] — Button Position (Y) [ubpy], Base, from 1 to 0. war3mapskin.w3u.
+• Sea Giant [O01L] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Death Knight [U002] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Lich [U003] — Button Position (X) [ubpx], Base, from 0* to 1. war3map.w3u.
+• Lich [U003] — Button Position (X) [ubpx], Base, from 0 to 1. war3mapskin.w3u.
+• Lich [U003] — Button Position (Y) [ubpy], Base, from — to 0. war3map.w3u.
+• Lich [U003] — Button Position (Y) [ubpy], Base, from — to 0. war3mapskin.w3u.
+• Lich [U003] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Dread Lord [U004] — Button Position (X) [ubpx], Base, from 0* to 1. war3map.w3u.
+• Dread Lord [U004] — Button Position (X) [ubpx], Base, from 0 to 1. war3mapskin.w3u.
+• Dread Lord [U004] — Button Position (Y) [ubpy], Base, from — to 0. war3map.w3u.
+• Dread Lord [U004] — Button Position (Y) [ubpy], Base, from — to 0. war3mapskin.w3u.
+• Dread Lord [U004] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Crypt Lord [U005] — Button Position (X) [ubpx], Base, from — to 1. war3map.w3u.
+• Crypt Lord [U005] — Button Position (X) [ubpx], Base, from — to 1. war3mapskin.w3u.
+• Crypt Lord [U005] — Button Position (Y) [ubpy], Base, from 2* to 0. war3map.w3u.
+• Crypt Lord [U005] — Button Position (Y) [ubpy], Base, from 2 to 0. war3mapskin.w3u.
+• Crypt Lord [U005] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Santa [U00F] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Reaper [U00R] — Button Position (X) [ubpx], Base, from 1* to 3. war3map.w3u.
+• Reaper [U00R] — Button Position (X) [ubpx], Base, from 1 to 3. war3mapskin.w3u.
+• Reaper [U00R] — Button Position (Y) [ubpy], Base, from — to 0. war3map.w3u.
+• Reaper [U00R] — Button Position (Y) [ubpy], Base, from — to 0. war3mapskin.w3u.
+• Reaper [U00R] — Food Cost [ufoo], Base, from 5* to 0. war3map.w3u.
+• Druid of the Talon [e00H] — Attack 1 - Projectile Speed [ua1z], Base, from 1650 to 1800. war3map.w3u.
+• Druid of the Talon [e00H] — Attack 1 - Animation Backswing Point [ubs1], Base, from 0.2 to 0.15000001. war3map.w3u.
+• Druid of the Talon [e00H] — Attack 1 - Animation Damage Point [udp1], Base, from 0.2 to 0.15000001. war3map.w3u.
+• Hero Selection Wisp [eTWP] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Hero Selection Wisp [eTWP] — Speed Base [umvs], Base, from — to 0. war3map.w3u.
+• Hero Selection Wisp [eTWP] — Sight Radius (Day) [usid], Base, from — to 400. war3map.w3u.
+• Hero Selection Wisp [eTWP] — Sight Radius (Night) [usin], Base, from — to 400. war3map.w3u.
+• Mountain Giant [eXMg] — Attack 1 - Damage Base [ua1b], Base, from — to 51. war3map.w3u.
+• Mountain Giant [eXMg] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.5. war3map.w3u.
+• Mountain Giant [eXMg] — Attack 1 - Damage Number of Dice [ua1d], Base, from — to 2. war3map.w3u.
+• Mountain Giant [eXMg] — Attack 1 - Range [ua1r], Base, from — to 140. war3map.w3u.
+• Mountain Giant [eXMg] — Attack 1 - Damage Sides per Die [ua1s], Base, from — to 7. war3map.w3u.
+• Mountain Giant [eXMg] — Attacks Enabled [uaen], Base, from — to 1. war3map.w3u.
+• Mountain Giant [eXMg] — Defense Base [udef], Base, from — to 0. war3map.w3u.
+• Mountain Giant [eXMg] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Mountain Giant [eXMg] — Hit Points Maximum (Base) [uhpm], Base, from — to 2000. war3map.w3u.
+• Mountain Giant [eXMg] — Speed Base [umvs], Base, from — to 270. war3map.w3u.
+• Archer [earc] — Attack 1 - Projectile Speed [ua1z], Base, from 1900 to 1750. war3map.w3u.
+• Archer [earc] — Hit Points Maximum (Base) [uhpm], Base, from 500 to 535. war3map.w3u.
+• Huntress [esen] — Attack 1 - Projectile Speed [ua1z], Base, from 1150 to 1200. war3map.w3u.
+• Random Hero [h004] — Gold Cost [ugol], Base, from 1900 to 0. war3map.w3u.
+• Random Hero [h004] — Lumber Cost [ulum], Base, from 0* to 0. war3map.w3u.
+• Random Hero [h004] — Stock Maximum [usma], Base, from 3* to 3. war3map.w3u.
+• Random Hero [h004] — Stock Replenish Interval [usrg], Base, from 2 to 999999. war3map.w3u.
+• Random Hero [h004] — Stock Start Delay [usst], Base, from 0* to 0. war3map.w3u.
+• Nether Dragon [h00Y] — Height [umvh], Base, from 240* to 255. war3map.w3u.
+• Nether Dragon [h00Y] — Scaling Value [usca], Base, from 1.7 to 1.9. war3mapskin.w3u.
+• Dark Mortar Bombers [h018] — Attack 1 - Animation Backswing Point [ubs1], Base, from 0.28 to 0.30000001. war3map.w3u.
+• Dark Mortar Bombers [h018] — Attack 1 - Animation Damage Point [udp1], Base, from 0.5 to 0.30000001. war3map.w3u.
+• Nether Dragon [h01V] — Height [umvh], Base, from 240* to 270. war3map.w3u.
+• Nether Dragon [h01V] — Scaling Value [usca], Base, from 1.8 to 2.0999999. war3mapskin.w3u.
+• Nether Dragon [h01W] — Height [umvh], Base, from 240* to 280. war3map.w3u.
+• Nether Dragon [h01W] — Scaling Value [usca], Base, from 2 to 2.4000001. war3mapskin.w3u.
+• Captains [h05H] — Attack 1 - Damage Base [ua1b], Base, from 55 to —. war3map.w3u.
+• Captains [h05H] — Attack 1 - Cooldown Time [ua1c], Base, from 1.2 to —. war3map.w3u.
+• Captains [h05H] — Attack 1 - Damage Number of Dice [ua1d], Base, from 1 to —. war3map.w3u.
+• Captains [h05H] — Attack 1 - Range [ua1r], Base, from 800 to —. war3map.w3u.
+• Captains [h05H] — Attack 1 - Damage Sides per Die [ua1s], Base, from 1 to —. war3map.w3u.
+• Captains [h05H] — Attack 1 - Projectile Speed [ua1z], Base, from 900 to —. war3map.w3u.
+• Captains [h05H] — Acquisition Range [uacq], Base, from 800 to —. war3map.w3u.
+• Captains [h05H] — Attacks Enabled [uaen], Base, from 1 to —. war3map.w3u.
+• Captains [h05H] — Gold Bounty Awarded - Base [ubba], Base, from 700 to —. war3map.w3u.
+• Captains [h05H] — Build Time [ubld], Base, from 5 to —. war3map.w3u.
+• Captains [h05H] — Defense Base [udef], Base, from 12 to —. war3map.w3u.
+• Captains [h05H] — Food Produced [ufma], Base, from 0 to —. war3map.w3u.
+• Captains [h05H] — Gold Cost [ugol], Base, from 900 to —. war3map.w3u.
+• Captains [h05H] — Repair Gold Cost [ugor], Base, from 200 to —. war3map.w3u.
+• Captains [h05H] — Hit Points Maximum (Base) [uhpm], Base, from 4500 to —. war3map.w3u.
+• Captains [h05H] — Lumber Cost [ulum], Base, from 0 to —. war3map.w3u.
+• Captains [h05H] — Repair Lumber Cost [ulur], Base, from 0 to —. war3map.w3u.
+• Captains [h05H] — Attack 1 - Projectile Homing Enabled [umh1], Base, from 1 to —. war3map.w3u.
+• Captains [h05H] — Attack 1 - Range Motion Buffer [urb1], Base, from 250 to —. war3map.w3u.
+• Captains [h05H] — Revives Dead Heroes [urev], Base, from 1 to —. war3map.w3u.
+• Captains [h05H] — Repair Time [urtm], Base, from 45 to —. war3map.w3u.
+• Captains [h05H] — Scaling Value [usca], Base, from 1.1 to —. war3mapskin.w3u.
+• Captains [h05H] — Attack 1 - Maximum Number of Targets [utc1], Base, from 1 to —. war3map.w3u.
+• Captains [h05H] — Attack 1 - Show UI [uwu1], Base, from 0 to —. war3map.w3u.
+•  [h060] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.3. war3map.w3u.
+•  [h060] — Attack 1 - Range [ua1r], Base, from — to 0. war3map.w3u.
+•  [h060] — Acquisition Range [uacq], Base, from — to 350. war3map.w3u.
+•  [h060] — Gold Bounty Awarded - Base [ubba], Base, from — to 30. war3map.w3u.
+•  [h060] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 1. war3map.w3u.
+•  [h060] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.2. war3map.w3u.
+•  [h060] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 1. war3map.w3u.
+•  [h060] — Collision Size [ucol], Base, from — to 29. war3map.w3u.
+•  [h060] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.2. war3map.w3u.
+•  [h060] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+•  [h060] — Gold Cost [ugol], Base, from — to 140. war3map.w3u.
+•  [h060] — Hit Points Maximum (Base) [uhpm], Base, from — to 460. war3map.w3u.
+•  [h060] — Lumber Bounty Awarded - Sides per Die [ulbs], Base, from — to 125. war3map.w3u.
+•  [h060] — Speed Base [umvs], Base, from — to 320. war3map.w3u.
+•  [h060] — Priority [upri], Base, from — to 1. war3map.w3u.
+• Psionic Pylon [hGpy] — Attacks Enabled [uaen], Base, from — to 0. war3map.w3u.
+• Psionic Pylon [hGpy] — Tinting Color 3 (Blue) [uclb], Base, from — to 255. war3map.w3u.
+• Psionic Pylon [hGpy] — Tinting Color 2 (Green) [uclg], Base, from — to 255. war3map.w3u.
+• Psionic Pylon [hGpy] — Tinting Color 1 (Red) [uclr], Base, from — to 255. war3map.w3u.
+• Psionic Pylon [hGpy] — Collision Size [ucol], Base, from — to 0. war3map.w3u.
+• Psionic Pylon [hGpy] — Can Flee [ufle], Base, from — to 0. war3map.w3u.
+• Psionic Pylon [hGpy] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Psionic Pylon [hGpy] — Turn Rate [umvr], Base, from — to 0.1. war3map.w3u.
+• Psionic Pylon [hGpy] — Speed Base [umvs], Base, from — to 1. war3map.w3u.
+• Psionic Pylon [hGpy] — Maximum Pitch Angle (degrees) [umxp], Base, from — to 0. war3map.w3u.
+• Psionic Pylon [hGpy] — Maximum Roll Angle (degrees) [umxr], Base, from — to 0. war3map.w3u.
+• Psionic Pylon [hGpy] — Scaling Value [usca], Base, from — to 0.80000001. war3map.w3u.
+• Psionic Pylon [hGpy] — Sight Radius (Day) [usid], Base, from — to 400. war3map.w3u.
+• Psionic Pylon [hGpy] — Sight Radius (Night) [usin], Base, from — to 400. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Attack 1 - Damage Base [ua1b], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Attack 1 - Damage Number of Dice [ua1d], Base, from — to 1. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Attack 1 - Damage Sides per Die [ua1s], Base, from — to 1. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Acquisition Range [uacq], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Attacks Enabled [uaen], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Is a Building [ubdg], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Animation - Cast Backswing [ucbs], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Collision Size [ucol], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Animation - Cast Point [ucpt], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Defense Base [udef], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Death Time (seconds) [udtm], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Food Produced [ufma], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Formation Rank [ufor], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Gold Cost [ugol], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Hit Points Maximum (Base) [uhpm], Base, from — to 500. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Hit Points Regeneration Rate [uhpr], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Lumber Cost [ulum], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Mana Initial Amount [umpi], Base, from — to 1000. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Mana Maximum [umpm], Base, from — to 1000. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Mana Regeneration [umpr], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Height [umvh], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Speed Base [umvs], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Scaling Value [usca], Base, from — to 1. war3map.w3u.
+• Global Silence Aura Source [hGs1] — Sight Radius (Night) [usin], Base, from — to 0. war3map.w3u.
+• Global Silence Aura Source [hGs1] — usir [usir], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Attacks Enabled [uaen], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Gold Bounty Awarded - Base [ubba], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Button Position (X) [ubpx], Base, from — to 3. war3map.w3u.
+• Next page [hTNP] — Button Position (Y) [ubpy], Base, from — to 2. war3map.w3u.
+• Next page [hTNP] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Animation - Cast Backswing [ucbs], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Collision Size [ucol], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Animation - Cast Point [ucpt], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Death Type [udea], Base, from — to 1. war3map.w3u.
+• Next page [hTNP] — Death Time (seconds) [udtm], Base, from — to 0.1. war3map.w3u.
+• Next page [hTNP] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Gold Cost [ugol], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Hide Minimap Display [uhom], Base, from — to 1. war3map.w3u.
+• Next page [hTNP] — Hit Points Maximum (Base) [uhpm], Base, from — to 500000. war3map.w3u.
+• Next page [hTNP] — Lumber Cost [ulum], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Height Minimum [umvf], Base, from — to 20. war3map.w3u.
+• Next page [hTNP] — Height [umvh], Base, from — to 20. war3map.w3u.
+• Next page [hTNP] — Turn Rate [umvr], Base, from — to 3. war3map.w3u.
+• Next page [hTNP] — Speed Base [umvs], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Sight Radius (Day) [usid], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Sight Radius (Night) [usin], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Stock Maximum [usma], Base, from — to 1. war3map.w3u.
+• Next page [hTNP] — Stock Replenish Interval [usrg], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Selection Scale [ussc], Base, from — to 0. war3map.w3u.
+• Next page [hTNP] — Stock Start Delay [usst], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Attacks Enabled [uaen], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Gold Bounty Awarded - Base [ubba], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Button Position (X) [ubpx], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Button Position (Y) [ubpy], Base, from — to 2. war3map.w3u.
+• Random Hero [hTRZ] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Animation - Cast Backswing [ucbs], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Collision Size [ucol], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Animation - Cast Point [ucpt], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Death Type [udea], Base, from — to 1. war3map.w3u.
+• Random Hero [hTRZ] — Death Time (seconds) [udtm], Base, from — to 0.1. war3map.w3u.
+• Random Hero [hTRZ] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Gold Cost [ugol], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Hide Minimap Display [uhom], Base, from — to 1. war3map.w3u.
+• Random Hero [hTRZ] — Hit Points Maximum (Base) [uhpm], Base, from — to 500000. war3map.w3u.
+• Random Hero [hTRZ] — Lumber Cost [ulum], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Height Minimum [umvf], Base, from — to 20. war3map.w3u.
+• Random Hero [hTRZ] — Height [umvh], Base, from — to 20. war3map.w3u.
+• Random Hero [hTRZ] — Turn Rate [umvr], Base, from — to 3. war3map.w3u.
+• Random Hero [hTRZ] — Speed Base [umvs], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Sight Radius (Day) [usid], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Sight Radius (Night) [usin], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Stock Maximum [usma], Base, from — to 1. war3map.w3u.
+• Random Hero [hTRZ] — Stock Replenish Interval [usrg], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Selection Scale [ussc], Base, from — to 0. war3map.w3u.
+• Random Hero [hTRZ] — Stock Start Delay [usst], Base, from — to 0. war3map.w3u.
+• Marine [hXMr] — Attack 1 - Damage Base [ua1b], Base, from — to 39. war3map.w3u.
+• Marine [hXMr] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.25. war3map.w3u.
+• Marine [hXMr] — Attack 1 - Damage Number of Dice [ua1d], Base, from — to 3. war3map.w3u.
+• Marine [hXMr] — Attack 1 - Range [ua1r], Base, from — to 750. war3map.w3u.
+• Marine [hXMr] — Attack 1 - Damage Sides per Die [ua1s], Base, from — to 3. war3map.w3u.
+• Marine [hXMr] — Acquisition Range [uacq], Base, from — to 800. war3map.w3u.
+• Marine [hXMr] — Gold Bounty Awarded - Base [ubba], Base, from — to 37. war3map.w3u.
+• Marine [hXMr] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 1. war3map.w3u.
+• Marine [hXMr] — Build Time [ubld], Base, from — to 28. war3map.w3u.
+• Marine [hXMr] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.40000001. war3map.w3u.
+• Marine [hXMr] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 2. war3map.w3u.
+• Marine [hXMr] — Collision Size [ucol], Base, from — to 31. war3map.w3u.
+• Marine [hXMr] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.15000001. war3map.w3u.
+• Marine [hXMr] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Marine [hXMr] — Formation Rank [ufor], Base, from — to 0. war3map.w3u.
+• Marine [hXMr] — Gold Cost [ugol], Base, from — to 170. war3map.w3u.
+• Marine [hXMr] — Hit Points Maximum (Base) [uhpm], Base, from — to 600. war3map.w3u.
+• Marine [hXMr] — Lumber Bounty Awarded - Sides per Die [ulbs], Base, from — to 100. war3map.w3u.
+• Marine [hXMr] — Level [ulev], Base, from — to 2. war3map.w3u.
+• Marine [hXMr] — Lumber Cost [ulum], Base, from — to 0. war3map.w3u.
+• Marine [hXMr] — Turn Rate [umvr], Base, from — to 0.69999999. war3map.w3u.
+• Marine [hXMr] — Speed Base [umvs], Base, from — to 340. war3map.w3u.
+• Footman [hfoo] — Speed Base [umvs], Base, from 310 to 320. war3map.w3u.
+• Spell Dummy [hgr1] — Attack 1 - Damage Base [ua1b], Base, from — to 0. war3map.w3u.
+• Spell Dummy [hgr1] — Attack 1 - Damage Number of Dice [ua1d], Base, from — to 1. war3map.w3u.
+• Spell Dummy [hgr1] — Attack 1 - Damage Sides per Die [ua1s], Base, from — to 1. war3map.w3u.
+• Spell Dummy [hgr1] — Acquisition Range [uacq], Base, from — to 0. war3map.w3u.
+• Spell Dummy [hgr1] — Attacks Enabled [uaen], Base, from — to 0. war3map.w3u.
+• Spell Dummy [hgr1] — Animation - Cast Backswing [ucbs], Base, from — to 0. war3map.w3u.
+• Spell Dummy [hgr1] — Collision Size [ucol], Base, from — to 0. war3map.w3u.
+• Spell Dummy [hgr1] — Animation - Cast Point [ucpt], Base, from — to 0. war3map.w3u.
+• Spell Dummy [hgr1] — Defense Base [udef], Base, from — to 0. war3map.w3u.
+• Spell Dummy [hgr1] — Hit Points Maximum (Base) [uhpm], Base, from — to 500. war3map.w3u.
+• Spell Dummy [hgr1] — Hit Points Regeneration Rate [uhpr], Base, from — to 0. war3map.w3u.
+• Spell Dummy [hgr1] — Mana Initial Amount [umpi], Base, from — to 1000. war3map.w3u.
+• Spell Dummy [hgr1] — Mana Maximum [umpm], Base, from — to 1000. war3map.w3u.
+• Spell Dummy [hgr1] — Mana Regeneration [umpr], Base, from — to 0. war3map.w3u.
+• Spell Dummy [hgr1] — Height [umvh], Base, from — to 0. war3map.w3u.
+• Spell Dummy [hgr1] — Speed Base [umvs], Base, from — to 0. war3map.w3u.
+• Spell Dummy [hgr1] — Scaling Value [usca], Base, from — to 1. war3map.w3u.
+• Carry Tavern Site [hhou] — Build Time [ubld], Base, from 35* to 45. war3map.w3u.
+• Carry Tavern Site [hhou] — Gold Cost [ugol], Base, from 80* to 300. war3map.w3u.
+• Carry Tavern Site [hhou] — Lumber Cost [ulum], Base, from 20* to 0. war3map.w3u.
+• Shadow Step Vision [hkRv] — Attacks Enabled [uaen], Base, from — to 0. war3map.w3u.
+• Shadow Step Vision [hkRv] — Gold Bounty Awarded - Base [ubba], Base, from — to 0. war3map.w3u.
+• Shadow Step Vision [hkRv] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 0. war3map.w3u.
+• Shadow Step Vision [hkRv] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 0. war3map.w3u.
+• Shadow Step Vision [hkRv] — Animation - Cast Backswing [ucbs], Base, from — to 0. war3map.w3u.
+• Shadow Step Vision [hkRv] — Collision Size [ucol], Base, from — to 8. war3map.w3u.
+• Shadow Step Vision [hkRv] — Animation - Cast Point [ucpt], Base, from — to 0. war3map.w3u.
+• Shadow Step Vision [hkRv] — Death Type [udea], Base, from — to 0. war3map.w3u.
+• Shadow Step Vision [hkRv] — Death Time (seconds) [udtm], Base, from — to 0.1. war3map.w3u.
+• Shadow Step Vision [hkRv] — Can Flee [ufle], Base, from — to 0. war3map.w3u.
+• Shadow Step Vision [hkRv] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Shadow Step Vision [hkRv] — Gold Cost [ugol], Base, from — to 50. war3map.w3u.
+• Shadow Step Vision [hkRv] — Hit Points Maximum (Base) [uhpm], Base, from — to 500000. war3map.w3u.
+• Shadow Step Vision [hkRv] — Hit Points Regeneration Rate [uhpr], Base, from — to 0. war3map.w3u.
+• Shadow Step Vision [hkRv] — Mana Initial Amount [umpi], Base, from — to 100000. war3map.w3u.
+• Shadow Step Vision [hkRv] — Mana Maximum [umpm], Base, from — to 100000. war3map.w3u.
+• Shadow Step Vision [hkRv] — Speed Base [umvs], Base, from — to 0. war3map.w3u.
+• Shadow Step Vision [hkRv] — Sight Radius (Day) [usid], Base, from — to 563. war3map.w3u.
+• Shadow Step Vision [hkRv] — Sight Radius (Night) [usin], Base, from — to 563. war3map.w3u.
+• Militia [hmil] — Attack 1 - Cooldown Time [ua1c], Base, from 1.55 to 1.1. war3map.w3u.
+• Militia [hmil] — Defense Base [udef], Base, from 4* to 0. war3map.w3u.
+• Militia [hmil] — Hit Points Maximum (Base) [uhpm], Base, from 550 to 950. war3map.w3u.
+• Ball [hor1] — Attacks Enabled [uaen], Base, from — to 0. war3map.w3u.
+• Ball [hor1] — Collision Size [ucol], Base, from — to 0. war3map.w3u.
+• Ball [hor1] — Can Flee [ufle], Base, from — to 0. war3map.w3u.
+• Ball [hor1] — Food Produced [ufma], Base, from — to 0. war3map.w3u.
+• Ball [hor1] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Ball [hor1] — Height [umvh], Base, from — to 30. war3map.w3u.
+• Ball [hor1] — Turn Rate [umvr], Base, from — to 0.1. war3map.w3u.
+• Ball [hor1] — Speed Base [umvs], Base, from — to 0. war3map.w3u.
+• Ball [hor1] — Maximum Pitch Angle (degrees) [umxp], Base, from — to 0. war3map.w3u.
+• Ball [hor1] — Maximum Roll Angle (degrees) [umxr], Base, from — to 0. war3map.w3u.
+• Ball [hor1] — Scaling Value [usca], Base, from — to 1.9. war3map.w3u.
+• Ball [hor1] — Sight Radius (Day) [usid], Base, from — to 550. war3map.w3u.
+• Ball [hor1] — Sight Radius (Night) [usin], Base, from — to 550. war3map.w3u.
+• Orianna Protect Orb [hor2] — Attacks Enabled [uaen], Base, from — to 0. war3map.w3u.
+• Orianna Protect Orb [hor2] — Collision Size [ucol], Base, from — to 0. war3map.w3u.
+• Orianna Protect Orb [hor2] — Can Flee [ufle], Base, from — to 0. war3map.w3u.
+• Orianna Protect Orb [hor2] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Orianna Protect Orb [hor2] — Height [umvh], Base, from — to 30. war3map.w3u.
+• Orianna Protect Orb [hor2] — Turn Rate [umvr], Base, from — to 0.1. war3map.w3u.
+• Orianna Protect Orb [hor2] — Speed Base [umvs], Base, from — to 0. war3map.w3u.
+• Orianna Protect Orb [hor2] — Maximum Pitch Angle (degrees) [umxp], Base, from — to 0. war3map.w3u.
+• Orianna Protect Orb [hor2] — Maximum Roll Angle (degrees) [umxr], Base, from — to 0. war3map.w3u.
+• Orianna Protect Orb [hor2] — Scaling Value [usca], Base, from — to 1.9. war3map.w3u.
+• Orianna Protect Orb [hor2] — Sight Radius (Day) [usid], Base, from — to 550. war3map.w3u.
+• Orianna Protect Orb [hor2] — Sight Radius (Night) [usin], Base, from — to 550. war3map.w3u.
+• Caster [hor3] — Attacks Enabled [uaen], Base, from — to 0. war3map.w3u.
+• Caster [hor3] — Animation - Cast Backswing [ucbs], Base, from — to 0. war3map.w3u.
+• Caster [hor3] — Collision Size [ucol], Base, from — to 0. war3map.w3u.
+• Caster [hor3] — Animation - Cast Point [ucpt], Base, from — to 0. war3map.w3u.
+• Caster [hor3] — Can Flee [ufle], Base, from — to 0. war3map.w3u.
+• Caster [hor3] — Food Produced [ufma], Base, from — to 0. war3map.w3u.
+• Caster [hor3] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Caster [hor3] — Mana Initial Amount [umpi], Base, from — to 1000. war3map.w3u.
+• Caster [hor3] — Mana Maximum [umpm], Base, from — to 1000. war3map.w3u.
+• Caster [hor3] — Height [umvh], Base, from — to 30. war3map.w3u.
+• Caster [hor3] — Turn Rate [umvr], Base, from — to 0.1. war3map.w3u.
+• Caster [hor3] — Speed Base [umvs], Base, from — to 0. war3map.w3u.
+• Caster [hor3] — Maximum Pitch Angle (degrees) [umxp], Base, from — to 0. war3map.w3u.
+• Caster [hor3] — Maximum Roll Angle (degrees) [umxr], Base, from — to 0. war3map.w3u.
+• Caster [hor3] — Scaling Value [usca], Base, from — to 0.0099999998. war3map.w3u.
+• Caster [hor3] — Sight Radius (Day) [usid], Base, from — to 1e+09. war3map.w3u.
+• Caster [hor3] — Sight Radius (Night) [usin], Base, from — to 1e+09. war3map.w3u.
+• Spellbreaker [hspt] — Hit Points Maximum (Base) [uhpm], Base, from 650* to 700. war3map.w3u.
+• Destiny Detection [ht46] — Acquisition Range [uacq], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Attacks Enabled [uaen], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Gold Bounty Awarded - Base [ubba], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Animation - Blend Time (seconds) [uble], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Animation - Cast Backswing [ucbs], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Collision Size [ucol], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Animation - Cast Point [ucpt], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Death Type [udea], Base, from — to 2. war3map.w3u.
+• Destiny Detection [ht46] — Defense Upgrade Bonus [udup], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Hit Points Maximum (Base) [uhpm], Base, from — to 100. war3map.w3u.
+• Destiny Detection [ht46] — Hit Points Regeneration Rate [uhpr], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Projectile Impact - Z [uimz], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Projectile Launch - Z [ulpz], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Height Minimum [umvf], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Height [umvh], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Turn Rate [umvr], Base, from — to 3. war3map.w3u.
+• Destiny Detection [ht46] — Maximum Pitch Angle (degrees) [umxp], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Maximum Roll Angle (degrees) [umxr], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Propulsion Window (degrees) [uprw], Base, from — to 1. war3map.w3u.
+• Destiny Detection [ht46] — Shadow Image - Height [ushh], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Shadow Image - Width [ushw], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Shadow Image - Center X [ushx], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Shadow Image - Center Y [ushy], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Sight Radius (Day) [usid], Base, from — to 0. war3map.w3u.
+• Destiny Detection [ht46] — Sight Radius (Night) [usin], Base, from — to 0. war3map.w3u.
+• Lantern [htf4] — Attacks Enabled [uaen], Base, from — to 0. war3map.w3u.
+• Lantern [htf4] — Tinting Color 3 (Blue) [uclb], Base, from — to 255. war3map.w3u.
+• Lantern [htf4] — Tinting Color 2 (Green) [uclg], Base, from — to 255. war3map.w3u.
+• Lantern [htf4] — Tinting Color 1 (Red) [uclr], Base, from — to 255. war3map.w3u.
+• Lantern [htf4] — Collision Size [ucol], Base, from — to 0. war3map.w3u.
+• Lantern [htf4] — Can Flee [ufle], Base, from — to 0. war3map.w3u.
+• Lantern [htf4] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Lantern [htf4] — Turn Rate [umvr], Base, from — to 0.1. war3map.w3u.
+• Lantern [htf4] — Speed Base [umvs], Base, from — to 1. war3map.w3u.
+• Lantern [htf4] — Maximum Pitch Angle (degrees) [umxp], Base, from — to 0. war3map.w3u.
+• Lantern [htf4] — Maximum Roll Angle (degrees) [umxr], Base, from — to 0. war3map.w3u.
+• Lantern [htf4] — Scaling Value [usca], Base, from — to 0.80000001. war3map.w3u.
+• Lantern [htf4] — Sight Radius (Day) [usid], Base, from — to 400. war3map.w3u.
+• Lantern [htf4] — Sight Radius (Night) [usin], Base, from — to 400. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Acquisition Range [uacq], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Attacks Enabled [uaen], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Gold Bounty Awarded - Base [ubba], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Animation - Blend Time (seconds) [uble], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Animation - Cast Backswing [ucbs], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Collision Size [ucol], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Animation - Cast Point [ucpt], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Death Type [udea], Base, from — to 2. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Defense Upgrade Bonus [udup], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Hit Points Maximum (Base) [uhpm], Base, from — to 100. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Hit Points Regeneration Rate [uhpr], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Projectile Impact - Z [uimz], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Projectile Launch - Z [ulpz], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Height Minimum [umvf], Base, from — to 60. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Height [umvh], Base, from — to 60. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Turn Rate [umvr], Base, from — to 3. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Maximum Pitch Angle (degrees) [umxp], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Maximum Roll Angle (degrees) [umxr], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Propulsion Window (degrees) [uprw], Base, from — to 1. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Scaling Value [usca], Base, from — to 1. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Shadow Image - Height [ushh], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Shadow Image - Width [ushw], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Shadow Image - Center X [ushx], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Shadow Image - Center Y [ushy], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Sight Radius (Day) [usid], Base, from — to 0. war3map.w3u.
+• Wild Orb Projectile (Dummy) [htz1] — Sight Radius (Night) [usin], Base, from — to 0. war3map.w3u.
+• Armor Shop [n004] — Scaling Value [usca], Base, from 1* to 0.80000001. war3mapskin.w3u.
+• Armor Shop [n004] — Selection Scale [ussc], Base, from 3.5 to 2.9000001. war3mapskin.w3u.
+• Owl Scout [n00B] — Attack 1 - Range [ua1r], Base, from 650 to 700. war3map.w3u.
+• Earth [n00J] — Attack 1 - Range [ua1r], Base, from 200 to 250. war3map.w3u.
+• Earth [n00J] — Attack 1 - Projectile Speed [ua1z], Base, from — to 1200. war3map.w3u.
+• Storm [n00L] — Attack 1 - Range [ua1r], Base, from 550 to 600. war3map.w3u.
+• Granite Golem [n00U] — Hit Points Regeneration Rate [uhpr], Base, from 20 to 15. war3map.w3u.
+• Granite Golem [n00U] — Level [ulev], Base, from 15 to 20. war3map.w3u.
+• Granite Golem [n00U] — Mana Initial Amount [umpi], Base, from 1750 to 1500. war3map.w3u.
+• Granite Golem [n00U] — Mana Maximum [umpm], Base, from 1750 to 1500. war3map.w3u.
+• Granite Golem [n00U] — Mana Regeneration [umpr], Base, from 10 to 5. war3map.w3u.
+• Granite Golem [n00U] — Stock Replenish Interval [usrg], Base, from 0 to 99999. war3map.w3u.
+• Granite Golem [n00U] — Stock Start Delay [usst], Base, from 0 to 1800. war3map.w3u.
+• Owl Scout [n00W] — Attack 1 - Animation Backswing Point [ubs1], Base, from 0.40000001 to 0.2. war3map.w3u.
+• Owl Scout [n00W] — Attack 1 - Animation Damage Point [udp1], Base, from 0.40000001 to 0.2. war3map.w3u.
+• Owl Scout [n00X] — Attack 1 - Range [ua1r], Base, from 550 to 600. war3map.w3u.
+• Fire [n00Y] — Attack 1 - Range [ua1r], Base, from 250 to 300. war3map.w3u.
+• Fire [n00Y] — Attack 1 - Projectile Speed [ua1z], Base, from — to 1200. war3map.w3u.
+• Hero Tavern [n01A] — Sight Radius (Day) [usid], Base, from 100 to 0. war3map.w3u.
+• Hero Tavern [n01A] — Sight Radius (Night) [usin], Base, from 100 to 0. war3map.w3u.
+• Weapons Shop [n01B] — Scaling Value [usca], Base, from 1* to 0.80000001. war3mapskin.w3u.
+• Weapons Shop [n01B] — Selection Scale [ussc], Base, from 3.5 to 2.5. war3mapskin.w3u.
+• Night Terror [n01P] — Level [ulev], Base, from 20 to 50. war3map.w3u.
+• Night Terror [n01P] — Stock Start Delay [usst], Base, from 3000 to 3600. war3map.w3u.
+• Pocket Factory [n02F] — Gold Bounty Awarded - Base [ubba], Base, from — to 45. war3map.w3u.
+• Pocket Factory [n02F] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 6. war3map.w3u.
+• Pocket Factory [n02F] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 3. war3map.w3u.
+• Pocket Factory [n02F] — Collision Size [ucol], Base, from — to 40. war3map.w3u.
+• Pocket Factory [n02F] — Hit Points Maximum (Base) [uhpm], Base, from — to 750. war3map.w3u.
+• Pocket Factory [n02F] — Level [ulev], Base, from — to 5. war3map.w3u.
+• Pocket Factory [n02F] — Mana Initial Amount [umpi], Base, from — to 500. war3map.w3u.
+• Pocket Factory [n02F] — Mana Maximum [umpm], Base, from — to 500. war3map.w3u.
+• Pocket Factory [n02F] — Mana Regeneration [umpr], Base, from — to 1.5. war3map.w3u.
+• SD Tavern [n02I] — Scaling Value [usca], Base, from 0.60000002 to 0.80000001. war3mapskin.w3u.
+• SD Tavern [n02I] — Sight Radius (Day) [usid], Base, from 100 to 0. war3map.w3u.
+• SD Tavern [n02I] — Sight Radius (Night) [usin], Base, from 100 to 0. war3map.w3u.
+• Pocket Factory [n030] — Gold Bounty Awarded - Base [ubba], Base, from — to 50. war3map.w3u.
+• Pocket Factory [n030] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 6. war3map.w3u.
+• Pocket Factory [n030] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 3. war3map.w3u.
+• Pocket Factory [n030] — Collision Size [ucol], Base, from — to 40. war3map.w3u.
+• Pocket Factory [n030] — Hit Points Maximum (Base) [uhpm], Base, from — to 900. war3map.w3u.
+• Pocket Factory [n030] — Level [ulev], Base, from — to 5. war3map.w3u.
+• Pocket Factory [n030] — Mana Initial Amount [umpi], Base, from — to 750. war3map.w3u.
+• Pocket Factory [n030] — Mana Maximum [umpm], Base, from — to 750. war3map.w3u.
+• Pocket Factory [n030] — Mana Regeneration [umpr], Base, from — to 2. war3map.w3u.
+• Pocket Factory [n031] — Gold Bounty Awarded - Base [ubba], Base, from — to 20. war3map.w3u.
+• Pocket Factory [n031] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 6. war3map.w3u.
+• Pocket Factory [n031] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 3. war3map.w3u.
+• Pocket Factory [n031] — Defense Base [udef], Base, from — to 2. war3map.w3u.
+• Pocket Factory [n031] — Mana Maximum [umpm], Base, from — to 350. war3map.w3u.
+• Pocket Factory [n031] — Mana Regeneration [umpr], Base, from — to 1. war3map.w3u.
+• Pocket Factory [n031] — Priority [upri], Base, from — to 3. war3map.w3u.
+• Pocket Factory [n032] — Gold Bounty Awarded - Base [ubba], Base, from — to 45. war3map.w3u.
+• Pocket Factory [n032] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 6. war3map.w3u.
+• Pocket Factory [n032] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 3. war3map.w3u.
+• Pocket Factory [n032] — Hit Points Maximum (Base) [uhpm], Base, from — to 450. war3map.w3u.
+• Pocket Factory [n032] — Mana Maximum [umpm], Base, from — to 400. war3map.w3u.
+• Pocket Factory [n032] — Mana Regeneration [umpr], Base, from — to 1.2. war3map.w3u.
+• Pocket Factory [n032] — Priority [upri], Base, from — to 3. war3map.w3u.
+• Owl Scout [n03G] — Attack 1 - Range [ua1r], Base, from 500 to 550. war3map.w3u.
+• Owl Scout [n03H] — Attack 1 - Range [ua1r], Base, from 600 to 650. war3map.w3u.
+• Nightmare 1 [n05K] — Attack 1 - Damage Base [ua1b], Base, from 17 to 16. war3map.w3u.
+• Hook Merchant [n0HK] — Animation - Cast Backswing [ucbs], Base, from — to 0.1. war3map.w3u.
+• Hook Merchant [n0HK] — Collision Size [ucol], Base, from — to 32. war3map.w3u.
+• Hook Merchant [n0HK] — Priority [upri], Base, from — to 2. war3map.w3u.
+• Raging Bear [n5b1] — Attack 1 - Damage Base [ua1b], Base, from — to 33. war3map.w3u.
+• Raging Bear [n5b1] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.2. war3map.w3u.
+• Raging Bear [n5b1] — Attack 1 - Range [ua1r], Base, from — to 145. war3map.w3u.
+• Raging Bear [n5b1] — Gold Bounty Awarded - Base [ubba], Base, from — to 34. war3map.w3u.
+• Raging Bear [n5b1] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 1. war3map.w3u.
+• Raging Bear [n5b1] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.30000001. war3map.w3u.
+• Raging Bear [n5b1] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 5. war3map.w3u.
+• Raging Bear [n5b1] — Animation - Cast Backswing [ucbs], Base, from — to 0.30000001. war3map.w3u.
+• Raging Bear [n5b1] — Defense Base [udef], Base, from — to 5. war3map.w3u.
+• Raging Bear [n5b1] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Raging Bear [n5b1] — Hit Points Maximum (Base) [uhpm], Base, from — to 1100. war3map.w3u.
+• Raging Bear [n5b1] — Level [ulev], Base, from — to 2. war3map.w3u.
+• Raging Bear [n5b1] — Speed Base [umvs], Base, from — to 330. war3map.w3u.
+• Raging Bear [n5b1] — Scaling Value [usca], Base, from — to 1. war3mapskin.w3u.
+• Raging Bear [n5b1] — Selection Scale [ussc], Base, from — to 2. war3mapskin.w3u.
+• Spirit Bear [n5b3] — Attack 1 - Damage Base [ua1b], Base, from — to 43. war3map.w3u.
+• Spirit Bear [n5b3] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.25. war3map.w3u.
+• Spirit Bear [n5b3] — Attack 1 - Range [ua1r], Base, from — to 150. war3map.w3u.
+• Spirit Bear [n5b3] — Gold Bounty Awarded - Base [ubba], Base, from — to 44. war3map.w3u.
+• Spirit Bear [n5b3] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 2. war3map.w3u.
+• Spirit Bear [n5b3] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.2. war3map.w3u.
+• Spirit Bear [n5b3] — Animation - Cast Backswing [ucbs], Base, from — to 0.2. war3map.w3u.
+• Spirit Bear [n5b3] — Collision Size [ucol], Base, from — to 40. war3map.w3u.
+• Spirit Bear [n5b3] — Animation - Cast Point [ucpt], Base, from — to 0.2. war3map.w3u.
+• Spirit Bear [n5b3] — Defense Base [udef], Base, from — to 5. war3map.w3u.
+• Spirit Bear [n5b3] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.2. war3map.w3u.
+• Spirit Bear [n5b3] — Hit Points Maximum (Base) [uhpm], Base, from — to 1650. war3map.w3u.
+• Spirit Bear [n5b3] — Level [ulev], Base, from — to 4. war3map.w3u.
+• Spirit Bear [n5b3] — Speed Base [umvs], Base, from — to 340. war3map.w3u.
+• Spirit Bear [n5b3] — Scaling Value [usca], Base, from — to 1.05. war3mapskin.w3u.
+• Spirit Bear [n5b3] — Selection Scale [ussc], Base, from — to 2.3. war3mapskin.w3u.
+• Misha [n5b4] — Attack 1 - Damage Base [ua1b], Base, from — to 50. war3map.w3u.
+• Misha [n5b4] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.25. war3map.w3u.
+• Misha [n5b4] — Attack 1 - Range [ua1r], Base, from — to 150. war3map.w3u.
+• Misha [n5b4] — Gold Bounty Awarded - Base [ubba], Base, from — to 55. war3map.w3u.
+• Misha [n5b4] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 3. war3map.w3u.
+• Misha [n5b4] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.30000001. war3map.w3u.
+• Misha [n5b4] — Defense Base [udef], Base, from — to 7. war3map.w3u.
+• Misha [n5b4] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Misha [n5b4] — Hit Points Maximum (Base) [uhpm], Base, from — to 2475. war3map.w3u.
+• Misha [n5b4] — Level [ulev], Base, from — to 6. war3map.w3u.
+• Misha [n5b4] — Speed Base [umvs], Base, from — to 310. war3map.w3u.
+• Misha [n5b4] — Scaling Value [usca], Base, from — to 1.2. war3mapskin.w3u.
+• Misha [n5b4] — Selection Scale [ussc], Base, from — to 2.5999999. war3mapskin.w3u.
+• Quilbeast [n5p1] — Attack 1 - Damage Base [ua1b], Base, from — to 14. war3map.w3u.
+• Quilbeast [n5p1] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.2. war3map.w3u.
+• Quilbeast [n5p1] — Attack 1 - Damage Sides per Die [ua1s], Base, from — to 2. war3map.w3u.
+• Quilbeast [n5p1] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.40000001. war3map.w3u.
+• Quilbeast [n5p1] — Defense Base [udef], Base, from — to 3. war3map.w3u.
+• Quilbeast [n5p1] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.40000001. war3map.w3u.
+• Quilbeast [n5p1] — Defense Upgrade Bonus [udup], Base, from — to 0. war3map.w3u.
+• Quilbeast [n5p1] — Hit Points Maximum (Base) [uhpm], Base, from — to 624. war3map.w3u.
+• Quilbeast [n5p1] — Level [ulev], Base, from — to 2. war3map.w3u.
+• Quilbeast [n5p1] — Speed Base [umvs], Base, from — to 320. war3map.w3u.
+• Quilbeast [n5p1] — Scaling Value [usca], Base, from — to 0.89999998. war3mapskin.w3u.
+• Dire Quilbeast [n5p2] — Attack 1 - Damage Base [ua1b], Base, from — to 26. war3map.w3u.
+• Dire Quilbeast [n5p2] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.2. war3map.w3u.
+• Dire Quilbeast [n5p2] — Attack 1 - Range [ua1r], Base, from — to 625. war3map.w3u.
+• Dire Quilbeast [n5p2] — Gold Bounty Awarded - Base [ubba], Base, from — to 25. war3map.w3u.
+• Dire Quilbeast [n5p2] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 4. war3map.w3u.
+• Dire Quilbeast [n5p2] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.30000001. war3map.w3u.
+• Dire Quilbeast [n5p2] — Animation - Cast Backswing [ucbs], Base, from — to 0.2. war3map.w3u.
+• Dire Quilbeast [n5p2] — Animation - Cast Point [ucpt], Base, from — to 0.2. war3map.w3u.
+• Dire Quilbeast [n5p2] — Defense Base [udef], Base, from — to 1. war3map.w3u.
+• Dire Quilbeast [n5p2] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Dire Quilbeast [n5p2] — Defense Upgrade Bonus [udup], Base, from — to 0. war3map.w3u.
+• Dire Quilbeast [n5p2] — Hit Points Maximum (Base) [uhpm], Base, from — to 700. war3map.w3u.
+• Dire Quilbeast [n5p2] — Level [ulev], Base, from — to 2. war3map.w3u.
+• Dire Quilbeast [n5p2] — Speed Base [umvs], Base, from — to 320. war3map.w3u.
+• Dire Quilbeast [n5p2] — Scaling Value [usca], Base, from — to 0.89999998. war3mapskin.w3u.
+• Raging Quilbeast [n5p3] — Attack 1 - Damage Base [ua1b], Base, from — to 42. war3map.w3u.
+• Raging Quilbeast [n5p3] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.3. war3map.w3u.
+• Raging Quilbeast [n5p3] — Attack 1 - Range [ua1r], Base, from — to 625. war3map.w3u.
+• Raging Quilbeast [n5p3] — Gold Bounty Awarded - Base [ubba], Base, from — to 29. war3map.w3u.
+• Raging Quilbeast [n5p3] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 3. war3map.w3u.
+• Raging Quilbeast [n5p3] — Animation - Cast Backswing [ucbs], Base, from — to 0.2. war3map.w3u.
+• Raging Quilbeast [n5p3] — Collision Size [ucol], Base, from — to 32. war3map.w3u.
+• Raging Quilbeast [n5p3] — Animation - Cast Point [ucpt], Base, from — to 0.2. war3map.w3u.
+• Raging Quilbeast [n5p3] — Defense Base [udef], Base, from — to 3. war3map.w3u.
+• Raging Quilbeast [n5p3] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Raging Quilbeast [n5p3] — Defense Upgrade Bonus [udup], Base, from — to 0. war3map.w3u.
+• Raging Quilbeast [n5p3] — Hit Points Maximum (Base) [uhpm], Base, from — to 810. war3map.w3u.
+• Raging Quilbeast [n5p3] — Level [ulev], Base, from — to 3. war3map.w3u.
+• Raging Quilbeast [n5p3] — Speed Base [umvs], Base, from — to 320. war3map.w3u.
+• Raging Quilbeast [n5p3] — Scaling Value [usca], Base, from — to 1.25. war3mapskin.w3u.
+• Raging Quilbeast [n5p3] — Selection Scale [ussc], Base, from — to 1.7. war3mapskin.w3u.
+• Raging Quilbeast [n5p4] — Attack 1 - Damage Base [ua1b], Base, from — to 45. war3map.w3u.
+• Raging Quilbeast [n5p4] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.3. war3map.w3u.
+• Raging Quilbeast [n5p4] — Attack 1 - Range [ua1r], Base, from — to 675. war3map.w3u.
+• Raging Quilbeast [n5p4] — Acquisition Range [uacq], Base, from — to 650. war3map.w3u.
+• Raging Quilbeast [n5p4] — Gold Bounty Awarded - Base [ubba], Base, from — to 35. war3map.w3u.
+• Raging Quilbeast [n5p4] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 3. war3map.w3u.
+• Raging Quilbeast [n5p4] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.30000001. war3map.w3u.
+• Raging Quilbeast [n5p4] — Animation - Cast Backswing [ucbs], Base, from — to 0.2. war3map.w3u.
+• Raging Quilbeast [n5p4] — Collision Size [ucol], Base, from — to 32. war3map.w3u.
+• Raging Quilbeast [n5p4] — Animation - Cast Point [ucpt], Base, from — to 0.2. war3map.w3u.
+• Raging Quilbeast [n5p4] — Defense Base [udef], Base, from — to 3. war3map.w3u.
+• Raging Quilbeast [n5p4] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Raging Quilbeast [n5p4] — Defense Upgrade Bonus [udup], Base, from — to 0. war3map.w3u.
+• Raging Quilbeast [n5p4] — Hit Points Maximum (Base) [uhpm], Base, from — to 850. war3map.w3u.
+• Raging Quilbeast [n5p4] — Level [ulev], Base, from — to 3. war3map.w3u.
+• Raging Quilbeast [n5p4] — Speed Base [umvs], Base, from — to 320. war3map.w3u.
+• Raging Quilbeast [n5p4] — Scaling Value [usca], Base, from — to 1.25. war3mapskin.w3u.
+• Raging Quilbeast [n5p4] — Selection Scale [ussc], Base, from — to 1.7. war3mapskin.w3u.
+• Berserk Quilbeast [n5p5] — Attack 1 - Damage Base [ua1b], Base, from — to 58. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Attack 1 - Range [ua1r], Base, from — to 700. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Acquisition Range [uacq], Base, from — to 700. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Gold Bounty Awarded - Base [ubba], Base, from — to 45. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 3. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Animation - Cast Backswing [ucbs], Base, from — to 0.2. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Tinting Color 3 (Blue) [uclb], Base, from — to 100. war3mapskin.w3u.
+• Berserk Quilbeast [n5p5] — Collision Size [ucol], Base, from — to 32. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Animation - Cast Point [ucpt], Base, from — to 0.2. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Defense Base [udef], Base, from — to 5. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Defense Upgrade Bonus [udup], Base, from — to 0. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Hit Points Maximum (Base) [uhpm], Base, from — to 900. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Level [ulev], Base, from — to 3. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Speed Base [umvs], Base, from — to 320. war3map.w3u.
+• Berserk Quilbeast [n5p5] — Scaling Value [usca], Base, from — to 1.1. war3mapskin.w3u.
+• Berserk Quilbeast [n5p6] — Attack 1 - Damage Base [ua1b], Base, from — to 62. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.3. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Attack 1 - Range [ua1r], Base, from — to 750. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Acquisition Range [uacq], Base, from — to 750. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Gold Bounty Awarded - Base [ubba], Base, from — to 48. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 5. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Animation - Cast Backswing [ucbs], Base, from — to 0.2. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Tinting Color 1 (Red) [uclr], Base, from — to 0. war3mapskin.w3u.
+• Berserk Quilbeast [n5p6] — Collision Size [ucol], Base, from — to 32. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Animation - Cast Point [ucpt], Base, from — to 0.2. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Defense Base [udef], Base, from — to 6. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Hit Points Maximum (Base) [uhpm], Base, from — to 1000. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Level [ulev], Base, from — to 4. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Speed Base [umvs], Base, from — to 320. war3map.w3u.
+• Berserk Quilbeast [n5p6] — Scaling Value [usca], Base, from — to 1.25. war3mapskin.w3u.
+• Berserk Quilbeast [n5p6] — Selection Scale [ussc], Base, from — to 2.2. war3mapskin.w3u.
+• Treant [n5t1] — Attack 1 - Damage Base [ua1b], Base, from — to 24. war3map.w3u.
+• Treant [n5t1] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.5. war3map.w3u.
+• Treant [n5t1] — Gold Bounty Awarded - Base [ubba], Base, from — to 18. war3map.w3u.
+• Treant [n5t1] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 2. war3map.w3u.
+• Treant [n5t1] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.30000001. war3map.w3u.
+• Treant [n5t1] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 2. war3map.w3u.
+• Treant [n5t1] — Defense Base [udef], Base, from — to 2. war3map.w3u.
+• Treant [n5t1] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Treant [n5t1] — Hit Points Maximum (Base) [uhpm], Base, from — to 585. war3map.w3u.
+• Treant [n5t1] — Speed Base [umvs], Base, from — to 340. war3map.w3u.
+• Treant [n5t1] — Selection Scale [ussc], Base, from — to 1.3. war3mapskin.w3u.
+• Treant [n5t2] — Attack 1 - Damage Base [ua1b], Base, from — to 30. war3map.w3u.
+• Treant [n5t2] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.5. war3map.w3u.
+• Treant [n5t2] — Gold Bounty Awarded - Base [ubba], Base, from — to 19. war3map.w3u.
+• Treant [n5t2] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 2. war3map.w3u.
+• Treant [n5t2] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.30000001. war3map.w3u.
+• Treant [n5t2] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 2. war3map.w3u.
+• Treant [n5t2] — Defense Base [udef], Base, from — to 3. war3map.w3u.
+• Treant [n5t2] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Treant [n5t2] — Hit Points Maximum (Base) [uhpm], Base, from — to 700. war3map.w3u.
+• Treant [n5t2] — Turn Rate [umvr], Base, from — to 0.60000002. war3map.w3u.
+• Treant [n5t2] — Speed Base [umvs], Base, from — to 370. war3map.w3u.
+• Treant [n5t2] — Scaling Value [usca], Base, from — to 1.1. war3mapskin.w3u.
+• Treant [n5t2] — Selection Scale [ussc], Base, from — to 1.3. war3mapskin.w3u.
+• Treant [n5t3] — Attack 1 - Damage Base [ua1b], Base, from — to 40. war3map.w3u.
+• Treant [n5t3] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.3. war3map.w3u.
+• Treant [n5t3] — Attack 1 - Range [ua1r], Base, from — to 150. war3map.w3u.
+• Treant [n5t3] — Gold Bounty Awarded - Base [ubba], Base, from — to 25. war3map.w3u.
+• Treant [n5t3] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 2. war3map.w3u.
+• Treant [n5t3] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.30000001. war3map.w3u.
+• Treant [n5t3] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 2. war3map.w3u.
+• Treant [n5t3] — Defense Base [udef], Base, from — to 3. war3map.w3u.
+• Treant [n5t3] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Treant [n5t3] — Hit Points Maximum (Base) [uhpm], Base, from — to 800. war3map.w3u.
+• Treant [n5t3] — Hit Points Regeneration Rate [uhpr], Base, from — to 2. war3map.w3u.
+• Treant [n5t3] — Turn Rate [umvr], Base, from — to 0.60000002. war3map.w3u.
+• Treant [n5t3] — Speed Base [umvs], Base, from — to 395. war3map.w3u.
+• Treant [n5t3] — Scaling Value [usca], Base, from — to 1.2. war3mapskin.w3u.
+• Treant [n5t3] — Selection Scale [ussc], Base, from — to 1.3. war3mapskin.w3u.
+• Carry Altar [n66A] — Acquisition Range [uacq], Base, from — to 550. war3map.w3u.
+• Carry Altar [n66A] — Scaling Value [usca], Base, from — to 0.85000002. war3mapskin.w3u.
+• Carry Altar [n66A] — Sight Radius (Day) [usid], Base, from — to 0. war3map.w3u.
+• Carry Altar [n66A] — Sight Radius (Night) [usin], Base, from — to 0. war3map.w3u.
+• Carry Altar [n66A] — Selection Scale [ussc], Base, from — to 2.5. war3mapskin.w3u.
+• Carry Altar [n66A] — Team Color [utco], Base, from — to 8. war3map.w3u.
+• Stalker [nStk] — Attack 1 - Damage Base [ua1b], Base, from — to 12. war3map.w3u.
+• Stalker [nStk] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.34. war3map.w3u.
+• Stalker [nStk] — Attack 1 - Damage Number of Dice [ua1d], Base, from — to 1. war3map.w3u.
+• Stalker [nStk] — Attack 1 - Range [ua1r], Base, from — to 600. war3map.w3u.
+• Stalker [nStk] — Attack 1 - Damage Sides per Die [ua1s], Base, from — to 1. war3map.w3u.
+• Stalker [nStk] — Attack 1 - Projectile Speed [ua1z], Base, from — to 1800. war3map.w3u.
+• Stalker [nStk] — Acquisition Range [uacq], Base, from — to 650. war3map.w3u.
+• Stalker [nStk] — Attacks Enabled [uaen], Base, from — to 1. war3map.w3u.
+• Stalker [nStk] — Gold Bounty Awarded - Base [ubba], Base, from — to 25. war3map.w3u.
+• Stalker [nStk] — Build Time [ubld], Base, from — to 30. war3map.w3u.
+• Stalker [nStk] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.30000001. war3map.w3u.
+• Stalker [nStk] — Animation - Cast Backswing [ucbs], Base, from — to 0. war3map.w3u.
+• Stalker [nStk] — Collision Size [ucol], Base, from — to 16. war3map.w3u.
+• Stalker [nStk] — Animation - Cast Point [ucpt], Base, from — to 0. war3map.w3u.
+• Stalker [nStk] — Death Type [udea], Base, from — to 0. war3map.w3u.
+• Stalker [nStk] — Defense Base [udef], Base, from — to 1. war3map.w3u.
+• Stalker [nStk] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.1. war3map.w3u.
+• Stalker [nStk] — Death Time (seconds) [udtm], Base, from — to 5.6999998. war3map.w3u.
+• Stalker [nStk] — Can Flee [ufle], Base, from — to 0. war3map.w3u.
+• Stalker [nStk] — Food Cost [ufoo], Base, from — to 2. war3map.w3u.
+• Stalker [nStk] — Gold Cost [ugol], Base, from — to 125. war3map.w3u.
+• Stalker [nStk] — Hit Points Maximum (Base) [uhpm], Base, from — to 80. war3map.w3u.
+• Stalker [nStk] — Hit Points Regeneration Rate [uhpr], Base, from — to 0. war3map.w3u.
+• Stalker [nStk] — Projectile Impact - Z [uimz], Base, from — to 50. war3map.w3u.
+• Stalker [nStk] — Projectile Launch - X [ulpx], Base, from — to 0. war3map.w3u.
+• Stalker [nStk] — Projectile Launch - Y [ulpy], Base, from — to 12. war3map.w3u.
+• Stalker [nStk] — Projectile Launch - Z [ulpz], Base, from — to 69. war3map.w3u.
+• Stalker [nStk] — Lumber Cost [ulum], Base, from — to 50. war3map.w3u.
+• Stalker [nStk] — Attack 1 - Projectile Arc [uma1], Base, from — to 0. war3map.w3u.
+• Stalker [nStk] — Attack 1 - Projectile Homing Enabled [umh1], Base, from — to 1. war3map.w3u.
+• Stalker [nStk] — Mana Initial Amount [umpi], Base, from — to 80. war3map.w3u.
+• Stalker [nStk] — Mana Maximum [umpm], Base, from — to 80. war3map.w3u.
+• Stalker [nStk] — Mana Regeneration [umpr], Base, from — to 0. war3map.w3u.
+• Stalker [nStk] — Turn Rate [umvr], Base, from — to 0.80000001. war3map.w3u.
+• Stalker [nStk] — Speed Base [umvs], Base, from — to 300. war3map.w3u.
+• Stalker [nStk] — Scaling Value [usca], Base, from — to 1. war3map.w3u.
+• Stalker [nStk] — Selection Scale [ussc], Base, from — to 1.2. war3map.w3u.
+• Hero Tavern [nTDP] — Acquisition Range [uacq], Base, from — to 550. war3map.w3u.
+• Hero Tavern [nTDP] — Sight Radius (Day) [usid], Base, from — to 0. war3map.w3u.
+• Hero Tavern [nTDP] — Sight Radius (Night) [usin], Base, from — to 0. war3map.w3u.
+• Hero Tavern [nTDP] — Team Color [utco], Base, from — to 8. war3map.w3u.
+• Wraith [ngh2] — Attack 1 - Animation Backswing Point [ubs1], Base, from 0.2 to 0.25. war3map.w3u.
+• Wraith [ngh2] — Attack 2 - Animation Backswing Point [ubs2], Base, from — to 0.25. war3map.w3u.
+• Wraith [ngh2] — Attack 1 - Animation Damage Point [udp1], Base, from 0.15000001 to 0.25. war3map.w3u.
+• Wraith [ngh2] — Attack 2 - Animation Damage Point [udp2], Base, from — to 0.25. war3map.w3u.
+• Lava Spawn [nlv1] — Attack 1 - Damage Base [ua1b], Base, from 7* to 10. war3map.w3u.
+• Lava Spawn [nlv1] — Attack 1 - Damage Number of Dice [ua1d], Base, from 6* to 3. war3map.w3u.
+• Lava Spawn [nlv1] — Attack 1 - Damage Sides per Die [ua1s], Base, from 5* to 8. war3map.w3u.
+• Lava Spawn [nlv1] — Hit Points Maximum (Base) [uhpm], Base, from 800 to 700. war3map.w3u.
+• Lava Spawn [nlv2] — Attack 1 - Damage Base [ua1b], Base, from 15* to 19. war3map.w3u.
+• Lava Spawn [nlv2] — Attack 1 - Damage Number of Dice [ua1d], Base, from 6* to 1. war3map.w3u.
+• Lava Spawn [nlv2] — Attack 1 - Damage Sides per Die [ua1s], Base, from 5* to 24. war3map.w3u.
+• Lava Spawn [nlv2] — Hit Points Maximum (Base) [uhpm], Base, from 851 to 750. war3map.w3u.
+• Burning Archer [nskf] — Attack 1 - Damage Base [ua1b], Base, from 20* to 28. war3map.w3u.
+• Burning Archer [nskf] — Hit Points Maximum (Base) [uhpm], Base, from 300* to 540. war3map.w3u.
+• Burning Archer [nskf] — Mana Initial Amount [umpi], Base, from 225 to 125. war3map.w3u.
+• Burning Archer [nskf] — Mana Maximum [umpm], Base, from 250 to 125. war3map.w3u.
+• Big Bad Wolf [o001] — Attack 1 - Damage Base [ua1b], Base, from 45 to 50. war3map.w3u.
+• Big Bad Wolf [o001] — Hit Points Maximum (Base) [uhpm], Base, from 1000 to 1100. war3map.w3u.
+• Shadow Wolf [o007] — Attack 1 - Damage Base [ua1b], Base, from 38 to 42. war3map.w3u.
+• Shadow Wolf [o007] — Hit Points Maximum (Base) [uhpm], Base, from 950 to 1000. war3map.w3u.
+• Death Ward [o011] — Scaling Value [usca], Base, from 0.80000001 to 1. war3mapskin.w3u.
+• Shadow Wolf [o014] — Attack 1 - Damage Base [ua1b], Base, from 42 to 46. war3map.w3u.
+• Shadow Wolf [o014] — Hit Points Maximum (Base) [uhpm], Base, from 975 to 1050. war3map.w3u.
+• Shadow Wolf [o015] — Attack 1 - Damage Base [ua1b], Base, from 35 to 39. war3map.w3u.
+• Shadow Wolf [o015] — Hit Points Maximum (Base) [uhpm], Base, from 900 to 950. war3map.w3u.
+• Kodo Beast [o019] — Attack 1 - Projectile Speed [ua1z], Base, from 1400 to 1300. war3map.w3u.
+• Kodo Beast [o019] — Defense Base [udef], Base, from 2 to 0. war3map.w3u.
+• Kodo Beast [o019] — Hit Points Maximum (Base) [uhpm], Base, from 750 to 725. war3map.w3u.
+• Kodo Beast [oXKd] — Attack 1 - Damage Base [ua1b], Base, from — to 34. war3map.w3u.
+• Kodo Beast [oXKd] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.2. war3map.w3u.
+• Kodo Beast [oXKd] — Attack 1 - Damage Number of Dice [ua1d], Base, from — to 1. war3map.w3u.
+• Kodo Beast [oXKd] — Attack 1 - Range [ua1r], Base, from — to 475. war3map.w3u.
+• Kodo Beast [oXKd] — Attack 1 - Damage Sides per Die [ua1s], Base, from — to 2. war3map.w3u.
+• Kodo Beast [oXKd] — Attack 1 - Projectile Speed [ua1z], Base, from — to 1400. war3map.w3u.
+• Kodo Beast [oXKd] — Acquisition Range [uacq], Base, from — to 475. war3map.w3u.
+• Kodo Beast [oXKd] — Attacks Enabled [uaen], Base, from — to 1. war3map.w3u.
+• Kodo Beast [oXKd] — Gold Bounty Awarded - Base [ubba], Base, from — to 43. war3map.w3u.
+• Kodo Beast [oXKd] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 1. war3map.w3u.
+• Kodo Beast [oXKd] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.30000001. war3map.w3u.
+• Kodo Beast [oXKd] — Animation - Cast Backswing [ucbs], Base, from — to 0.40000001. war3map.w3u.
+• Kodo Beast [oXKd] — Collision Size [ucol], Base, from — to 30. war3map.w3u.
+• Kodo Beast [oXKd] — Defense Base [udef], Base, from — to 1. war3map.w3u.
+• Kodo Beast [oXKd] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Kodo Beast [oXKd] — Food Cost [ufoo], Base, from — to 0. war3map.w3u.
+• Kodo Beast [oXKd] — Gold Cost [ugol], Base, from — to 250. war3map.w3u.
+• Kodo Beast [oXKd] — Repair Gold Cost [ugor], Base, from — to 0. war3map.w3u.
+• Kodo Beast [oXKd] — Hit Points Maximum (Base) [uhpm], Base, from — to 775. war3map.w3u.
+• Kodo Beast [oXKd] — Hit Points Regeneration Rate [uhpr], Base, from — to 2. war3map.w3u.
+• Kodo Beast [oXKd] — Lumber Bounty Awarded - Sides per Die [ulbs], Base, from — to 230. war3map.w3u.
+• Kodo Beast [oXKd] — Level [ulev], Base, from — to 3. war3map.w3u.
+• Kodo Beast [oXKd] — Mana Initial Amount [umpi], Base, from — to 50. war3map.w3u.
+• Kodo Beast [oXKd] — Mana Maximum [umpm], Base, from — to 75. war3map.w3u.
+• Kodo Beast [oXKd] — Mana Regeneration [umpr], Base, from — to 0.5. war3map.w3u.
+• Kodo Beast [oXKd] — Turn Rate [umvr], Base, from — to 0.69999999. war3map.w3u.
+• Kodo Beast [oXKd] — Speed Base [umvs], Base, from — to 340. war3map.w3u.
+• Kodo Beast [oXKd] — Priority [upri], Base, from — to 3. war3map.w3u.
+• Kodo Beast [oXKd] — Animation - Run Speed [urun], Base, from — to 250. war3map.w3u.
+• Kodo Beast [oXKd] — Scaling Value [usca], Base, from — to 0.68000001. war3mapskin.w3u.
+• Kodo Beast [oXKd] — Selection Scale [ussc], Base, from — to 1.6. war3mapskin.w3u.
+• Kodo Beast [oXKd] — Animation - Walk Speed [uwal], Base, from — to 160. war3map.w3u.
+• Grunt [ogru] — Attack 1 - Damage Base [ua1b], Base, from 24 to 30. war3map.w3u.
+• Grunt [ogru] — Attack 1 - Cooldown Time [ua1c], Base, from 1.6* to 1.1. war3map.w3u.
+• Grunt [ogru] — Attack 1 - Range [ua1r], Base, from 0 to 115. war3map.w3u.
+• Grunt [ogru] — Attack 1 - Animation Backswing Point [ubs1], Base, from 0.64* to 0.2. war3map.w3u.
+• Grunt [ogru] — Defense Base [udef], Base, from 4 to 2. war3map.w3u.
+• Grunt [ogru] — Attack 1 - Animation Damage Point [udp1], Base, from 0.33* to 0.2. war3map.w3u.
+• Grunt [ogru] — Hit Points Maximum (Base) [uhpm], Base, from 750 to 1000. war3map.w3u.
+• Grunt [ogru] — Mana Initial Amount [umpi], Base, from 50 to 0. war3map.w3u.
+• Grunt [ogru] — Mana Maximum [umpm], Base, from 50 to 0. war3map.w3u.
+• Grunt [ogru] — Mana Regeneration [umpr], Base, from 0.5 to 0. war3map.w3u.
+• Grunt [ogru] — Speed Base [umvs], Base, from 330 to 345. war3map.w3u.
+• Healing Ward [oh71] — Hit Points Maximum (Base) [uhpm], Base, from — to 50. war3map.w3u.
+• Healing Ward [oh72] — Hit Points Maximum (Base) [uhpm], Base, from — to 50. war3map.w3u.
+• Healing Ward [oh73] — Hit Points Maximum (Base) [uhpm], Base, from — to 50. war3map.w3u.
+• Healing Ward [oh74] — Hit Points Maximum (Base) [uhpm], Base, from — to 50. war3map.w3u.
+• Healing Ward [oh75] — Hit Points Maximum (Base) [uhpm], Base, from — to 50. war3map.w3u.
+• Healing Ward [oh76] — Hit Points Maximum (Base) [uhpm], Base, from — to 50. war3map.w3u.
+• Raider [orai] — Attack 1 - Animation Backswing Point [ubs1], Base, from 0.25 to 0.2. war3map.w3u.
+• Raider [orai] — Attack 1 - Animation Damage Point [udp1], Base, from 0.25 to 0.2. war3map.w3u.
+• Dire Wolf [osw2] — Attack 1 - Damage Base [ua1b], Base, from 18 to 20. war3map.w3u.
+• Dire Wolf [osw2] — Hit Points Maximum (Base) [uhpm], Base, from 550 to 600. war3map.w3u.
+• Shadow Wolf [osw3] — Attack 1 - Damage Base [ua1b], Base, from 32 to 35. war3map.w3u.
+• Shadow Wolf [osw3] — Hit Points Maximum (Base) [uhpm], Base, from 750 to 800. war3map.w3u.
+• Serpent Ward [ow71] — Attack 1 - Damage Base [ua1b], Base, from — to 25. war3map.w3u.
+• Serpent Ward [ow71] — Attack 1 - Damage Number of Dice [ua1d], Base, from — to 1. war3map.w3u.
+• Serpent Ward [ow71] — Attack 1 - Damage Sides per Die [ua1s], Base, from — to 3. war3map.w3u.
+• Serpent Ward [ow71] — Gold Bounty Awarded - Base [ubba], Base, from — to 10. war3map.w3u.
+• Serpent Ward [ow71] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 0. war3map.w3u.
+• Serpent Ward [ow71] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 0. war3map.w3u.
+• Serpent Ward [ow72] — Attack 1 - Damage Base [ua1b], Base, from — to 50. war3map.w3u.
+• Serpent Ward [ow72] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.3. war3map.w3u.
+• Serpent Ward [ow72] — Attack 1 - Damage Number of Dice [ua1d], Base, from — to 1. war3map.w3u.
+• Serpent Ward [ow72] — Attack 1 - Range [ua1r], Base, from — to 725. war3map.w3u.
+• Serpent Ward [ow72] — Attack 1 - Damage Sides per Die [ua1s], Base, from — to 6. war3map.w3u.
+• Serpent Ward [ow72] — Attack 1 - Projectile Speed [ua1z], Base, from — to 1000. war3map.w3u.
+• Serpent Ward [ow72] — Acquisition Range [uacq], Base, from — to 725. war3map.w3u.
+• Serpent Ward [ow72] — Gold Bounty Awarded - Base [ubba], Base, from — to 15. war3map.w3u.
+• Serpent Ward [ow72] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 0. war3map.w3u.
+• Serpent Ward [ow72] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.30000001. war3map.w3u.
+• Serpent Ward [ow72] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 0. war3map.w3u.
+• Serpent Ward [ow72] — Defense Base [udef], Base, from — to 1. war3map.w3u.
+• Serpent Ward [ow72] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Serpent Ward [ow72] — Hit Points Maximum (Base) [uhpm], Base, from — to 150. war3map.w3u.
+• Serpent Ward [ow72] — Level [ulev], Base, from — to 1. war3map.w3u.
+• Serpent Ward [ow73] — Attack 1 - Damage Base [ua1b], Base, from — to 60. war3map.w3u.
+• Serpent Ward [ow73] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.3. war3map.w3u.
+• Serpent Ward [ow73] — Attack 1 - Damage Number of Dice [ua1d], Base, from — to 1. war3map.w3u.
+• Serpent Ward [ow73] — Attack 1 - Range [ua1r], Base, from — to 750. war3map.w3u.
+• Serpent Ward [ow73] — Attack 1 - Damage Sides per Die [ua1s], Base, from — to 5. war3map.w3u.
+• Serpent Ward [ow73] — Attack 1 - Projectile Speed [ua1z], Base, from — to 1000. war3map.w3u.
+• Serpent Ward [ow73] — Acquisition Range [uacq], Base, from — to 750. war3map.w3u.
+• Serpent Ward [ow73] — Gold Bounty Awarded - Base [ubba], Base, from — to 17. war3map.w3u.
+• Serpent Ward [ow73] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 1. war3map.w3u.
+• Serpent Ward [ow73] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.30000001. war3map.w3u.
+• Serpent Ward [ow73] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 2. war3map.w3u.
+• Serpent Ward [ow73] — Defense Base [udef], Base, from — to 2. war3map.w3u.
+• Serpent Ward [ow73] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Serpent Ward [ow73] — Hit Points Maximum (Base) [uhpm], Base, from — to 175. war3map.w3u.
+• Serpent Ward [ow73] — Level [ulev], Base, from — to 1. war3map.w3u.
+• Serpent Ward [ow74] — Attack 1 - Damage Base [ua1b], Base, from — to 70. war3map.w3u.
+• Serpent Ward [ow74] — Attack 1 - Cooldown Time [ua1c], Base, from — to 1.3. war3map.w3u.
+• Serpent Ward [ow74] — Attack 1 - Damage Number of Dice [ua1d], Base, from — to 1. war3map.w3u.
+• Serpent Ward [ow74] — Attack 1 - Range [ua1r], Base, from — to 800. war3map.w3u.
+• Serpent Ward [ow74] — Attack 1 - Damage Sides per Die [ua1s], Base, from — to 6. war3map.w3u.
+• Serpent Ward [ow74] — Attack 1 - Projectile Speed [ua1z], Base, from — to 1000. war3map.w3u.
+• Serpent Ward [ow74] — Acquisition Range [uacq], Base, from — to 800. war3map.w3u.
+• Serpent Ward [ow74] — Gold Bounty Awarded - Base [ubba], Base, from — to 25. war3map.w3u.
+• Serpent Ward [ow74] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 2. war3map.w3u.
+• Serpent Ward [ow74] — Attack 1 - Animation Backswing Point [ubs1], Base, from — to 0.69999999. war3map.w3u.
+• Serpent Ward [ow74] — Defense Base [udef], Base, from — to 2. war3map.w3u.
+• Serpent Ward [ow74] — Attack 1 - Animation Damage Point [udp1], Base, from — to 0.30000001. war3map.w3u.
+• Serpent Ward [ow74] — Formation Rank [ufor], Base, from — to 9. war3map.w3u.
+• Serpent Ward [ow74] — Hit Points Maximum (Base) [uhpm], Base, from — to 225. war3map.w3u.
+• Serpent Ward [ow74] — Level [ulev], Base, from — to 1. war3map.w3u.
+• Sentry Ward [ow7e] — Gold Bounty Awarded - Base [ubba], Base, from — to 10. war3map.w3u.
+• Sentry Ward [ow7e] — Gold Bounty Awarded - Number of Dice [ubdi], Base, from — to 2. war3map.w3u.
+• Sentry Ward [ow7e] — Gold Bounty Awarded - Sides per Die [ubsi], Base, from — to 2. war3map.w3u.
+• Sentry Ward [ow7e] — Hit Points Maximum (Base) [uhpm], Base, from — to 60. war3map.w3u.
+• Sentry Ward [ow7e] — Sight Radius (Day) [usid], Base, from — to 600. war3map.w3u.
+• Sentry Ward [ow7e] — Sight Radius (Night) [usin], Base, from — to 600. war3map.w3u.
+• Frost Wyrm [u00O] — Defense Base [udef], Base, from 2 to 5. war3map.w3u.
+• Frost Wyrm [u00P] — Defense Base [udef], Base, from 1* to 4. war3map.w3u.
+• Banshee [uban] — Attack 1 - Projectile Speed [ua1z], Base, from 1950 to 1600. war3map.w3u.
+• Banshee [uban] — Attack 1 - Animation Backswing Point [ubs1], Base, from 0.1 to 0.25. war3map.w3u.
+• Banshee [uban] — Attack 2 - Animation Backswing Point [ubs2], Base, from — to 0.25. war3map.w3u.
+• Banshee [uban] — Attack 1 - Animation Damage Point [udp1], Base, from 0.15000001 to 0.25. war3map.w3u.
+• Banshee [uban] — Attack 2 - Animation Damage Point [udp2], Base, from — to 0.25. war3map.w3u.
+• Crypt Fiend [ucry] — Attack 1 - Cooldown Time [ua1c], Base, from 1.5 to 1.1. war3map.w3u.
+• Crypt Fiend [ucry] — Attack 1 - Projectile Speed [ua1z], Base, from 1000 to 1200. war3map.w3u.
+• Crypt Fiend [ucry] — Speed Base [umvs], Base, from 330 to 340. war3map.w3u.
+• Ghoul [ugho] — Attack 1 - Damage Base [ua1b], Base, from 14 to 18. war3map.w3u.
+• Ghoul [ugho] — Attack 1 - Cooldown Time [ua1c], Base, from 1.1 to 0.89999998. war3map.w3u.
+• Ghoul [ugho] — Attack 1 - Damage Number of Dice [ua1d], Base, from 2* to 2. war3map.w3u.
+• Ghoul [ugho] — Attack 1 - Range [ua1r], Base, from 0 to 125. war3map.w3u.
+• Ghoul [ugho] — Attack 1 - Damage Sides per Die [ua1s], Base, from 2* to 3. war3map.w3u.
+• Ghoul [ugho] — Attack 2 - Damage Base [ua2b], Base, from 6 to 10. war3map.w3u.
+• Ghoul [ugho] — Attack 2 - Cooldown Time [ua2c], Base, from 1 to 0.81999999. war3map.w3u.
+• Ghoul [ugho] — Attack 2 - Range [ua2r], Base, from 66* to 125. war3map.w3u.
+• Ghoul [ugho] — Hit Points Maximum (Base) [uhpm], Base, from 525 to 750. war3map.w3u.
+• Ghoul [ugho] — Speed Base [umvs], Base, from 360 to 370. war3map.w3u.

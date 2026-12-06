@@ -1,0 +1,7 @@
+Complete numeric object-field ledger, grouped by changed rank. Base and skin layers are kept separate.
+
+• Global Silence [BGs1] — Target Attachments [ftac], Base, from — to 1. war3map.w3h.
+• Global Silence [BGs2] — Target Attachments [ftac], Base, from — to 1. war3map.w3h.
+• Cleaver Wound [BMwR] — Target Attachments [ftac], Base, from — to 0. war3map.w3h.
+• Cleaver Wound [BMwS] — Target Attachments [ftac], Base, from — to 0. war3map.w3h.
+• Protect Arrival [BOr4] — Target Attachments [ftac], Base, from — to 1. war3map.w3h.

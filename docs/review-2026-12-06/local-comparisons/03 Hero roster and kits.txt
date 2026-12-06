@@ -1,0 +1,21 @@
+Hero setup = base STR / AGI / INT followed by STR / AGI / INT per level. Kit order is source order.
+
+• Akama [E00Z] — Kit from Shadow Step [ASHS] / Shadow Strike [A0LH] / Life Drain [ALDR] / Shadow Clone [A00Q] to Shadow Step [ASHS] / Shadow Strike [A0LH] / Life Drain [ALDR] / Veil of Silence [AkSv].
+• Avalanche [N00O] — Setup from 21 / 18 / 18 / 2.6 / 1.8 / 1.8 to 20 / 18 / 18 / 2.6 / 1.8 / 1.8.
+• Dino Din [O00D] — Kit from Unholy Aura [A005] / Summon Hawk [A0IB] / Firebolt [ANfb] / Summon Druids [A00Y] to Unholy Aura [A005] / Summon Hawk [A0IB] / Firebolt [Ad5f] / Summon Druids [A00Y].
+• Falcon [E00E] — Kit from Summon Bear [ANsg] / Hex [AOhx] / Brilliance Aura [AHab] / Transmute [ANtm] to Summon Bear [Af5b] / Hex [AOhx] / Brilliance Aura [AHab] / Transmute [ANtm].
+• Firelord [N01D] — Setup from 19 / 21 / 19 / 1.9 / 2.4 / 1.7 to 18 / 20 / 17 / 1.9 / 2.4 / 1.7.
+• Gragas [HGr1] — Kit from no entry to Barrel Roll [AGr1] / Drunken Fortitude [AGr2] / Body Slam [AGr3] / Explosive Cask [AGr4].
+• Gragas [HGr1] — Setup from no entry to 22 / 18 / 17 / 2.6 / 1.7 / 1.8.
+• Gragas [HGr1] — Slot from no entry to 93.
+• Guardian [H043] — Kit from Purification Nova [A0DL] / Force Field [AFOR] / Conduit Aura [AENC] / Time Spiral [A0GG] to Time Warp [A0DL] / Force Field [AFg1] / Psionic Recall [ATfd] / Guardian Shield [AZd1].
+• Gul'dan [HOr1] — Kit from no entry to Felbolt [AOz1] / Felfire Pulse [AOz2] / Soul Pact [AOz3] / Nether Vortex [AOz4].
+• Gul'dan [HOr1] — Setup from no entry to 17 / 17 / 22 / 1.7 / 1.6 / 2.5.
+• Gul'dan [HOr1] — Slot from no entry to 92.
+• Keeper of the Grove [E002] — Kit from Entangling Roots [AEer] / Thorns Aura [AEah] / Force Of Nature [A007] / Tranquility [AEtq] to Entangling Roots [AEer] / Thorns Aura [AEah] / Force Of Nature [Ak5t] / Tranquility [AEtq].
+• Ratling Gunner [E011] — Kit from Spirit Link [A0KE] / Decoy Bomb [ADEC] / Cannon Ball Rain [A0BI] / Bloodlust [A00X] to Spirit Link [A0KE] / Decoy Bomb [ADEC] / Cannon Ball Rain [Ar5u] / Bloodlust [Ar5b].
+• Shere-Khan [O00X] — Setup from 19 / 20 / 17 / 1.8 / 2.4 / 1.7 to 17 / 19 / 14 / 2 / 2.5 / 1.5.
+• The Craziest Cat Ever [E00U] — Kit from Moon Walk [A019] / Thunder Clap [AHtc] / Cleaving Attack [ANca] / Reincarnation [A0TN] to Moon Walk [A019] / Thunder Clap [AHtc] / Drunken Haze [AChz] / Reincarnation [A0TN].
+• The Guard [E010] — Kit from Justice Hook [A0GU] / Howl of Terror [ANht] / Invisibility [A0H8] / Prison Cell [A0GL] to Justice Hook [A0GU] / Howl of Terror [Agh4] / Invisibility [A0H8] / Prison Cell [A0GL].
+• The Summoner [H02E] — Kit from Entangling Roots [AEer] / Endurance Aura [A0IJ] / Summon Quilbeast [ANsq] / CHIMERA [A039] to Entangling Roots [AEer] / Endurance Aura [A0IJ] / Summon Quilbeast [As5p] / CHIMERA [A039].
+• Witch Doctor [H04Y] — Kit from Forked Bolt [A0LI] / Healing Ward [A0M2] / Phase Shift [A0KW] / Transmute [ANtm] to Healing Ward [Aw7h] / Serpent Ward [Aw7z] / Sentry Ward [Aw7x] / Transmute [ANtm].

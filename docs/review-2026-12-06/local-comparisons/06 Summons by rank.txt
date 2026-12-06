@@ -1,0 +1,498 @@
+Template differences. Post-spawn overrides may apply.
+
+• Nightmare Protector [A03A], rank 2, summon field Osf1, slot 0 — HP from 750 to 800.
+• Nightmare Protector [A03A], rank 2, summon field Osf1, slot 0 — Weapon 1 base from 32 to 35.
+• Nightmare Protector [A03A], rank 4, summon field Osf1, slot 0 — HP from 950 to 1000.
+• Nightmare Protector [A03A], rank 4, summon field Osf1, slot 0 — Weapon 1 base from 38 to 42.
+• Nightmare Protector [A03A], rank 5, summon field Osf1, slot 0 — HP from 950 to 1000.
+• Nightmare Protector [A03A], rank 5, summon field Osf1, slot 0 — Weapon 1 base from 38 to 42.
+• Nightmare Protector [A03A], rank 6, summon field Osf1, slot 0 — HP from 1000 to 1100.
+• Nightmare Protector [A03A], rank 6, summon field Osf1, slot 0 — Weapon 1 base from 45 to 50.
+• Summon Frost Wyrm [A0II], rank 2, summon field Osf1, slot 0 — Armor from 1 to 4.
+• Summon Frost Wyrm [A0II], rank 3, summon field Osf1, slot 0 — Armor from 2 to 5.
+• Summon Frost Wyrm [A0II], rank 3, summon field Osf1, slot 0 — Targets from debris,ground,item,ward to air,debris,ground,item,ward.
+• Summon Clockwerks [A0KJ], rank 1, summon field Hwe1, slot 0 — Abilities from no entry to A0E7,ACmi,Arep,A04Q.
+• Summon Clockwerks [A0KJ], rank 1, summon field Hwe1, slot 0 — Armor from no entry to 2.
+• Summon Clockwerks [A0KJ], rank 1, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Summon Clockwerks [A0KJ], rank 1, summon field Hwe1, slot 0 — HP from no entry to 75.
+• Summon Clockwerks [A0KJ], rank 1, summon field Hwe1, slot 0 — Interval from no entry to 1.
+• Summon Clockwerks [A0KJ], rank 1, summon field Hwe1, slot 0 — Mana from no entry to 200.
+• Summon Clockwerks [A0KJ], rank 1, summon field Hwe1, slot 0 — Move from no entry to 270.
+• Summon Clockwerks [A0KJ], rank 1, summon field Hwe1, slot 0 — Range from no entry to 90.
+• Summon Clockwerks [A0KJ], rank 1, summon field Hwe1, slot 0 — Sides from no entry to 2.
+• Summon Clockwerks [A0KJ], rank 1, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Summon Clockwerks [A0KJ], rank 1, summon field Hwe1, slot 0 — Unit from no entry to Clockwerk Goblin Worker [n037].
+• Summon Clockwerks [A0KJ], rank 1, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 7.
+• Summon Clockwerks [A0KJ], rank 2, summon field Hwe1, slot 0 — Abilities from no entry to A0E7,ACmi,Arep,A04Q.
+• Summon Clockwerks [A0KJ], rank 2, summon field Hwe1, slot 0 — Armor from no entry to 2.
+• Summon Clockwerks [A0KJ], rank 2, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Summon Clockwerks [A0KJ], rank 2, summon field Hwe1, slot 0 — HP from no entry to 75.
+• Summon Clockwerks [A0KJ], rank 2, summon field Hwe1, slot 0 — Interval from no entry to 1.
+• Summon Clockwerks [A0KJ], rank 2, summon field Hwe1, slot 0 — Mana from no entry to 200.
+• Summon Clockwerks [A0KJ], rank 2, summon field Hwe1, slot 0 — Move from no entry to 270.
+• Summon Clockwerks [A0KJ], rank 2, summon field Hwe1, slot 0 — Range from no entry to 90.
+• Summon Clockwerks [A0KJ], rank 2, summon field Hwe1, slot 0 — Sides from no entry to 2.
+• Summon Clockwerks [A0KJ], rank 2, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Summon Clockwerks [A0KJ], rank 2, summon field Hwe1, slot 0 — Unit from no entry to Clockwerk Goblin Worker [n037].
+• Summon Clockwerks [A0KJ], rank 2, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 7.
+• Summon Clockwerks [A0KJ], rank 3, summon field Hwe1, slot 0 — Abilities from no entry to A0E8,ACmi,Arep,A04Q.
+• Summon Clockwerks [A0KJ], rank 3, summon field Hwe1, slot 0 — Armor from no entry to 4.
+• Summon Clockwerks [A0KJ], rank 3, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Summon Clockwerks [A0KJ], rank 3, summon field Hwe1, slot 0 — HP from no entry to 125.
+• Summon Clockwerks [A0KJ], rank 3, summon field Hwe1, slot 0 — Interval from no entry to 1.
+• Summon Clockwerks [A0KJ], rank 3, summon field Hwe1, slot 0 — Mana from no entry to 200.
+• Summon Clockwerks [A0KJ], rank 3, summon field Hwe1, slot 0 — Move from no entry to 270.
+• Summon Clockwerks [A0KJ], rank 3, summon field Hwe1, slot 0 — Range from no entry to 90.
+• Summon Clockwerks [A0KJ], rank 3, summon field Hwe1, slot 0 — Sides from no entry to 2.
+• Summon Clockwerks [A0KJ], rank 3, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Summon Clockwerks [A0KJ], rank 3, summon field Hwe1, slot 0 — Unit from no entry to Clockwerk Goblin Worker [n036].
+• Summon Clockwerks [A0KJ], rank 3, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 7.
+• Summon Clockwerks [A0KJ], rank 4, summon field Hwe1, slot 0 — Abilities from no entry to A0OK,ACmi,Arep,A04Q.
+• Summon Clockwerks [A0KJ], rank 4, summon field Hwe1, slot 0 — Armor from no entry to 6.
+• Summon Clockwerks [A0KJ], rank 4, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Summon Clockwerks [A0KJ], rank 4, summon field Hwe1, slot 0 — HP from no entry to 150.
+• Summon Clockwerks [A0KJ], rank 4, summon field Hwe1, slot 0 — Interval from no entry to 1.
+• Summon Clockwerks [A0KJ], rank 4, summon field Hwe1, slot 0 — Mana from no entry to 200.
+• Summon Clockwerks [A0KJ], rank 4, summon field Hwe1, slot 0 — Move from no entry to 280.
+• Summon Clockwerks [A0KJ], rank 4, summon field Hwe1, slot 0 — Range from no entry to 90.
+• Summon Clockwerks [A0KJ], rank 4, summon field Hwe1, slot 0 — Sides from no entry to 2.
+• Summon Clockwerks [A0KJ], rank 4, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Summon Clockwerks [A0KJ], rank 4, summon field Hwe1, slot 0 — Unit from no entry to Clockwerk Goblin Worker [n03A].
+• Summon Clockwerks [A0KJ], rank 4, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 7.
+• Summon Clockwerks [A0KJ], rank 5, summon field Hwe1, slot 0 — Abilities from no entry to A0RA,ACmi,Arep,A04Q.
+• Summon Clockwerks [A0KJ], rank 5, summon field Hwe1, slot 0 — Armor from no entry to 6.
+• Summon Clockwerks [A0KJ], rank 5, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Summon Clockwerks [A0KJ], rank 5, summon field Hwe1, slot 0 — HP from no entry to 175.
+• Summon Clockwerks [A0KJ], rank 5, summon field Hwe1, slot 0 — Interval from no entry to 1.
+• Summon Clockwerks [A0KJ], rank 5, summon field Hwe1, slot 0 — Mana from no entry to 225.
+• Summon Clockwerks [A0KJ], rank 5, summon field Hwe1, slot 0 — Move from no entry to 280.
+• Summon Clockwerks [A0KJ], rank 5, summon field Hwe1, slot 0 — Range from no entry to 90.
+• Summon Clockwerks [A0KJ], rank 5, summon field Hwe1, slot 0 — Sides from no entry to 2.
+• Summon Clockwerks [A0KJ], rank 5, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Summon Clockwerks [A0KJ], rank 5, summon field Hwe1, slot 0 — Unit from no entry to Clockwerk Goblin Worker [n06B].
+• Summon Clockwerks [A0KJ], rank 5, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 7.
+• Summon Clockwerks [A0KJ], rank 6, summon field Hwe1, slot 0 — Abilities from no entry to A0E9,ACmi,Arep,A04Q.
+• Summon Clockwerks [A0KJ], rank 6, summon field Hwe1, slot 0 — Armor from no entry to 6.
+• Summon Clockwerks [A0KJ], rank 6, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Summon Clockwerks [A0KJ], rank 6, summon field Hwe1, slot 0 — HP from no entry to 200.
+• Summon Clockwerks [A0KJ], rank 6, summon field Hwe1, slot 0 — Interval from no entry to 1.
+• Summon Clockwerks [A0KJ], rank 6, summon field Hwe1, slot 0 — Mana from no entry to 250.
+• Summon Clockwerks [A0KJ], rank 6, summon field Hwe1, slot 0 — Move from no entry to 300.
+• Summon Clockwerks [A0KJ], rank 6, summon field Hwe1, slot 0 — Range from no entry to 90.
+• Summon Clockwerks [A0KJ], rank 6, summon field Hwe1, slot 0 — Sides from no entry to 2.
+• Summon Clockwerks [A0KJ], rank 6, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Summon Clockwerks [A0KJ], rank 6, summon field Hwe1, slot 0 — Unit from no entry to Clockwerk Goblin Worker [n06C].
+• Summon Clockwerks [A0KJ], rank 6, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 7.
+• Summon Voodoo Lounge [A0KU], rank 1, summon field Hwe1, slot 0 — Armor from 2 to 0.
+• Summon Voodoo Lounge [A0KU], rank 1, summon field Hwe1, slot 0 — HP from 750 to 725.
+• Summon Nightmares [A0MO], rank 1, summon field Hwe1, slot 0 — Weapon 1 base from 17 to 16.
+• Feral Spirit [A0VA], rank 1, summon field Osf1, slot 0 — HP from 550 to 600.
+• Feral Spirit [A0VA], rank 1, summon field Osf1, slot 0 — Weapon 1 base from 18 to 20.
+• Feral Spirit [A0VA], rank 2, summon field Osf1, slot 0 — HP from 750 to 800.
+• Feral Spirit [A0VA], rank 2, summon field Osf1, slot 0 — Weapon 1 base from 32 to 35.
+• Feral Spirit [A0VA], rank 3, summon field Osf1, slot 0 — HP from 900 to 950.
+• Feral Spirit [A0VA], rank 3, summon field Osf1, slot 0 — Weapon 1 base from 35 to 39.
+• Feral Spirit [A0VA], rank 4, summon field Osf1, slot 0 — HP from 950 to 1000.
+• Feral Spirit [A0VA], rank 4, summon field Osf1, slot 0 — Weapon 1 base from 38 to 42.
+• Feral Spirit [A0VA], rank 5, summon field Osf1, slot 0 — HP from 975 to 1050.
+• Feral Spirit [A0VA], rank 5, summon field Osf1, slot 0 — Weapon 1 base from 42 to 46.
+• Feral Spirit [A0VA], rank 6, summon field Osf1, slot 0 — HP from 1000 to 1100.
+• Feral Spirit [A0VA], rank 6, summon field Osf1, slot 0 — Weapon 1 base from 45 to 50.
+• Scout [AEst], rank 3, summon field Hwe1, slot 0 — Range from 500 to 550.
+• Scout [AEst], rank 4, summon field Hwe1, slot 0 — Range from 550 to 600.
+• Scout [AEst], rank 5, summon field Hwe1, slot 0 — Range from 600 to 650.
+• Scout [AEst], rank 6, summon field Hwe1, slot 0 — Range from 650 to 700.
+• Storm, Earth, And Fire [ANef], rank 1, summon field Nef1, slot 0 — Abilities from ACmi,ACrk,A02V,Advm to ACmi,ACrk,A02V,Asp4.
+• Storm, Earth, And Fire [ANef], rank 1, summon field Nef1, slot 0 — Range from 550 to 600.
+• Storm, Earth, And Fire [ANef], rank 1, summon field Nef1, slot 1 — Abilities from ACmi,ACrk,A02V,Advm to ACmi,ACrk,A02V,Asp4.
+• Storm, Earth, And Fire [ANef], rank 1, summon field Nef1, slot 1 — Range from 550 to 600.
+• Storm, Earth, And Fire [ANef], rank 1, summon field Nef1, slot 2 — Abilities from ACmi,ACrk,A02V,Advm to ACmi,ACrk,A02V,Asp4.
+• Storm, Earth, And Fire [ANef], rank 1, summon field Nef1, slot 2 — Range from 550 to 600.
+• Storm, Earth, And Fire [ANef], rank 2, summon field Nef1, slot 0 — Range from 200 to 250.
+• Storm, Earth, And Fire [ANef], rank 2, summon field Nef1, slot 1 — Range from 200 to 250.
+• Storm, Earth, And Fire [ANef], rank 2, summon field Nef1, slot 2 — Range from 200 to 250.
+• Storm, Earth, And Fire [ANef], rank 3, summon field Nef1, slot 0 — Range from 250 to 300.
+• Storm, Earth, And Fire [ANef], rank 3, summon field Nef1, slot 1 — Range from 250 to 300.
+• Storm, Earth, And Fire [ANef], rank 3, summon field Nef1, slot 2 — Range from 250 to 300.
+• Student Debt [ANs2], rank 1, summon field Nsyu, slot 0 — Abilities from ARal to A0BW,ARal.
+• Student Debt [ANs2], rank 2, summon field Nsyu, slot 0 — Abilities from no entry to A0BW,Andm,ARal.
+• Student Debt [ANs2], rank 2, summon field Nsyu, slot 0 — Armor from no entry to 2.
+• Student Debt [ANs2], rank 2, summon field Nsyu, slot 0 — HP from no entry to 400.
+• Student Debt [ANs2], rank 2, summon field Nsyu, slot 0 — Interval from no entry to 0.
+• Student Debt [ANs2], rank 2, summon field Nsyu, slot 0 — Mana from no entry to 350.
+• Student Debt [ANs2], rank 2, summon field Nsyu, slot 0 — Unit from no entry to Pocket Factory [n031].
+• Student Debt [ANs2], rank 3, summon field Nsyu, slot 0 — Abilities from no entry to ACba,A0BW,Andm,ARal.
+• Student Debt [ANs2], rank 3, summon field Nsyu, slot 0 — Armor from no entry to 0.
+• Student Debt [ANs2], rank 3, summon field Nsyu, slot 0 — HP from no entry to 450.
+• Student Debt [ANs2], rank 3, summon field Nsyu, slot 0 — Interval from no entry to 0.
+• Student Debt [ANs2], rank 3, summon field Nsyu, slot 0 — Mana from no entry to 400.
+• Student Debt [ANs2], rank 3, summon field Nsyu, slot 0 — Unit from no entry to Pocket Factory [n032].
+• Student Debt [ANs2], rank 4, summon field Nsyu, slot 0 — Abilities from ARal to ACba,A0BW,Andm,ARal.
+• Student Debt [ANs2], rank 4, summon field Nsyu, slot 0 — Mana from  -  to 500.
+• Student Debt [ANs2], rank 4, summon field Nsyu, slot 0 — Unit from Pocket Factory [n013] to Pocket Factory [n02F].
+• Student Debt [ANs2], rank 5, summon field Nsyu, slot 0 — Abilities from ARal to A0KG,A0BW,Andm,ARal,ACba.
+• Student Debt [ANs2], rank 5, summon field Nsyu, slot 0 — Mana from  -  to 750.
+• Student Debt [ANs2], rank 5, summon field Nsyu, slot 0 — Unit from Pocket Factory [n016] to Pocket Factory [n030].
+• Student Debt [ANs2], rank 6, summon field Nsyu, slot 0 — Abilities from ARal to A0KG,A0BW,Andm,ARal,ACba.
+• Student Debt [ANs2], rank 6, summon field Nsyu, slot 0 — Mana from  -  to 750.
+• Student Debt [ANs2], rank 6, summon field Nsyu, slot 0 — Unit from Pocket Factory [n016] to Pocket Factory [n030].
+• Feral Spirit [AOsf], rank 1, summon field Osf1, slot 0 — HP from 550 to 600.
+• Feral Spirit [AOsf], rank 1, summon field Osf1, slot 0 — Weapon 1 base from 18 to 20.
+• Feral Spirit [AOsf], rank 2, summon field Osf1, slot 0 — HP from 750 to 800.
+• Feral Spirit [AOsf], rank 2, summon field Osf1, slot 0 — Weapon 1 base from 32 to 35.
+• Feral Spirit [AOsf], rank 3, summon field Osf1, slot 0 — HP from 900 to 950.
+• Feral Spirit [AOsf], rank 3, summon field Osf1, slot 0 — Weapon 1 base from 35 to 39.
+• Feral Spirit [AOsf], rank 4, summon field Osf1, slot 0 — HP from 950 to 1000.
+• Feral Spirit [AOsf], rank 4, summon field Osf1, slot 0 — Weapon 1 base from 38 to 42.
+• Feral Spirit [AOsf], rank 5, summon field Osf1, slot 0 — HP from 975 to 1050.
+• Feral Spirit [AOsf], rank 5, summon field Osf1, slot 0 — Weapon 1 base from 42 to 46.
+• Feral Spirit [AOsf], rank 6, summon field Osf1, slot 0 — HP from 1000 to 1100.
+• Feral Spirit [AOsf], rank 6, summon field Osf1, slot 0 — Weapon 1 base from 45 to 50.
+• Summon Bear [Af5b], rank 1, summon field Hwe1, slot 0 — Abilities from no entry to ACce,ANbh.
+• Summon Bear [Af5b], rank 1, summon field Hwe1, slot 0 — Armor from no entry to 5.
+• Summon Bear [Af5b], rank 1, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Summon Bear [Af5b], rank 1, summon field Hwe1, slot 0 — HP from no entry to 1100.
+• Summon Bear [Af5b], rank 1, summon field Hwe1, slot 0 — Interval from no entry to 1.2.
+• Summon Bear [Af5b], rank 1, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Summon Bear [Af5b], rank 1, summon field Hwe1, slot 0 — Move from no entry to 330.
+• Summon Bear [Af5b], rank 1, summon field Hwe1, slot 0 — Range from no entry to 145.
+• Summon Bear [Af5b], rank 1, summon field Hwe1, slot 0 — Sides from no entry to 3.
+• Summon Bear [Af5b], rank 1, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Summon Bear [Af5b], rank 1, summon field Hwe1, slot 0 — Unit from no entry to Raging Bear [n5b1].
+• Summon Bear [Af5b], rank 1, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 33.
+• Summon Bear [Af5b], rank 2, summon field Hwe1, slot 0 — Abilities from no entry to ACce,ANbh.
+• Summon Bear [Af5b], rank 2, summon field Hwe1, slot 0 — Armor from no entry to 5.
+• Summon Bear [Af5b], rank 2, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Summon Bear [Af5b], rank 2, summon field Hwe1, slot 0 — HP from no entry to 1100.
+• Summon Bear [Af5b], rank 2, summon field Hwe1, slot 0 — Interval from no entry to 1.2.
+• Summon Bear [Af5b], rank 2, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Summon Bear [Af5b], rank 2, summon field Hwe1, slot 0 — Move from no entry to 330.
+• Summon Bear [Af5b], rank 2, summon field Hwe1, slot 0 — Range from no entry to 145.
+• Summon Bear [Af5b], rank 2, summon field Hwe1, slot 0 — Sides from no entry to 3.
+• Summon Bear [Af5b], rank 2, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Summon Bear [Af5b], rank 2, summon field Hwe1, slot 0 — Unit from no entry to Raging Bear [n5b1].
+• Summon Bear [Af5b], rank 2, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 33.
+• Summon Bear [Af5b], rank 3, summon field Hwe1, slot 0 — Abilities from no entry to A0GF,A08Q,ANbh,ANbl.
+• Summon Bear [Af5b], rank 3, summon field Hwe1, slot 0 — Armor from no entry to 5.
+• Summon Bear [Af5b], rank 3, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Summon Bear [Af5b], rank 3, summon field Hwe1, slot 0 — HP from no entry to 1650.
+• Summon Bear [Af5b], rank 3, summon field Hwe1, slot 0 — Interval from no entry to 1.25.
+• Summon Bear [Af5b], rank 3, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Summon Bear [Af5b], rank 3, summon field Hwe1, slot 0 — Move from no entry to 340.
+• Summon Bear [Af5b], rank 3, summon field Hwe1, slot 0 — Range from no entry to 150.
+• Summon Bear [Af5b], rank 3, summon field Hwe1, slot 0 — Sides from no entry to 3.
+• Summon Bear [Af5b], rank 3, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Summon Bear [Af5b], rank 3, summon field Hwe1, slot 0 — Unit from no entry to Spirit Bear [n5b3].
+• Summon Bear [Af5b], rank 3, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 43.
+• Summon Bear [Af5b], rank 4, summon field Hwe1, slot 0 — Abilities from no entry to A0GF,A08Q,ANbh,ANbl.
+• Summon Bear [Af5b], rank 4, summon field Hwe1, slot 0 — Armor from no entry to 7.
+• Summon Bear [Af5b], rank 4, summon field Hwe1, slot 0 — Dice from no entry to 2.
+• Summon Bear [Af5b], rank 4, summon field Hwe1, slot 0 — HP from no entry to 2475.
+• Summon Bear [Af5b], rank 4, summon field Hwe1, slot 0 — Interval from no entry to 1.25.
+• Summon Bear [Af5b], rank 4, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Summon Bear [Af5b], rank 4, summon field Hwe1, slot 0 — Move from no entry to 310.
+• Summon Bear [Af5b], rank 4, summon field Hwe1, slot 0 — Range from no entry to 150.
+• Summon Bear [Af5b], rank 4, summon field Hwe1, slot 0 — Sides from no entry to 6.
+• Summon Bear [Af5b], rank 4, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Summon Bear [Af5b], rank 4, summon field Hwe1, slot 0 — Unit from no entry to Misha [n5b4].
+• Summon Bear [Af5b], rank 4, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 50.
+• Summon Bear [Af5b], rank 5, summon field Hwe1, slot 0 — Abilities from no entry to A0GF,A08Q,ANbh,ANbl.
+• Summon Bear [Af5b], rank 5, summon field Hwe1, slot 0 — Armor from no entry to 7.
+• Summon Bear [Af5b], rank 5, summon field Hwe1, slot 0 — Dice from no entry to 2.
+• Summon Bear [Af5b], rank 5, summon field Hwe1, slot 0 — HP from no entry to 2475.
+• Summon Bear [Af5b], rank 5, summon field Hwe1, slot 0 — Interval from no entry to 1.25.
+• Summon Bear [Af5b], rank 5, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Summon Bear [Af5b], rank 5, summon field Hwe1, slot 0 — Move from no entry to 310.
+• Summon Bear [Af5b], rank 5, summon field Hwe1, slot 0 — Range from no entry to 150.
+• Summon Bear [Af5b], rank 5, summon field Hwe1, slot 0 — Sides from no entry to 6.
+• Summon Bear [Af5b], rank 5, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Summon Bear [Af5b], rank 5, summon field Hwe1, slot 0 — Unit from no entry to Misha [n5b4].
+• Summon Bear [Af5b], rank 5, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 50.
+• Summon Bear [Af5b], rank 6, summon field Hwe1, slot 0 — Abilities from no entry to A0GF,ACmi,A02E,ACsk,ANbh,ANbl.
+• Summon Bear [Af5b], rank 6, summon field Hwe1, slot 0 — Armor from no entry to 17.
+• Summon Bear [Af5b], rank 6, summon field Hwe1, slot 0 — Dice from no entry to 2.
+• Summon Bear [Af5b], rank 6, summon field Hwe1, slot 0 — HP from no entry to 3500.
+• Summon Bear [Af5b], rank 6, summon field Hwe1, slot 0 — Interval from no entry to 1.2.
+• Summon Bear [Af5b], rank 6, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Summon Bear [Af5b], rank 6, summon field Hwe1, slot 0 — Move from no entry to 370.
+• Summon Bear [Af5b], rank 6, summon field Hwe1, slot 0 — Range from no entry to 150.
+• Summon Bear [Af5b], rank 6, summon field Hwe1, slot 0 — Sides from no entry to 6.
+• Summon Bear [Af5b], rank 6, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Summon Bear [Af5b], rank 6, summon field Hwe1, slot 0 — Unit from no entry to Great Grizzly Bear [n00E].
+• Summon Bear [Af5b], rank 6, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 95.
+• Force Of Nature [Ak5t], rank 1, summon field Osf1, slot 0 — Abilities from no entry to .
+• Force Of Nature [Ak5t], rank 1, summon field Osf1, slot 0 — Armor from no entry to 2.
+• Force Of Nature [Ak5t], rank 1, summon field Osf1, slot 0 — Dice from no entry to 1.
+• Force Of Nature [Ak5t], rank 1, summon field Osf1, slot 0 — HP from no entry to 585.
+• Force Of Nature [Ak5t], rank 1, summon field Osf1, slot 0 — Interval from no entry to 1.5.
+• Force Of Nature [Ak5t], rank 1, summon field Osf1, slot 0 — Mana from no entry to  - .
+• Force Of Nature [Ak5t], rank 1, summon field Osf1, slot 0 — Move from no entry to 340.
+• Force Of Nature [Ak5t], rank 1, summon field Osf1, slot 0 — Range from no entry to 100.
+• Force Of Nature [Ak5t], rank 1, summon field Osf1, slot 0 — Sides from no entry to 3.
+• Force Of Nature [Ak5t], rank 1, summon field Osf1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Force Of Nature [Ak5t], rank 1, summon field Osf1, slot 0 — Unit from no entry to Treant [n5t1].
+• Force Of Nature [Ak5t], rank 1, summon field Osf1, slot 0 — Weapon 1 base from no entry to 24.
+• Force Of Nature [Ak5t], rank 2, summon field Osf1, slot 0 — Abilities from no entry to .
+• Force Of Nature [Ak5t], rank 2, summon field Osf1, slot 0 — Armor from no entry to 3.
+• Force Of Nature [Ak5t], rank 2, summon field Osf1, slot 0 — Dice from no entry to 1.
+• Force Of Nature [Ak5t], rank 2, summon field Osf1, slot 0 — HP from no entry to 700.
+• Force Of Nature [Ak5t], rank 2, summon field Osf1, slot 0 — Interval from no entry to 1.5.
+• Force Of Nature [Ak5t], rank 2, summon field Osf1, slot 0 — Mana from no entry to  - .
+• Force Of Nature [Ak5t], rank 2, summon field Osf1, slot 0 — Move from no entry to 370.
+• Force Of Nature [Ak5t], rank 2, summon field Osf1, slot 0 — Range from no entry to 100.
+• Force Of Nature [Ak5t], rank 2, summon field Osf1, slot 0 — Sides from no entry to 3.
+• Force Of Nature [Ak5t], rank 2, summon field Osf1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Force Of Nature [Ak5t], rank 2, summon field Osf1, slot 0 — Unit from no entry to Treant [n5t2].
+• Force Of Nature [Ak5t], rank 2, summon field Osf1, slot 0 — Weapon 1 base from no entry to 30.
+• Force Of Nature [Ak5t], rank 3, summon field Osf1, slot 0 — Abilities from no entry to A0GF.
+• Force Of Nature [Ak5t], rank 3, summon field Osf1, slot 0 — Armor from no entry to 3.
+• Force Of Nature [Ak5t], rank 3, summon field Osf1, slot 0 — Dice from no entry to 1.
+• Force Of Nature [Ak5t], rank 3, summon field Osf1, slot 0 — HP from no entry to 800.
+• Force Of Nature [Ak5t], rank 3, summon field Osf1, slot 0 — Interval from no entry to 1.3.
+• Force Of Nature [Ak5t], rank 3, summon field Osf1, slot 0 — Mana from no entry to  - .
+• Force Of Nature [Ak5t], rank 3, summon field Osf1, slot 0 — Move from no entry to 395.
+• Force Of Nature [Ak5t], rank 3, summon field Osf1, slot 0 — Range from no entry to 150.
+• Force Of Nature [Ak5t], rank 3, summon field Osf1, slot 0 — Sides from no entry to 3.
+• Force Of Nature [Ak5t], rank 3, summon field Osf1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Force Of Nature [Ak5t], rank 3, summon field Osf1, slot 0 — Unit from no entry to Treant [n5t3].
+• Force Of Nature [Ak5t], rank 3, summon field Osf1, slot 0 — Weapon 1 base from no entry to 40.
+• Force Of Nature [Ak5t], rank 4, summon field Osf1, slot 0 — Abilities from no entry to A0GF.
+• Force Of Nature [Ak5t], rank 4, summon field Osf1, slot 0 — Armor from no entry to 4.
+• Force Of Nature [Ak5t], rank 4, summon field Osf1, slot 0 — Dice from no entry to 1.
+• Force Of Nature [Ak5t], rank 4, summon field Osf1, slot 0 — HP from no entry to 900.
+• Force Of Nature [Ak5t], rank 4, summon field Osf1, slot 0 — Interval from no entry to 1.3.
+• Force Of Nature [Ak5t], rank 4, summon field Osf1, slot 0 — Mana from no entry to  - .
+• Force Of Nature [Ak5t], rank 4, summon field Osf1, slot 0 — Move from no entry to 375.
+• Force Of Nature [Ak5t], rank 4, summon field Osf1, slot 0 — Range from no entry to 150.
+• Force Of Nature [Ak5t], rank 4, summon field Osf1, slot 0 — Sides from no entry to 3.
+• Force Of Nature [Ak5t], rank 4, summon field Osf1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Force Of Nature [Ak5t], rank 4, summon field Osf1, slot 0 — Unit from no entry to Treant [e00C].
+• Force Of Nature [Ak5t], rank 4, summon field Osf1, slot 0 — Weapon 1 base from no entry to 48.
+• Force Of Nature [Ak5t], rank 5, summon field Osf1, slot 0 — Abilities from no entry to A0GF.
+• Force Of Nature [Ak5t], rank 5, summon field Osf1, slot 0 — Armor from no entry to 6.
+• Force Of Nature [Ak5t], rank 5, summon field Osf1, slot 0 — Dice from no entry to 1.
+• Force Of Nature [Ak5t], rank 5, summon field Osf1, slot 0 — HP from no entry to 950.
+• Force Of Nature [Ak5t], rank 5, summon field Osf1, slot 0 — Interval from no entry to 1.3.
+• Force Of Nature [Ak5t], rank 5, summon field Osf1, slot 0 — Mana from no entry to  - .
+• Force Of Nature [Ak5t], rank 5, summon field Osf1, slot 0 — Move from no entry to 380.
+• Force Of Nature [Ak5t], rank 5, summon field Osf1, slot 0 — Range from no entry to 150.
+• Force Of Nature [Ak5t], rank 5, summon field Osf1, slot 0 — Sides from no entry to 3.
+• Force Of Nature [Ak5t], rank 5, summon field Osf1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Force Of Nature [Ak5t], rank 5, summon field Osf1, slot 0 — Unit from no entry to Treant [e006].
+• Force Of Nature [Ak5t], rank 5, summon field Osf1, slot 0 — Weapon 1 base from no entry to 53.
+• Force Of Nature [Ak5t], rank 6, summon field Osf1, slot 0 — Abilities from no entry to A0GF,ACmi.
+• Force Of Nature [Ak5t], rank 6, summon field Osf1, slot 0 — Armor from no entry to 10.
+• Force Of Nature [Ak5t], rank 6, summon field Osf1, slot 0 — Dice from no entry to 2.
+• Force Of Nature [Ak5t], rank 6, summon field Osf1, slot 0 — HP from no entry to 1100.
+• Force Of Nature [Ak5t], rank 6, summon field Osf1, slot 0 — Interval from no entry to 1.3.
+• Force Of Nature [Ak5t], rank 6, summon field Osf1, slot 0 — Mana from no entry to  - .
+• Force Of Nature [Ak5t], rank 6, summon field Osf1, slot 0 — Move from no entry to 380.
+• Force Of Nature [Ak5t], rank 6, summon field Osf1, slot 0 — Range from no entry to 150.
+• Force Of Nature [Ak5t], rank 6, summon field Osf1, slot 0 — Sides from no entry to 3.
+• Force Of Nature [Ak5t], rank 6, summon field Osf1, slot 0 — Targets from no entry to ground,structure,debris,item,ward.
+• Force Of Nature [Ak5t], rank 6, summon field Osf1, slot 0 — Unit from no entry to Treant [e00S].
+• Force Of Nature [Ak5t], rank 6, summon field Osf1, slot 0 — Weapon 1 base from no entry to 60.
+• Summon Quilbeast [As5p], rank 1, summon field Hwe1, slot 0 — Abilities from no entry to .
+• Summon Quilbeast [As5p], rank 1, summon field Hwe1, slot 0 — Armor from no entry to 3.
+• Summon Quilbeast [As5p], rank 1, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Summon Quilbeast [As5p], rank 1, summon field Hwe1, slot 0 — HP from no entry to 624.
+• Summon Quilbeast [As5p], rank 1, summon field Hwe1, slot 0 — Interval from no entry to 1.2.
+• Summon Quilbeast [As5p], rank 1, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Summon Quilbeast [As5p], rank 1, summon field Hwe1, slot 0 — Move from no entry to 320.
+• Summon Quilbeast [As5p], rank 1, summon field Hwe1, slot 0 — Range from no entry to 550.
+• Summon Quilbeast [As5p], rank 1, summon field Hwe1, slot 0 — Sides from no entry to 2.
+• Summon Quilbeast [As5p], rank 1, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,air,item,ward.
+• Summon Quilbeast [As5p], rank 1, summon field Hwe1, slot 0 — Unit from no entry to Quilbeast [n5p1].
+• Summon Quilbeast [As5p], rank 1, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 14.
+• Summon Quilbeast [As5p], rank 2, summon field Hwe1, slot 0 — Abilities from no entry to Afzy.
+• Summon Quilbeast [As5p], rank 2, summon field Hwe1, slot 0 — Armor from no entry to 1.
+• Summon Quilbeast [As5p], rank 2, summon field Hwe1, slot 0 — Dice from no entry to 2.
+• Summon Quilbeast [As5p], rank 2, summon field Hwe1, slot 0 — HP from no entry to 700.
+• Summon Quilbeast [As5p], rank 2, summon field Hwe1, slot 0 — Interval from no entry to 1.2.
+• Summon Quilbeast [As5p], rank 2, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Summon Quilbeast [As5p], rank 2, summon field Hwe1, slot 0 — Move from no entry to 320.
+• Summon Quilbeast [As5p], rank 2, summon field Hwe1, slot 0 — Range from no entry to 625.
+• Summon Quilbeast [As5p], rank 2, summon field Hwe1, slot 0 — Sides from no entry to 3.
+• Summon Quilbeast [As5p], rank 2, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,air,item,ward.
+• Summon Quilbeast [As5p], rank 2, summon field Hwe1, slot 0 — Unit from no entry to Dire Quilbeast [n5p2].
+• Summon Quilbeast [As5p], rank 2, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 26.
+• Summon Quilbeast [As5p], rank 3, summon field Hwe1, slot 0 — Abilities from no entry to Afzy.
+• Summon Quilbeast [As5p], rank 3, summon field Hwe1, slot 0 — Armor from no entry to 3.
+• Summon Quilbeast [As5p], rank 3, summon field Hwe1, slot 0 — Dice from no entry to 3.
+• Summon Quilbeast [As5p], rank 3, summon field Hwe1, slot 0 — HP from no entry to 810.
+• Summon Quilbeast [As5p], rank 3, summon field Hwe1, slot 0 — Interval from no entry to 1.3.
+• Summon Quilbeast [As5p], rank 3, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Summon Quilbeast [As5p], rank 3, summon field Hwe1, slot 0 — Move from no entry to 320.
+• Summon Quilbeast [As5p], rank 3, summon field Hwe1, slot 0 — Range from no entry to 625.
+• Summon Quilbeast [As5p], rank 3, summon field Hwe1, slot 0 — Sides from no entry to 3.
+• Summon Quilbeast [As5p], rank 3, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,air,item,ward.
+• Summon Quilbeast [As5p], rank 3, summon field Hwe1, slot 0 — Unit from no entry to Raging Quilbeast [n5p3].
+• Summon Quilbeast [As5p], rank 3, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 42.
+• Summon Quilbeast [As5p], rank 4, summon field Hwe1, slot 0 — Abilities from no entry to Afzy.
+• Summon Quilbeast [As5p], rank 4, summon field Hwe1, slot 0 — Armor from no entry to 3.
+• Summon Quilbeast [As5p], rank 4, summon field Hwe1, slot 0 — Dice from no entry to 3.
+• Summon Quilbeast [As5p], rank 4, summon field Hwe1, slot 0 — HP from no entry to 850.
+• Summon Quilbeast [As5p], rank 4, summon field Hwe1, slot 0 — Interval from no entry to 1.3.
+• Summon Quilbeast [As5p], rank 4, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Summon Quilbeast [As5p], rank 4, summon field Hwe1, slot 0 — Move from no entry to 320.
+• Summon Quilbeast [As5p], rank 4, summon field Hwe1, slot 0 — Range from no entry to 675.
+• Summon Quilbeast [As5p], rank 4, summon field Hwe1, slot 0 — Sides from no entry to 3.
+• Summon Quilbeast [As5p], rank 4, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,air,item,ward.
+• Summon Quilbeast [As5p], rank 4, summon field Hwe1, slot 0 — Unit from no entry to Raging Quilbeast [n5p4].
+• Summon Quilbeast [As5p], rank 4, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 45.
+• Summon Quilbeast [As5p], rank 5, summon field Hwe1, slot 0 — Abilities from no entry to Afbk,Afzy.
+• Summon Quilbeast [As5p], rank 5, summon field Hwe1, slot 0 — Armor from no entry to 5.
+• Summon Quilbeast [As5p], rank 5, summon field Hwe1, slot 0 — Dice from no entry to 4.
+• Summon Quilbeast [As5p], rank 5, summon field Hwe1, slot 0 — HP from no entry to 900.
+• Summon Quilbeast [As5p], rank 5, summon field Hwe1, slot 0 — Interval from no entry to 1.5.
+• Summon Quilbeast [As5p], rank 5, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Summon Quilbeast [As5p], rank 5, summon field Hwe1, slot 0 — Move from no entry to 320.
+• Summon Quilbeast [As5p], rank 5, summon field Hwe1, slot 0 — Range from no entry to 700.
+• Summon Quilbeast [As5p], rank 5, summon field Hwe1, slot 0 — Sides from no entry to 3.
+• Summon Quilbeast [As5p], rank 5, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,air,item,ward.
+• Summon Quilbeast [As5p], rank 5, summon field Hwe1, slot 0 — Unit from no entry to Berserk Quilbeast [n5p5].
+• Summon Quilbeast [As5p], rank 5, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 58.
+• Summon Quilbeast [As5p], rank 6, summon field Hwe1, slot 0 — Abilities from no entry to ACmi,Afbk,Afzy.
+• Summon Quilbeast [As5p], rank 6, summon field Hwe1, slot 0 — Armor from no entry to 6.
+• Summon Quilbeast [As5p], rank 6, summon field Hwe1, slot 0 — Dice from no entry to 4.
+• Summon Quilbeast [As5p], rank 6, summon field Hwe1, slot 0 — HP from no entry to 1000.
+• Summon Quilbeast [As5p], rank 6, summon field Hwe1, slot 0 — Interval from no entry to 1.3.
+• Summon Quilbeast [As5p], rank 6, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Summon Quilbeast [As5p], rank 6, summon field Hwe1, slot 0 — Move from no entry to 320.
+• Summon Quilbeast [As5p], rank 6, summon field Hwe1, slot 0 — Range from no entry to 750.
+• Summon Quilbeast [As5p], rank 6, summon field Hwe1, slot 0 — Sides from no entry to 3.
+• Summon Quilbeast [As5p], rank 6, summon field Hwe1, slot 0 — Targets from no entry to ground,structure,debris,air,item,ward.
+• Summon Quilbeast [As5p], rank 6, summon field Hwe1, slot 0 — Unit from no entry to Berserk Quilbeast [n5p6].
+• Summon Quilbeast [As5p], rank 6, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 62.
+• Healing Ward [Aw7h], rank 1, summon field hwdu, slot 0 — Abilities from no entry to Ah71.
+• Healing Ward [Aw7h], rank 1, summon field hwdu, slot 0 — Armor from no entry to 0.
+• Healing Ward [Aw7h], rank 1, summon field hwdu, slot 0 — HP from no entry to 50.
+• Healing Ward [Aw7h], rank 1, summon field hwdu, slot 0 — Mana from no entry to  - .
+• Healing Ward [Aw7h], rank 1, summon field hwdu, slot 0 — Unit from no entry to Healing Ward [oh71].
+• Healing Ward [Aw7h], rank 2, summon field hwdu, slot 0 — Abilities from no entry to Ah72.
+• Healing Ward [Aw7h], rank 2, summon field hwdu, slot 0 — Armor from no entry to 0.
+• Healing Ward [Aw7h], rank 2, summon field hwdu, slot 0 — HP from no entry to 50.
+• Healing Ward [Aw7h], rank 2, summon field hwdu, slot 0 — Mana from no entry to  - .
+• Healing Ward [Aw7h], rank 2, summon field hwdu, slot 0 — Unit from no entry to Healing Ward [oh72].
+• Healing Ward [Aw7h], rank 3, summon field hwdu, slot 0 — Abilities from no entry to Ah73.
+• Healing Ward [Aw7h], rank 3, summon field hwdu, slot 0 — Armor from no entry to 0.
+• Healing Ward [Aw7h], rank 3, summon field hwdu, slot 0 — HP from no entry to 50.
+• Healing Ward [Aw7h], rank 3, summon field hwdu, slot 0 — Mana from no entry to  - .
+• Healing Ward [Aw7h], rank 3, summon field hwdu, slot 0 — Unit from no entry to Healing Ward [oh73].
+• Healing Ward [Aw7h], rank 4, summon field hwdu, slot 0 — Abilities from no entry to Ah74.
+• Healing Ward [Aw7h], rank 4, summon field hwdu, slot 0 — Armor from no entry to 0.
+• Healing Ward [Aw7h], rank 4, summon field hwdu, slot 0 — HP from no entry to 50.
+• Healing Ward [Aw7h], rank 4, summon field hwdu, slot 0 — Mana from no entry to  - .
+• Healing Ward [Aw7h], rank 4, summon field hwdu, slot 0 — Unit from no entry to Healing Ward [oh74].
+• Healing Ward [Aw7h], rank 5, summon field hwdu, slot 0 — Abilities from no entry to Ah75.
+• Healing Ward [Aw7h], rank 5, summon field hwdu, slot 0 — Armor from no entry to 0.
+• Healing Ward [Aw7h], rank 5, summon field hwdu, slot 0 — HP from no entry to 50.
+• Healing Ward [Aw7h], rank 5, summon field hwdu, slot 0 — Mana from no entry to  - .
+• Healing Ward [Aw7h], rank 5, summon field hwdu, slot 0 — Unit from no entry to Healing Ward [oh75].
+• Healing Ward [Aw7h], rank 6, summon field hwdu, slot 0 — Abilities from no entry to Ah76.
+• Healing Ward [Aw7h], rank 6, summon field hwdu, slot 0 — Armor from no entry to 0.
+• Healing Ward [Aw7h], rank 6, summon field hwdu, slot 0 — HP from no entry to 50.
+• Healing Ward [Aw7h], rank 6, summon field hwdu, slot 0 — Mana from no entry to  - .
+• Healing Ward [Aw7h], rank 6, summon field hwdu, slot 0 — Unit from no entry to Healing Ward [oh76].
+• Sentry Ward [Aw7x], rank 1, summon field hwdu, slot 0 — Abilities from no entry to Adt1,Aeth,ATCL.
+• Sentry Ward [Aw7x], rank 1, summon field hwdu, slot 0 — Armor from no entry to 0.
+• Sentry Ward [Aw7x], rank 1, summon field hwdu, slot 0 — HP from no entry to 60.
+• Sentry Ward [Aw7x], rank 1, summon field hwdu, slot 0 — Mana from no entry to  - .
+• Sentry Ward [Aw7x], rank 1, summon field hwdu, slot 0 — Unit from no entry to Sentry Ward [ow7e].
+• Sentry Ward [Aw7x], rank 2, summon field hwdu, slot 0 — Abilities from no entry to Adt1,Aeth,ATCL.
+• Sentry Ward [Aw7x], rank 2, summon field hwdu, slot 0 — Armor from no entry to 0.
+• Sentry Ward [Aw7x], rank 2, summon field hwdu, slot 0 — HP from no entry to 60.
+• Sentry Ward [Aw7x], rank 2, summon field hwdu, slot 0 — Mana from no entry to  - .
+• Sentry Ward [Aw7x], rank 2, summon field hwdu, slot 0 — Unit from no entry to Sentry Ward [ow7e].
+• Sentry Ward [Aw7x], rank 3, summon field hwdu, slot 0 — Abilities from no entry to Adt1,Aeth,ATCL.
+• Sentry Ward [Aw7x], rank 3, summon field hwdu, slot 0 — Armor from no entry to 0.
+• Sentry Ward [Aw7x], rank 3, summon field hwdu, slot 0 — HP from no entry to 60.
+• Sentry Ward [Aw7x], rank 3, summon field hwdu, slot 0 — Mana from no entry to  - .
+• Sentry Ward [Aw7x], rank 3, summon field hwdu, slot 0 — Unit from no entry to Sentry Ward [ow7e].
+• Sentry Ward [Aw7x], rank 4, summon field hwdu, slot 0 — Abilities from no entry to Adt1,Aeth,ATCL.
+• Sentry Ward [Aw7x], rank 4, summon field hwdu, slot 0 — Armor from no entry to 0.
+• Sentry Ward [Aw7x], rank 4, summon field hwdu, slot 0 — HP from no entry to 60.
+• Sentry Ward [Aw7x], rank 4, summon field hwdu, slot 0 — Mana from no entry to  - .
+• Sentry Ward [Aw7x], rank 4, summon field hwdu, slot 0 — Unit from no entry to Sentry Ward [ow7e].
+• Sentry Ward [Aw7x], rank 5, summon field hwdu, slot 0 — Abilities from no entry to Adt1,Aeth,ATCL.
+• Sentry Ward [Aw7x], rank 5, summon field hwdu, slot 0 — Armor from no entry to 0.
+• Sentry Ward [Aw7x], rank 5, summon field hwdu, slot 0 — HP from no entry to 60.
+• Sentry Ward [Aw7x], rank 5, summon field hwdu, slot 0 — Mana from no entry to  - .
+• Sentry Ward [Aw7x], rank 5, summon field hwdu, slot 0 — Unit from no entry to Sentry Ward [ow7e].
+• Sentry Ward [Aw7x], rank 6, summon field hwdu, slot 0 — Abilities from no entry to Adt1,Aeth,ATCL.
+• Sentry Ward [Aw7x], rank 6, summon field hwdu, slot 0 — Armor from no entry to 0.
+• Sentry Ward [Aw7x], rank 6, summon field hwdu, slot 0 — HP from no entry to 60.
+• Sentry Ward [Aw7x], rank 6, summon field hwdu, slot 0 — Mana from no entry to  - .
+• Sentry Ward [Aw7x], rank 6, summon field hwdu, slot 0 — Unit from no entry to Sentry Ward [ow7e].
+• Serpent Ward [Aw7z], rank 1, summon field Hwe1, slot 0 — Abilities from no entry to ACmi.
+• Serpent Ward [Aw7z], rank 1, summon field Hwe1, slot 0 — Armor from no entry to 0.
+• Serpent Ward [Aw7z], rank 1, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Serpent Ward [Aw7z], rank 1, summon field Hwe1, slot 0 — HP from no entry to 75.
+• Serpent Ward [Aw7z], rank 1, summon field Hwe1, slot 0 — Interval from no entry to 1.5.
+• Serpent Ward [Aw7z], rank 1, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Serpent Ward [Aw7z], rank 1, summon field Hwe1, slot 0 — Move from no entry to 0.
+• Serpent Ward [Aw7z], rank 1, summon field Hwe1, slot 0 — Range from no entry to 600.
+• Serpent Ward [Aw7z], rank 1, summon field Hwe1, slot 0 — Sides from no entry to 3.
+• Serpent Ward [Aw7z], rank 1, summon field Hwe1, slot 0 — Targets from no entry to air,debris,ground,item,structure,ward.
+• Serpent Ward [Aw7z], rank 1, summon field Hwe1, slot 0 — Unit from no entry to Serpent Ward [ow71].
+• Serpent Ward [Aw7z], rank 1, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 25.
+• Serpent Ward [Aw7z], rank 2, summon field Hwe1, slot 0 — Abilities from no entry to ACmi.
+• Serpent Ward [Aw7z], rank 2, summon field Hwe1, slot 0 — Armor from no entry to 0.
+• Serpent Ward [Aw7z], rank 2, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Serpent Ward [Aw7z], rank 2, summon field Hwe1, slot 0 — HP from no entry to 75.
+• Serpent Ward [Aw7z], rank 2, summon field Hwe1, slot 0 — Interval from no entry to 1.5.
+• Serpent Ward [Aw7z], rank 2, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Serpent Ward [Aw7z], rank 2, summon field Hwe1, slot 0 — Move from no entry to 0.
+• Serpent Ward [Aw7z], rank 2, summon field Hwe1, slot 0 — Range from no entry to 600.
+• Serpent Ward [Aw7z], rank 2, summon field Hwe1, slot 0 — Sides from no entry to 3.
+• Serpent Ward [Aw7z], rank 2, summon field Hwe1, slot 0 — Targets from no entry to air,debris,ground,item,structure,ward.
+• Serpent Ward [Aw7z], rank 2, summon field Hwe1, slot 0 — Unit from no entry to Serpent Ward [ow71].
+• Serpent Ward [Aw7z], rank 2, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 25.
+• Serpent Ward [Aw7z], rank 3, summon field Hwe1, slot 0 — Abilities from no entry to A0IF,ACmi.
+• Serpent Ward [Aw7z], rank 3, summon field Hwe1, slot 0 — Armor from no entry to 1.
+• Serpent Ward [Aw7z], rank 3, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Serpent Ward [Aw7z], rank 3, summon field Hwe1, slot 0 — HP from no entry to 150.
+• Serpent Ward [Aw7z], rank 3, summon field Hwe1, slot 0 — Interval from no entry to 1.3.
+• Serpent Ward [Aw7z], rank 3, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Serpent Ward [Aw7z], rank 3, summon field Hwe1, slot 0 — Move from no entry to 0.
+• Serpent Ward [Aw7z], rank 3, summon field Hwe1, slot 0 — Range from no entry to 725.
+• Serpent Ward [Aw7z], rank 3, summon field Hwe1, slot 0 — Sides from no entry to 6.
+• Serpent Ward [Aw7z], rank 3, summon field Hwe1, slot 0 — Targets from no entry to air,debris,ground,item,structure,ward.
+• Serpent Ward [Aw7z], rank 3, summon field Hwe1, slot 0 — Unit from no entry to Serpent Ward [ow72].
+• Serpent Ward [Aw7z], rank 3, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 50.
+• Serpent Ward [Aw7z], rank 4, summon field Hwe1, slot 0 — Abilities from no entry to A0IX,ACmi.
+• Serpent Ward [Aw7z], rank 4, summon field Hwe1, slot 0 — Armor from no entry to 2.
+• Serpent Ward [Aw7z], rank 4, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Serpent Ward [Aw7z], rank 4, summon field Hwe1, slot 0 — HP from no entry to 175.
+• Serpent Ward [Aw7z], rank 4, summon field Hwe1, slot 0 — Interval from no entry to 1.3.
+• Serpent Ward [Aw7z], rank 4, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Serpent Ward [Aw7z], rank 4, summon field Hwe1, slot 0 — Move from no entry to 0.
+• Serpent Ward [Aw7z], rank 4, summon field Hwe1, slot 0 — Range from no entry to 750.
+• Serpent Ward [Aw7z], rank 4, summon field Hwe1, slot 0 — Sides from no entry to 5.
+• Serpent Ward [Aw7z], rank 4, summon field Hwe1, slot 0 — Targets from no entry to air,debris,ground,item,structure,ward.
+• Serpent Ward [Aw7z], rank 4, summon field Hwe1, slot 0 — Unit from no entry to Serpent Ward [ow73].
+• Serpent Ward [Aw7z], rank 4, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 60.
+• Serpent Ward [Aw7z], rank 5, summon field Hwe1, slot 0 — Abilities from no entry to A0IY,ACmi.
+• Serpent Ward [Aw7z], rank 5, summon field Hwe1, slot 0 — Armor from no entry to 2.
+• Serpent Ward [Aw7z], rank 5, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Serpent Ward [Aw7z], rank 5, summon field Hwe1, slot 0 — HP from no entry to 225.
+• Serpent Ward [Aw7z], rank 5, summon field Hwe1, slot 0 — Interval from no entry to 1.3.
+• Serpent Ward [Aw7z], rank 5, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Serpent Ward [Aw7z], rank 5, summon field Hwe1, slot 0 — Move from no entry to 0.
+• Serpent Ward [Aw7z], rank 5, summon field Hwe1, slot 0 — Range from no entry to 800.
+• Serpent Ward [Aw7z], rank 5, summon field Hwe1, slot 0 — Sides from no entry to 6.
+• Serpent Ward [Aw7z], rank 5, summon field Hwe1, slot 0 — Targets from no entry to air,debris,ground,item,structure,ward.
+• Serpent Ward [Aw7z], rank 5, summon field Hwe1, slot 0 — Unit from no entry to Serpent Ward [ow74].
+• Serpent Ward [Aw7z], rank 5, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 70.
+• Serpent Ward [Aw7z], rank 6, summon field Hwe1, slot 0 — Abilities from no entry to A0IY,ACmi.
+• Serpent Ward [Aw7z], rank 6, summon field Hwe1, slot 0 — Armor from no entry to 2.
+• Serpent Ward [Aw7z], rank 6, summon field Hwe1, slot 0 — Dice from no entry to 1.
+• Serpent Ward [Aw7z], rank 6, summon field Hwe1, slot 0 — HP from no entry to 225.
+• Serpent Ward [Aw7z], rank 6, summon field Hwe1, slot 0 — Interval from no entry to 1.3.
+• Serpent Ward [Aw7z], rank 6, summon field Hwe1, slot 0 — Mana from no entry to  - .
+• Serpent Ward [Aw7z], rank 6, summon field Hwe1, slot 0 — Move from no entry to 0.
+• Serpent Ward [Aw7z], rank 6, summon field Hwe1, slot 0 — Range from no entry to 800.
+• Serpent Ward [Aw7z], rank 6, summon field Hwe1, slot 0 — Sides from no entry to 6.
+• Serpent Ward [Aw7z], rank 6, summon field Hwe1, slot 0 — Targets from no entry to air,debris,ground,item,structure,ward.
+• Serpent Ward [Aw7z], rank 6, summon field Hwe1, slot 0 — Unit from no entry to Serpent Ward [ow74].
+• Serpent Ward [Aw7z], rank 6, summon field Hwe1, slot 0 — Weapon 1 base from no entry to 70.

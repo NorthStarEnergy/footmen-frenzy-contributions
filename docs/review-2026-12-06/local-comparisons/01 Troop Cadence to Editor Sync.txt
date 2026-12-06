@@ -1,0 +1,107 @@
+Each changed production-slot value, Troop Cadence → Editor Sync. Spawn and attack intervals are in seconds.
+
+• Footman [h060], Tier Zero [hbar], slot 0 — Gold roll from 20–21 to 26–27.
+• Dark Knight [h014], Human Tier 5 [h00O], slot 2 — Gold roll from 97–107 to 104–114.
+• Archer [earc], Night Elf Tier 1 [h002], slot 3 — Spawn s from 6.00 to 6.25.
+• Archer [earc], Night Elf Tier 1 [h002], slot 3 — Gold roll from 36–38 to 35–37.
+• Dryad [e00I], Night Elf Tier 4 [h00L], slot 4 — Gold roll from 58–62 to 64–68.
+• Dark Dryad [e004], Night Elf Tier 5 [h00X], slot 5 — Gold roll from 110–120 to 127–137.
+• Raider [orai], Orc Tier 3 [h003], slot 6 — Spawn s from 6.25 to 6.75.
+• Raider [orai], Orc Tier 3 [h003], slot 6 — Gold roll from 43–45 to 52–54.
+• Abomination [uabo], Undead Tier 4 [h00N], slot 7 — Spawn s from 6.50 to 7.
+• Abomination [uabo], Undead Tier 4 [h00N], slot 7 — Gold roll from 54–58 to 55–59.
+• Dark Abomination [u009], Undead Tier 5 [h012], slot 8 — Spawn s from 7.00 to 7.5.
+• Dark Abomination [u009], Undead Tier 5 [h012], slot 8 — Gold roll from 97–107 to 107–117.
+• Banshee [uban], Elintian Tier 1 [u00B], slot 9 — Spawn s from 6.00 to 6.25.
+• Banshee [uban], Elintian Tier 1 [u00B], slot 9 — Gold roll from 36–38 to 39–41.
+• Warlock [n04X], Elintian Tier 3 [e00G], slot 10 — Spawn s from 6.50 to 6.75.
+• Warlock [n04X], Elintian Tier 3 [e00G], slot 10 — Gold roll from 43–45 to 50–52.
+• Mortar Bombers [hdhw], Elintian Tier 4 [h016], slot 11 — Spawn s from 6.50 to 7.
+• Mortar Bombers [hdhw], Elintian Tier 4 [h016], slot 11 — Gold roll from 56–61 to 64–69.
+• Dark Mortar Bombers [h018], Elintian Tier 5 [h017], slot 12 — Gold roll from 97–107 to 127–137.
+• Crypt Fiend [ucry], Undead Tier 2 [h00B], slot 13 — Spawn s from 6.00 to 6.5.
+• Crypt Fiend [ucry], Undead Tier 2 [h00B], slot 13 — Gold roll from 41–43 to 43–45.
+• Spellbreaker [hspt], Human Tier 3 [h00V], slot 14 — Gold roll from 43–45 to 50–52.
+• Druid of the Talon [e00H], Night Elf Tier 3 [h00J], slot 15 — Gold roll from 43–45 to 54–56.
+• Berserker [otbk], Orc Tier 2 [h00C], slot 16 — Spawn s from 6.00 to 6.25.
+• Ghoul [ugho], Undead Tier 1 [h00Z], slot 17 — Spawn s from 5.50 to 5.75.
+• Ghoul [ugho], Undead Tier 1 [h00Z], slot 17 — Gold roll from 35–37 to 33–35.
+• Ghoul [ugho], Undead Tier 1 [h00Z], slot 17 — Public base XP from 40 to 39.
+• Ghoul [ugho], Undead Tier 1 [h00Z], slot 17 — Attack interval s from 0.873015873 to 0.9.
+• Ghoul [ugho], Undead Tier 1 [h00Z], slot 17 — Range from 120 to 125.
+• Ghoul [ugho], Undead Tier 1 [h00Z], slot 17 — Movement speed from 360 to 370.
+• Ghoul [ugho], Undead Tier 1 [h00Z], slot 17 — Second weapon interval s from 0.793651 to 0.82.
+• Ghoul [ugho], Undead Tier 1 [h00Z], slot 17 — Second weapon range from 66 to 125.
+• Militia [hmil], Human Tier 2 [h00G], slot 18 — Gold roll from 41–42 to 40–41.
+• Militia [hmil], Human Tier 2 [h00G], slot 18 — Attack interval s from 1.222222222 to 1.1.
+• Skeletal Mage [uskm], Undead Tier 3 [h00I], slot 19 — Spawn s from 6.00 to 6.25.
+• Skeletal Mage [uskm], Undead Tier 3 [h00I], slot 19 — Gold roll from 43–45 to 52–54.
+• Wraith [ngh2], Elintian Tier 2 [n01N], slot 20 — Spawn s from 6.00 to 6.25.
+• Rifleman [hrif], Human Tier 1 [h00W], slot 21 — Spawn s from 6.25 to 6.75.
+• Rifleman [hrif], Human Tier 1 [h00W], slot 21 — Gold roll from 37–39 to 42–44.
+• Huntress [esen], Night Elf Tier 2 [h00D], slot 22 — Spawn s from 6.50 to 6.75.
+• Huntress [esen], Night Elf Tier 2 [h00D], slot 22 — Gold roll from 41–43 to 45–47.
+• Headhunter [ohun], Orc Tier 1 [h00H], slot 23 — Spawn s from 5.75 to 6.75.
+• Tauren [otau], Orc Tier 4 [h00M], slot 24 — Spawn s from 7.00 to 8.
+• Tauren [otau], Orc Tier 4 [h00M], slot 24 — Gold roll from 57–60 to 59–62.
+• Dark Tauren [o009], Orc Tier 5 [h011], slot 25 — Spawn s from 7.00 to 8.5.
+• Dark Tauren [o009], Orc Tier 5 [h011], slot 25 — Gold roll from 97–107 to 107–117.
+• Rifleman [hrif], Human Tier 1 [h02N], slot 26 — Spawn s from 6.25 to 6.75.
+• Rifleman [hrif], Human Tier 1 [h02N], slot 26 — Gold roll from 37–39 to 42–44.
+• Headhunter [ohun], Orc Tier 1 [h023], slot 27 — Spawn s from 5.75 to 6.75.
+• Huntress [esen], Night Elf Tier 2 [h027], slot 28 — Spawn s from 6.50 to 6.75.
+• Huntress [esen], Night Elf Tier 2 [h027], slot 28 — Gold roll from 41–43 to 45–47.
+• Tauren [otau], Orc Tier 4 [h026], slot 29 — Spawn s from 7.00 to 8.
+• Tauren [otau], Orc Tier 4 [h026], slot 29 — Gold roll from 57–60 to 59–62.
+• Dark Tauren [o009], Orc Tier 5 [h02M], slot 30 — Spawn s from 7.00 to 8.5.
+• Dark Tauren [o009], Orc Tier 5 [h02M], slot 30 — Gold roll from 97–107 to 107–117.
+• Archer [earc], Night Elf Tier 1 [h022], slot 31 — Spawn s from 6.00 to 6.25.
+• Archer [earc], Night Elf Tier 1 [h022], slot 31 — Gold roll from 36–38 to 35–37.
+• Dryad [e00I], Night Elf Tier 4 [h02K], slot 32 — Gold roll from 58–62 to 64–68.
+• Dark Dryad [e004], Night Elf Tier 5 [h02L], slot 33 — Gold roll from 107–117 to 127–137.
+• Dark Knight [h014], Human Tier 5 [h042], slot 35 — Gold roll from 97–107 to 104–114.
+• Crypt Fiend [ucry], Undead Tier 2 [h03J], slot 36 — Spawn s from 6.00 to 6.5.
+• Crypt Fiend [ucry], Undead Tier 2 [h03J], slot 36 — Gold roll from 41–43 to 43–45.
+• Abomination [uabo], Undead Tier 4 [h03L], slot 37 — Spawn s from 6.50 to 7.
+• Abomination [uabo], Undead Tier 4 [h03L], slot 37 — Gold roll from 54–58 to 55–59.
+• Dark Abomination [u009], Undead Tier 5 [h03W], slot 38 — Spawn s from 7.00 to 7.5.
+• Dark Abomination [u009], Undead Tier 5 [h03W], slot 38 — Gold roll from 97–107 to 107–117.
+• Banshee [uban], Elintian Tier 1 [u011], slot 39 — Spawn s from 6.00 to 6.25.
+• Banshee [uban], Elintian Tier 1 [u011], slot 39 — Gold roll from 36–38 to 39–41.
+• Warlock [n04X], Elintian Tier 3 [e013], slot 40 — Spawn s from 6.50 to 6.75.
+• Warlock [n04X], Elintian Tier 3 [e013], slot 40 — Gold roll from 43–45 to 50–52.
+• Mortar Bombers [hdhw], Elintian Tier 4 [h04C], slot 41 — Spawn s from 6.50 to 7.
+• Mortar Bombers [hdhw], Elintian Tier 4 [h04C], slot 41 — Gold roll from 56–61 to 64–69.
+• Dark Mortar Bombers [h018], Elintian Tier 5 [h04G], slot 42 — Gold roll from 97–107 to 127–137.
+• Raider [orai], Orc Tier 3 [h025], slot 43 — Spawn s from 6.25 to 6.75.
+• Raider [orai], Orc Tier 3 [h025], slot 43 — Gold roll from 43–45 to 52–54.
+• Ghoul [ugho], Undead Tier 1 [h02O], slot 44 — Spawn s from 5.50 to 5.75.
+• Ghoul [ugho], Undead Tier 1 [h02O], slot 44 — Gold roll from 35–37 to 33–35.
+• Ghoul [ugho], Undead Tier 1 [h02O], slot 44 — Public base XP from 40 to 39.
+• Ghoul [ugho], Undead Tier 1 [h02O], slot 44 — Attack interval s from 0.873015873 to 0.9.
+• Ghoul [ugho], Undead Tier 1 [h02O], slot 44 — Range from 120 to 125.
+• Ghoul [ugho], Undead Tier 1 [h02O], slot 44 — Movement speed from 360 to 370.
+• Ghoul [ugho], Undead Tier 1 [h02O], slot 44 — Second weapon interval s from 0.793651 to 0.82.
+• Ghoul [ugho], Undead Tier 1 [h02O], slot 44 — Second weapon range from 66 to 125.
+• Skeletal Mage [uskm], Undead Tier 3 [h03K], slot 45 — Spawn s from 6.00 to 6.25.
+• Skeletal Mage [uskm], Undead Tier 3 [h03K], slot 45 — Gold roll from 43–45 to 52–54.
+• Druid of the Talon [e00H], Night Elf Tier 3 [h028], slot 46 — Gold roll from 43–45 to 54–56.
+• Wraith [ngh2], Elintian Tier 2 [n01M], slot 47 — Spawn s from 6.00 to 6.25.
+• Militia [hmil], Human Tier 2 [h03X], slot 48 — Gold roll from 41–42 to 40–41.
+• Militia [hmil], Human Tier 2 [h03X], slot 48 — Attack interval s from 1.222222222 to 1.1.
+• Spellbreaker [hspt], Human Tier 3 [h040], slot 49 — Gold roll from 43–45 to 50–52.
+• Berserker [otbk], Orc Tier 2 [h024], slot 50 — Spawn s from 6.00 to 6.25.
+• Burning Archer [nskf], Switched form [51], slot 51 — Spawn s from 6.00 to 6.25.
+• Burning Archer [nskf], Switched form [51], slot 51 — Gold roll from 38–40 to 24–26.
+• Burning Archer [nskf], Switched form [51], slot 51 — HP from 560 to 540.
+• Mountain Giant [eXMg], Switched form [52], slot 52 — Spawn s from 15.00 to 12.00.
+• Mountain Giant [eXMg], Switched form [52], slot 52 — Gold roll from 58–62 to 69–73.
+• Mountain Giant [eXMg], Switched form [52], slot 52 — Public base XP from 85 to 90.
+• Mountain Giant [eXMg], Switched form [52], slot 52 — Range from 128 to 140.
+• Marine [hXMr], Switched form [53], slot 53 — Attack interval s from 1.291866028 to 1.25.
+• Grunt [ogru], Switched form [54], slot 54 — Gold roll from 36–38 to 38–40.
+• Grunt [ogru], Switched form [54], slot 54 — Armor from 3 to 2.
+• Grunt [ogru], Switched form [54], slot 54 — Attack interval s from 1.2 to 1.1.
+• Grunt [ogru], Switched form [54], slot 54 — Range from 110 to 115.
+• Kodo Beast [oXKd], Switched form [55], slot 55 — Spawn s from 6.50 to 6.75.
+• Kodo Beast [oXKd], Switched form [55], slot 55 — Gold roll from 40–42 to 50–52.

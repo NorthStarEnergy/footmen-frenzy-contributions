@@ -1,0 +1,6 @@
+**1/5 · Installed locally | 799X RC6 Pooling**
+• **Public gold** — the previous Open Pooling test unlocked gold at 0:00. It now unlocks at **3:50 (230 game seconds)** from match start, matching 799W-RC6. The Allies menu, F3 and autopool follow that clock.
+• **Pro and Private gold** — both remain open at 0:00. Transfers are limited to teammates.
+• **New bot option for Public** — a recognized league host bot can send `-nopool` before 3:50 to keep gold closed for that match. With no command the usual timer applies. Players and watcher bots cannot set it. A late command cannot close an open pool.
+• **Items** — no binding to players, heroes or packhorses. Teammates can still pass gear, crafted items and dropped boots before 3:50 and even under the bot’s gold lock. Existing item and inventory limits are unchanged.
+• Both local 799X copies are installed and verified. The fleet-side sender and live match are unverified. The league test map has not shipped.

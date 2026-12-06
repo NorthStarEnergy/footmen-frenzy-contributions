@@ -1,0 +1,7 @@
+Complete numeric object-field ledger, grouped by changed rank. Base and skin layers are kept separate.
+
+• Overdrive [R009] — Button Position (Y) [gbpy], Base, from 2 to —. war3mapskin.w3q.
+• Overdrive [R009] — Gold Base [gglb], Base, from 500 to —. war3map.w3q.
+• Overdrive [R009] — Lumber Base [glmb], Base, from 0 to —. war3map.w3q.
+• Overdrive [R009] — Time Base [gtib], Base, from 0 to —. war3map.w3q.
+• RXMg [RXMg] — Levels [glvl], Base, from — to 6. war3map.w3q.

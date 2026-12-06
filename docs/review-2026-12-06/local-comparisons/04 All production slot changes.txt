@@ -1,0 +1,446 @@
+799W-RC6 → 799X Editor Sync. Slots can change unit. Combat fields precede buffs and research.
+
+• Slot 0, Footman [hfoo] → Footman [h060] — bounty_base from 19 to 25.
+• Slot 0, Footman [hfoo] → Footman [h060] — bounty_roll from 20–21 to 26–27.
+• Slot 0, Footman [hfoo] → Footman [h060] — ffgs_spawn_interval from 8 to 8.00.
+• Slot 0, Footman [hfoo] → Footman [h060] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 0, Footman [hfoo] → Footman [h060] — move from 310 to 320.
+• Slot 0, Footman [hfoo] → Footman [h060] — public_base_XP from no entry to 24.
+• Slot 0, Footman [hfoo] → Footman [h060] — udg_spawn_unit from hfoo to h060.
+• Slot 0, Footman [hfoo] → Footman [h060] — unit from Footman [hfoo] to Footman [h060].
+• Slot 1, Knight [hkni] → Knight [hkni] — ffgs_spawn_interval from 8 to 7.00.
+• Slot 1, Knight [hkni] → Knight [hkni] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 1, Knight [hkni] → Knight [hkni] — public_base_XP from no entry to 85.
+• Slot 1, Knight [hkni] → Knight [hkni] — range from 130 to 135.
+• Slot 2, Dark Knight [h014] → Dark Knight [h014] — bounty_base from 95 to 102.
+• Slot 2, Dark Knight [h014] → Dark Knight [h014] — bounty_roll from 97–107 to 104–114.
+• Slot 2, Dark Knight [h014] → Dark Knight [h014] — ffgs_spawn_interval from 8 to 7.00.
+• Slot 2, Dark Knight [h014] → Dark Knight [h014] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 2, Dark Knight [h014] → Dark Knight [h014] — public_base_XP from no entry to 150.
+• Slot 3, Archer [earc] → Archer [earc] — HP from 540 to 535.
+• Slot 3, Archer [earc] → Archer [earc] — bounty_base from 38 to 34.
+• Slot 3, Archer [earc] → Archer [earc] — bounty_roll from 39–41 to 35–37.
+• Slot 3, Archer [earc] → Archer [earc] — ffgs_spawn_interval from 8 to 6.25.
+• Slot 3, Archer [earc] → Archer [earc] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 3, Archer [earc] → Archer [earc] — public_base_XP from no entry to 40.
+• Slot 4, Dryad [e00I] → Dryad [e00I] — bounty_base from 57 to 63.
+• Slot 4, Dryad [e00I] → Dryad [e00I] — bounty_roll from 58–62 to 64–68.
+• Slot 4, Dryad [e00I] → Dryad [e00I] — ffgs_spawn_interval from 8 to 7.00.
+• Slot 4, Dryad [e00I] → Dryad [e00I] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 4, Dryad [e00I] → Dryad [e00I] — public_base_XP from no entry to 85.
+• Slot 5, Dark Dryad [e004] → Dark Dryad [e004] — bounty_base from 108 to 125.
+• Slot 5, Dark Dryad [e004] → Dark Dryad [e004] — bounty_roll from 110–120 to 127–137.
+• Slot 5, Dark Dryad [e004] → Dark Dryad [e004] — ffgs_spawn_interval from 8 to 7.00.
+• Slot 5, Dark Dryad [e004] → Dark Dryad [e004] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 5, Dark Dryad [e004] → Dark Dryad [e004] — public_base_XP from no entry to 150.
+• Slot 6, Raider [orai] → Raider [orai] — backswing from 0.25 to 0.2.
+• Slot 6, Raider [orai] → Raider [orai] — bounty_base from 42 to 51.
+• Slot 6, Raider [orai] → Raider [orai] — bounty_roll from 43–45 to 52–54.
+• Slot 6, Raider [orai] → Raider [orai] — ffgs_spawn_interval from 8 to 6.75.
+• Slot 6, Raider [orai] → Raider [orai] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 6, Raider [orai] → Raider [orai] — point from 0.25 to 0.2.
+• Slot 6, Raider [orai] → Raider [orai] — public_base_XP from no entry to 60.
+• Slot 7, Abomination [uabo] → Abomination [uabo] — bounty_base from 53 to 54.
+• Slot 7, Abomination [uabo] → Abomination [uabo] — bounty_roll from 54–58 to 55–59.
+• Slot 7, Abomination [uabo] → Abomination [uabo] — ffgs_spawn_interval from 8 to 7.
+• Slot 7, Abomination [uabo] → Abomination [uabo] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 7, Abomination [uabo] → Abomination [uabo] — public_base_XP from no entry to 85.
+• Slot 8, Dark Abomination [u009] → Dark Abomination [u009] — bounty_base from 95 to 105.
+• Slot 8, Dark Abomination [u009] → Dark Abomination [u009] — bounty_roll from 97–107 to 107–117.
+• Slot 8, Dark Abomination [u009] → Dark Abomination [u009] — ffgs_spawn_interval from 8 to 7.5.
+• Slot 8, Dark Abomination [u009] → Dark Abomination [u009] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 8, Dark Abomination [u009] → Dark Abomination [u009] — public_base_XP from no entry to 150.
+• Slot 9, Banshee [uban] → Banshee [uban] — HP from 540 to 530.
+• Slot 9, Banshee [uban] → Banshee [uban] — armor_type from 1 to 7.
+• Slot 9, Banshee [uban] → Banshee [uban] — att_base from 35 to 34.
+• Slot 9, Banshee [uban] → Banshee [uban] — backswing from 0.1 to 0.25.
+• Slot 9, Banshee [uban] → Banshee [uban] — ffgs_spawn_interval from 8 to 6.25.
+• Slot 9, Banshee [uban] → Banshee [uban] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 9, Banshee [uban] → Banshee [uban] — hit from 36–39 to 35–38.
+• Slot 9, Banshee [uban] → Banshee [uban] — point from 0.15 to 0.25.
+• Slot 9, Banshee [uban] → Banshee [uban] — public_base_XP from no entry to 40.
+• Slot 9, Banshee [uban] → Banshee [uban] — range from 650 to 640.
+• Slot 10, Warlock [n04X] → Warlock [n04X] — bounty_base from 42 to 49.
+• Slot 10, Warlock [n04X] → Warlock [n04X] — bounty_roll from 43–45 to 50–52.
+• Slot 10, Warlock [n04X] → Warlock [n04X] — ffgs_spawn_interval from 8 to 6.75.
+• Slot 10, Warlock [n04X] → Warlock [n04X] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 10, Warlock [n04X] → Warlock [n04X] — public_base_XP from no entry to 60.
+• Slot 11, Mortar Bombers [hdhw] → Mortar Bombers [hdhw] — bounty_base from 55 to 63.
+• Slot 11, Mortar Bombers [hdhw] → Mortar Bombers [hdhw] — bounty_roll from 56–61 to 64–69.
+• Slot 11, Mortar Bombers [hdhw] → Mortar Bombers [hdhw] — ffgs_spawn_interval from 8 to 7.
+• Slot 11, Mortar Bombers [hdhw] → Mortar Bombers [hdhw] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 11, Mortar Bombers [hdhw] → Mortar Bombers [hdhw] — public_base_XP from no entry to 85.
+• Slot 12, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — backswing from 0.28 to 0.3.
+• Slot 12, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — bounty_base from 95 to 125.
+• Slot 12, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — bounty_roll from 97–107 to 127–137.
+• Slot 12, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — ffgs_spawn_interval from 8 to 7.00.
+• Slot 12, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 12, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — point from 0.5 to 0.3.
+• Slot 12, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — public_base_XP from no entry to 150.
+• Slot 13, Crypt Fiend [ucry] → Crypt Fiend [ucry] — att_CD from 1.2 to 1.1.
+• Slot 13, Crypt Fiend [ucry] → Crypt Fiend [ucry] — bounty_base from 40 to 42.
+• Slot 13, Crypt Fiend [ucry] → Crypt Fiend [ucry] — bounty_roll from 41–43 to 43–45.
+• Slot 13, Crypt Fiend [ucry] → Crypt Fiend [ucry] — ffgs_spawn_interval from 8 to 6.5.
+• Slot 13, Crypt Fiend [ucry] → Crypt Fiend [ucry] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 13, Crypt Fiend [ucry] → Crypt Fiend [ucry] — move from 330 to 340.
+• Slot 13, Crypt Fiend [ucry] → Crypt Fiend [ucry] — public_base_XP from no entry to 60.
+• Slot 14, Spellbreaker [hspt] → Spellbreaker [hspt] — HP from 680 to 700.
+• Slot 14, Spellbreaker [hspt] → Spellbreaker [hspt] — bounty_base from 42 to 49.
+• Slot 14, Spellbreaker [hspt] → Spellbreaker [hspt] — bounty_roll from 43–45 to 50–52.
+• Slot 14, Spellbreaker [hspt] → Spellbreaker [hspt] — ffgs_spawn_interval from 6.25 to 6.00.
+• Slot 14, Spellbreaker [hspt] → Spellbreaker [hspt] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 14, Spellbreaker [hspt] → Spellbreaker [hspt] — public_base_XP from no entry to 60.
+• Slot 15, Druid of the Talon [e00H] → Druid of the Talon [e00H] — backswing from 0.2 to 0.15.
+• Slot 15, Druid of the Talon [e00H] → Druid of the Talon [e00H] — bounty_base from 42 to 53.
+• Slot 15, Druid of the Talon [e00H] → Druid of the Talon [e00H] — bounty_roll from 43–45 to 54–56.
+• Slot 15, Druid of the Talon [e00H] → Druid of the Talon [e00H] — ffgs_spawn_interval from 6.25 to 6.00.
+• Slot 15, Druid of the Talon [e00H] → Druid of the Talon [e00H] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 15, Druid of the Talon [e00H] → Druid of the Talon [e00H] — point from 0.2 to 0.15.
+• Slot 15, Druid of the Talon [e00H] → Druid of the Talon [e00H] — public_base_XP from no entry to 60.
+• Slot 16, Berserker [otbk] → Berserker [otbk] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 16, Berserker [otbk] → Berserker [otbk] — public_base_XP from no entry to 60.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — HP from 570 to 750.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — armor from 0 to 2.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — armor_type from 1 to 2.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — att_CD from 1.1 to 0.9.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — att_base from 36 to 18.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — att_num_dice from 1 to 2.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — backswing from 0.2 to 0.1.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — bounty_base from 37 to 32.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — bounty_roll from 38–40 to 33–35.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — ffgs_spawn_interval from 6.25 to 5.75.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — hit from 37–39 to 20–24.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — move from 320 to 370.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — point from 0.2 to 0.1.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — public_base_XP from no entry to 39.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — range from 640 to 125.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — slot2 CD from no entry to 0.82.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — slot2 base from no entry to 10.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — slot2 dice from no entry to 1.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — slot2 sides from no entry to 2.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — slot2 targets from no entry to structure.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — udg_spawn_unit from nskf to ugho.
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — unit from Burning Archer [nskf] to Ghoul [ugho].
+• Slot 17, Burning Archer [nskf] → Ghoul [ugho] — weapons enabled from 1 to 3.
+• Slot 18, Militia [hmil] → Militia [hmil] — armor from 3 to 0.
+• Slot 18, Militia [hmil] → Militia [hmil] — armor_type from 1 to 2.
+• Slot 18, Militia [hmil] → Militia [hmil] — bounty_base from 40 to 39.
+• Slot 18, Militia [hmil] → Militia [hmil] — bounty_roll from 41–42 to 40–41.
+• Slot 18, Militia [hmil] → Militia [hmil] — ffgs_spawn_interval from 6.25 to 6.00.
+• Slot 18, Militia [hmil] → Militia [hmil] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 18, Militia [hmil] → Militia [hmil] — public_base_XP from no entry to 40.
+• Slot 19, Skeletal Mage [uskm] → Skeletal Mage [uskm] — bounty_base from 42 to 51.
+• Slot 19, Skeletal Mage [uskm] → Skeletal Mage [uskm] — bounty_roll from 43–45 to 52–54.
+• Slot 19, Skeletal Mage [uskm] → Skeletal Mage [uskm] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 19, Skeletal Mage [uskm] → Skeletal Mage [uskm] — public_base_XP from no entry to 60.
+• Slot 20, Wraith [ngh2] → Wraith [ngh2] — HP from 680 to 660.
+• Slot 20, Wraith [ngh2] → Wraith [ngh2] — armor_type from 1 to 7.
+• Slot 20, Wraith [ngh2] → Wraith [ngh2] — att_base from 44 to 43.
+• Slot 20, Wraith [ngh2] → Wraith [ngh2] — backswing from 0.2 to 0.25.
+• Slot 20, Wraith [ngh2] → Wraith [ngh2] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 20, Wraith [ngh2] → Wraith [ngh2] — hit from 45–47 to 44–46.
+• Slot 20, Wraith [ngh2] → Wraith [ngh2] — point from 0.15 to 0.25.
+• Slot 20, Wraith [ngh2] → Wraith [ngh2] — public_base_XP from no entry to 60.
+• Slot 20, Wraith [ngh2] → Wraith [ngh2] — range from 690 to 680.
+• Slot 21, Rifleman [hrif] → Rifleman [hrif] — bounty_base from 39 to 41.
+• Slot 21, Rifleman [hrif] → Rifleman [hrif] — bounty_roll from 40–42 to 42–44.
+• Slot 21, Rifleman [hrif] → Rifleman [hrif] — ffgs_spawn_interval from 8.75 to 6.75.
+• Slot 21, Rifleman [hrif] → Rifleman [hrif] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 21, Rifleman [hrif] → Rifleman [hrif] — public_base_XP from no entry to 40.
+• Slot 22, Huntress [esen] → Huntress [esen] — bounty_base from 40 to 44.
+• Slot 22, Huntress [esen] → Huntress [esen] — bounty_roll from 41–43 to 45–47.
+• Slot 22, Huntress [esen] → Huntress [esen] — ffgs_spawn_interval from 8.75 to 6.75.
+• Slot 22, Huntress [esen] → Huntress [esen] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 22, Huntress [esen] → Huntress [esen] — public_base_XP from no entry to 60.
+• Slot 23, Headhunter [ohun] → Headhunter [ohun] — ffgs_spawn_interval from 8.75 to 6.75.
+• Slot 23, Headhunter [ohun] → Headhunter [ohun] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 23, Headhunter [ohun] → Headhunter [ohun] — public_base_XP from no entry to 40.
+• Slot 24, Tauren [otau] → Tauren [otau] — bounty_base from 56 to 58.
+• Slot 24, Tauren [otau] → Tauren [otau] — bounty_roll from 57–60 to 59–62.
+• Slot 24, Tauren [otau] → Tauren [otau] — ffgs_spawn_interval from 8.75 to 8.
+• Slot 24, Tauren [otau] → Tauren [otau] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 24, Tauren [otau] → Tauren [otau] — public_base_XP from no entry to 85.
+• Slot 25, Dark Tauren [o009] → Dark Tauren [o009] — bounty_base from 95 to 105.
+• Slot 25, Dark Tauren [o009] → Dark Tauren [o009] — bounty_roll from 97–107 to 107–117.
+• Slot 25, Dark Tauren [o009] → Dark Tauren [o009] — ffgs_spawn_interval from 8.75 to 8.5.
+• Slot 25, Dark Tauren [o009] → Dark Tauren [o009] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 25, Dark Tauren [o009] → Dark Tauren [o009] — public_base_XP from no entry to 150.
+• Slot 26, Rifleman [hrif] → Rifleman [hrif] — bounty_base from 39 to 41.
+• Slot 26, Rifleman [hrif] → Rifleman [hrif] — bounty_roll from 40–42 to 42–44.
+• Slot 26, Rifleman [hrif] → Rifleman [hrif] — ffgs_spawn_interval from 8.75 to 6.75.
+• Slot 26, Rifleman [hrif] → Rifleman [hrif] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 26, Rifleman [hrif] → Rifleman [hrif] — public_base_XP from no entry to 40.
+• Slot 27, Headhunter [ohun] → Headhunter [ohun] — ffgs_spawn_interval from 8.75 to 6.75.
+• Slot 27, Headhunter [ohun] → Headhunter [ohun] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 27, Headhunter [ohun] → Headhunter [ohun] — public_base_XP from no entry to 40.
+• Slot 28, Huntress [esen] → Huntress [esen] — bounty_base from 40 to 44.
+• Slot 28, Huntress [esen] → Huntress [esen] — bounty_roll from 41–43 to 45–47.
+• Slot 28, Huntress [esen] → Huntress [esen] — ffgs_spawn_interval from 8.75 to 6.75.
+• Slot 28, Huntress [esen] → Huntress [esen] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 28, Huntress [esen] → Huntress [esen] — public_base_XP from no entry to 60.
+• Slot 29, Tauren [otau] → Tauren [otau] — bounty_base from 56 to 58.
+• Slot 29, Tauren [otau] → Tauren [otau] — bounty_roll from 57–60 to 59–62.
+• Slot 29, Tauren [otau] → Tauren [otau] — ffgs_spawn_interval from 8.75 to 8.
+• Slot 29, Tauren [otau] → Tauren [otau] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 29, Tauren [otau] → Tauren [otau] — public_base_XP from no entry to 85.
+• Slot 30, Dark Tauren [o009] → Dark Tauren [o009] — bounty_base from 95 to 105.
+• Slot 30, Dark Tauren [o009] → Dark Tauren [o009] — bounty_roll from 97–107 to 107–117.
+• Slot 30, Dark Tauren [o009] → Dark Tauren [o009] — ffgs_spawn_interval from 8.75 to 8.5.
+• Slot 30, Dark Tauren [o009] → Dark Tauren [o009] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 30, Dark Tauren [o009] → Dark Tauren [o009] — public_base_XP from no entry to 150.
+• Slot 31, Archer [earc] → Archer [earc] — HP from 540 to 535.
+• Slot 31, Archer [earc] → Archer [earc] — bounty_base from 38 to 34.
+• Slot 31, Archer [earc] → Archer [earc] — bounty_roll from 39–41 to 35–37.
+• Slot 31, Archer [earc] → Archer [earc] — ffgs_spawn_interval from 8 to 6.25.
+• Slot 31, Archer [earc] → Archer [earc] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 31, Archer [earc] → Archer [earc] — public_base_XP from no entry to 40.
+• Slot 32, Dryad [e00I] → Dryad [e00I] — bounty_base from 57 to 63.
+• Slot 32, Dryad [e00I] → Dryad [e00I] — bounty_roll from 58–62 to 64–68.
+• Slot 32, Dryad [e00I] → Dryad [e00I] — ffgs_spawn_interval from 8 to 7.00.
+• Slot 32, Dryad [e00I] → Dryad [e00I] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 32, Dryad [e00I] → Dryad [e00I] — public_base_XP from no entry to 85.
+• Slot 33, Dark Dryad [e004] → Dark Dryad [e004] — bounty_base from 105 to 125.
+• Slot 33, Dark Dryad [e004] → Dark Dryad [e004] — bounty_roll from 107–117 to 127–137.
+• Slot 33, Dark Dryad [e004] → Dark Dryad [e004] — ffgs_spawn_interval from 8 to 7.00.
+• Slot 33, Dark Dryad [e004] → Dark Dryad [e004] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 33, Dark Dryad [e004] → Dark Dryad [e004] — public_base_XP from no entry to 150.
+• Slot 34, Knight [hkni] → Knight [hkni] — ffgs_spawn_interval from 8 to 7.00.
+• Slot 34, Knight [hkni] → Knight [hkni] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 34, Knight [hkni] → Knight [hkni] — public_base_XP from no entry to 85.
+• Slot 34, Knight [hkni] → Knight [hkni] — range from 130 to 135.
+• Slot 35, Dark Knight [h014] → Dark Knight [h014] — bounty_base from 95 to 102.
+• Slot 35, Dark Knight [h014] → Dark Knight [h014] — bounty_roll from 97–107 to 104–114.
+• Slot 35, Dark Knight [h014] → Dark Knight [h014] — ffgs_spawn_interval from 8 to 7.00.
+• Slot 35, Dark Knight [h014] → Dark Knight [h014] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 35, Dark Knight [h014] → Dark Knight [h014] — public_base_XP from no entry to 150.
+• Slot 36, Crypt Fiend [ucry] → Crypt Fiend [ucry] — att_CD from 1.2 to 1.1.
+• Slot 36, Crypt Fiend [ucry] → Crypt Fiend [ucry] — bounty_base from 40 to 42.
+• Slot 36, Crypt Fiend [ucry] → Crypt Fiend [ucry] — bounty_roll from 41–43 to 43–45.
+• Slot 36, Crypt Fiend [ucry] → Crypt Fiend [ucry] — ffgs_spawn_interval from 8 to 6.5.
+• Slot 36, Crypt Fiend [ucry] → Crypt Fiend [ucry] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 36, Crypt Fiend [ucry] → Crypt Fiend [ucry] — move from 330 to 340.
+• Slot 36, Crypt Fiend [ucry] → Crypt Fiend [ucry] — public_base_XP from no entry to 60.
+• Slot 37, Abomination [uabo] → Abomination [uabo] — bounty_base from 53 to 54.
+• Slot 37, Abomination [uabo] → Abomination [uabo] — bounty_roll from 54–58 to 55–59.
+• Slot 37, Abomination [uabo] → Abomination [uabo] — ffgs_spawn_interval from 8 to 7.
+• Slot 37, Abomination [uabo] → Abomination [uabo] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 37, Abomination [uabo] → Abomination [uabo] — public_base_XP from no entry to 85.
+• Slot 38, Dark Abomination [u009] → Dark Abomination [u009] — bounty_base from 95 to 105.
+• Slot 38, Dark Abomination [u009] → Dark Abomination [u009] — bounty_roll from 97–107 to 107–117.
+• Slot 38, Dark Abomination [u009] → Dark Abomination [u009] — ffgs_spawn_interval from 8 to 7.5.
+• Slot 38, Dark Abomination [u009] → Dark Abomination [u009] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 38, Dark Abomination [u009] → Dark Abomination [u009] — public_base_XP from no entry to 150.
+• Slot 39, Banshee [uban] → Banshee [uban] — HP from 540 to 530.
+• Slot 39, Banshee [uban] → Banshee [uban] — armor_type from 1 to 7.
+• Slot 39, Banshee [uban] → Banshee [uban] — att_base from 35 to 34.
+• Slot 39, Banshee [uban] → Banshee [uban] — backswing from 0.1 to 0.25.
+• Slot 39, Banshee [uban] → Banshee [uban] — ffgs_spawn_interval from 8 to 6.25.
+• Slot 39, Banshee [uban] → Banshee [uban] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 39, Banshee [uban] → Banshee [uban] — hit from 36–39 to 35–38.
+• Slot 39, Banshee [uban] → Banshee [uban] — point from 0.15 to 0.25.
+• Slot 39, Banshee [uban] → Banshee [uban] — public_base_XP from no entry to 40.
+• Slot 39, Banshee [uban] → Banshee [uban] — range from 650 to 640.
+• Slot 40, Warlock [n04X] → Warlock [n04X] — bounty_base from 42 to 49.
+• Slot 40, Warlock [n04X] → Warlock [n04X] — bounty_roll from 43–45 to 50–52.
+• Slot 40, Warlock [n04X] → Warlock [n04X] — ffgs_spawn_interval from 8 to 6.75.
+• Slot 40, Warlock [n04X] → Warlock [n04X] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 40, Warlock [n04X] → Warlock [n04X] — public_base_XP from no entry to 60.
+• Slot 41, Mortar Bombers [hdhw] → Mortar Bombers [hdhw] — bounty_base from 55 to 63.
+• Slot 41, Mortar Bombers [hdhw] → Mortar Bombers [hdhw] — bounty_roll from 56–61 to 64–69.
+• Slot 41, Mortar Bombers [hdhw] → Mortar Bombers [hdhw] — ffgs_spawn_interval from 8 to 7.
+• Slot 41, Mortar Bombers [hdhw] → Mortar Bombers [hdhw] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 41, Mortar Bombers [hdhw] → Mortar Bombers [hdhw] — public_base_XP from no entry to 85.
+• Slot 42, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — backswing from 0.28 to 0.3.
+• Slot 42, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — bounty_base from 95 to 125.
+• Slot 42, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — bounty_roll from 97–107 to 127–137.
+• Slot 42, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — ffgs_spawn_interval from 8 to 7.00.
+• Slot 42, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 42, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — point from 0.5 to 0.3.
+• Slot 42, Dark Mortar Bombers [h018] → Dark Mortar Bombers [h018] — public_base_XP from no entry to 150.
+• Slot 43, Raider [orai] → Raider [orai] — backswing from 0.25 to 0.2.
+• Slot 43, Raider [orai] → Raider [orai] — bounty_base from 42 to 51.
+• Slot 43, Raider [orai] → Raider [orai] — bounty_roll from 43–45 to 52–54.
+• Slot 43, Raider [orai] → Raider [orai] — ffgs_spawn_interval from 8 to 6.75.
+• Slot 43, Raider [orai] → Raider [orai] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 43, Raider [orai] → Raider [orai] — point from 0.25 to 0.2.
+• Slot 43, Raider [orai] → Raider [orai] — public_base_XP from no entry to 60.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — HP from 570 to 750.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — armor from 0 to 2.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — armor_type from 1 to 2.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — att_CD from 1.10 to 0.9.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — att_base from 36 to 18.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — att_num_dice from 1 to 2.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — backswing from 0.2 to 0.1.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — bounty_base from 37 to 32.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — bounty_roll from 38–40 to 33–35.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — ffgs_spawn_interval from 6.25 to 5.75.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — hit from 37–39 to 20–24.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — move from 320 to 370.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — point from 0.2 to 0.1.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — public_base_XP from no entry to 39.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — range from 640 to 125.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — slot2 CD from no entry to 0.82.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — slot2 base from no entry to 10.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — slot2 dice from no entry to 1.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — slot2 sides from no entry to 2.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — slot2 targets from no entry to structure.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — udg_spawn_unit from nskf to ugho.
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — unit from Burning Archer [nskf] to Ghoul [ugho].
+• Slot 44, Burning Archer [nskf] → Ghoul [ugho] — weapons enabled from 1 to 3.
+• Slot 45, Skeletal Mage [uskm] → Skeletal Mage [uskm] — bounty_base from 42 to 51.
+• Slot 45, Skeletal Mage [uskm] → Skeletal Mage [uskm] — bounty_roll from 43–45 to 52–54.
+• Slot 45, Skeletal Mage [uskm] → Skeletal Mage [uskm] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 45, Skeletal Mage [uskm] → Skeletal Mage [uskm] — public_base_XP from no entry to 60.
+• Slot 46, Druid of the Talon [e00H] → Druid of the Talon [e00H] — backswing from 0.2 to 0.15.
+• Slot 46, Druid of the Talon [e00H] → Druid of the Talon [e00H] — bounty_base from 42 to 53.
+• Slot 46, Druid of the Talon [e00H] → Druid of the Talon [e00H] — bounty_roll from 43–45 to 54–56.
+• Slot 46, Druid of the Talon [e00H] → Druid of the Talon [e00H] — ffgs_spawn_interval from 6.25 to 6.00.
+• Slot 46, Druid of the Talon [e00H] → Druid of the Talon [e00H] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 46, Druid of the Talon [e00H] → Druid of the Talon [e00H] — point from 0.2 to 0.15.
+• Slot 46, Druid of the Talon [e00H] → Druid of the Talon [e00H] — public_base_XP from no entry to 60.
+• Slot 47, Wraith [ngh2] → Wraith [ngh2] — HP from 680 to 660.
+• Slot 47, Wraith [ngh2] → Wraith [ngh2] — armor_type from 1 to 7.
+• Slot 47, Wraith [ngh2] → Wraith [ngh2] — att_base from 44 to 43.
+• Slot 47, Wraith [ngh2] → Wraith [ngh2] — backswing from 0.2 to 0.25.
+• Slot 47, Wraith [ngh2] → Wraith [ngh2] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 47, Wraith [ngh2] → Wraith [ngh2] — hit from 45–47 to 44–46.
+• Slot 47, Wraith [ngh2] → Wraith [ngh2] — point from 0.15 to 0.25.
+• Slot 47, Wraith [ngh2] → Wraith [ngh2] — public_base_XP from no entry to 60.
+• Slot 47, Wraith [ngh2] → Wraith [ngh2] — range from 690 to 680.
+• Slot 48, Militia [hmil] → Militia [hmil] — armor from 3 to 0.
+• Slot 48, Militia [hmil] → Militia [hmil] — armor_type from 1 to 2.
+• Slot 48, Militia [hmil] → Militia [hmil] — bounty_base from 40 to 39.
+• Slot 48, Militia [hmil] → Militia [hmil] — bounty_roll from 41–42 to 40–41.
+• Slot 48, Militia [hmil] → Militia [hmil] — ffgs_spawn_interval from 6.25 to 6.00.
+• Slot 48, Militia [hmil] → Militia [hmil] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 48, Militia [hmil] → Militia [hmil] — public_base_XP from no entry to 40.
+• Slot 49, Spellbreaker [hspt] → Spellbreaker [hspt] — HP from 680 to 700.
+• Slot 49, Spellbreaker [hspt] → Spellbreaker [hspt] — bounty_base from 42 to 49.
+• Slot 49, Spellbreaker [hspt] → Spellbreaker [hspt] — bounty_roll from 43–45 to 50–52.
+• Slot 49, Spellbreaker [hspt] → Spellbreaker [hspt] — ffgs_spawn_interval from 6.25 to 6.00.
+• Slot 49, Spellbreaker [hspt] → Spellbreaker [hspt] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 49, Spellbreaker [hspt] → Spellbreaker [hspt] — public_base_XP from no entry to 60.
+• Slot 50, Berserker [otbk] → Berserker [otbk] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 50, Berserker [otbk] → Berserker [otbk] — public_base_XP from no entry to 60.
+• Slot 51, no unit → Burning Archer [nskf] — HP from no entry to 540.
+• Slot 51, no unit → Burning Archer [nskf] — armor from no entry to 0.
+• Slot 51, no unit → Burning Archer [nskf] — armor_type from no entry to 1.
+• Slot 51, no unit → Burning Archer [nskf] — att_CD from no entry to 1.1.
+• Slot 51, no unit → Burning Archer [nskf] — att_base from no entry to 28.
+• Slot 51, no unit → Burning Archer [nskf] — att_dice_sides from no entry to 3.
+• Slot 51, no unit → Burning Archer [nskf] — att_num_dice from no entry to 1.
+• Slot 51, no unit → Burning Archer [nskf] — backswing from no entry to 0.2.
+• Slot 51, no unit → Burning Archer [nskf] — bounty_base from no entry to 23.
+• Slot 51, no unit → Burning Archer [nskf] — bounty_dice_sides from no entry to 3.
+• Slot 51, no unit → Burning Archer [nskf] — bounty_num_dice from no entry to 1.
+• Slot 51, no unit → Burning Archer [nskf] — bounty_roll from no entry to 24–26.
+• Slot 51, no unit → Burning Archer [nskf] — ffgs_spawn_interval from no entry to 6.25.
+• Slot 51, no unit → Burning Archer [nskf] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 51, no unit → Burning Archer [nskf] — hit from no entry to 29–31.
+• Slot 51, no unit → Burning Archer [nskf] — level from no entry to 2.
+• Slot 51, no unit → Burning Archer [nskf] — move from no entry to 320.
+• Slot 51, no unit → Burning Archer [nskf] — point from no entry to 0.2.
+• Slot 51, no unit → Burning Archer [nskf] — public_base_XP from no entry to 40.
+• Slot 51, no unit → Burning Archer [nskf] — range from no entry to 640.
+• Slot 51, no unit → Burning Archer [nskf] — udg_spawn_unit from no entry to nskf.
+• Slot 51, no unit → Burning Archer [nskf] — unit from no entry to Burning Archer [nskf].
+• Slot 51, no unit → Burning Archer [nskf] — weapons enabled from no entry to 1.
+• Slot 52, no unit → Mountain Giant [eXMg] — HP from no entry to 2000.
+• Slot 52, no unit → Mountain Giant [eXMg] — armor from no entry to 0.
+• Slot 52, no unit → Mountain Giant [eXMg] — armor_type from no entry to 1.
+• Slot 52, no unit → Mountain Giant [eXMg] — att_CD from no entry to 1.5.
+• Slot 52, no unit → Mountain Giant [eXMg] — att_base from no entry to 51.
+• Slot 52, no unit → Mountain Giant [eXMg] — att_dice_sides from no entry to 7.
+• Slot 52, no unit → Mountain Giant [eXMg] — att_num_dice from no entry to 2.
+• Slot 52, no unit → Mountain Giant [eXMg] — backswing from no entry to 1.
+• Slot 52, no unit → Mountain Giant [eXMg] — bounty_base from no entry to 68.
+• Slot 52, no unit → Mountain Giant [eXMg] — bounty_dice_sides from no entry to 5.
+• Slot 52, no unit → Mountain Giant [eXMg] — bounty_num_dice from no entry to 1.
+• Slot 52, no unit → Mountain Giant [eXMg] — bounty_roll from no entry to 69–73.
+• Slot 52, no unit → Mountain Giant [eXMg] — ffgs_spawn_interval from no entry to 12.00.
+• Slot 52, no unit → Mountain Giant [eXMg] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 52, no unit → Mountain Giant [eXMg] — hit from no entry to 53–65.
+• Slot 52, no unit → Mountain Giant [eXMg] — level from no entry to 4.
+• Slot 52, no unit → Mountain Giant [eXMg] — move from no entry to 270.
+• Slot 52, no unit → Mountain Giant [eXMg] — point from no entry to 0.49.
+• Slot 52, no unit → Mountain Giant [eXMg] — public_base_XP from no entry to 90.
+• Slot 52, no unit → Mountain Giant [eXMg] — range from no entry to 140.
+• Slot 52, no unit → Mountain Giant [eXMg] — slot2 CD from no entry to 2.5.
+• Slot 52, no unit → Mountain Giant [eXMg] — slot2 base from no entry to 32.
+• Slot 52, no unit → Mountain Giant [eXMg] — slot2 dice from no entry to 2.
+• Slot 52, no unit → Mountain Giant [eXMg] — slot2 sides from no entry to 8.
+• Slot 52, no unit → Mountain Giant [eXMg] — slot2 targets from no entry to ground,structure,debris,tree,wall,item,ward.
+• Slot 52, no unit → Mountain Giant [eXMg] — udg_spawn_unit from no entry to eXMg.
+• Slot 52, no unit → Mountain Giant [eXMg] — unit from no entry to Mountain Giant [eXMg].
+• Slot 52, no unit → Mountain Giant [eXMg] — weapons enabled from no entry to 1.
+• Slot 53, no unit → Marine [hXMr] — HP from no entry to 600.
+• Slot 53, no unit → Marine [hXMr] — armor from no entry to 2.
+• Slot 53, no unit → Marine [hXMr] — armor_type from no entry to 1.
+• Slot 53, no unit → Marine [hXMr] — att_CD from no entry to 1.25.
+• Slot 53, no unit → Marine [hXMr] — att_base from no entry to 39.
+• Slot 53, no unit → Marine [hXMr] — att_dice_sides from no entry to 3.
+• Slot 53, no unit → Marine [hXMr] — att_num_dice from no entry to 3.
+• Slot 53, no unit → Marine [hXMr] — backswing from no entry to 0.4.
+• Slot 53, no unit → Marine [hXMr] — bounty_base from no entry to 55.
+• Slot 53, no unit → Marine [hXMr] — bounty_dice_sides from no entry to 4.
+• Slot 53, no unit → Marine [hXMr] — bounty_num_dice from no entry to 1.
+• Slot 53, no unit → Marine [hXMr] — bounty_roll from no entry to 56–59.
+• Slot 53, no unit → Marine [hXMr] — ffgs_spawn_interval from no entry to 7.00.
+• Slot 53, no unit → Marine [hXMr] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 53, no unit → Marine [hXMr] — hit from no entry to 42–48.
+• Slot 53, no unit → Marine [hXMr] — level from no entry to 4.
+• Slot 53, no unit → Marine [hXMr] — move from no entry to 340.
+• Slot 53, no unit → Marine [hXMr] — point from no entry to 0.15.
+• Slot 53, no unit → Marine [hXMr] — public_base_XP from no entry to 85.
+• Slot 53, no unit → Marine [hXMr] — range from no entry to 750.
+• Slot 53, no unit → Marine [hXMr] — udg_spawn_unit from no entry to hXMr.
+• Slot 53, no unit → Marine [hXMr] — unit from no entry to Marine [hXMr].
+• Slot 53, no unit → Marine [hXMr] — weapons enabled from no entry to 1.
+• Slot 54, no unit → Grunt [ogru] — HP from no entry to 1000.
+• Slot 54, no unit → Grunt [ogru] — armor from no entry to 2.
+• Slot 54, no unit → Grunt [ogru] — armor_type from no entry to 2.
+• Slot 54, no unit → Grunt [ogru] — att_CD from no entry to 1.1.
+• Slot 54, no unit → Grunt [ogru] — att_base from no entry to 30.
+• Slot 54, no unit → Grunt [ogru] — att_dice_sides from no entry to 4.
+• Slot 54, no unit → Grunt [ogru] — att_num_dice from no entry to 1.
+• Slot 54, no unit → Grunt [ogru] — backswing from no entry to 0.2.
+• Slot 54, no unit → Grunt [ogru] — bounty_base from no entry to 37.
+• Slot 54, no unit → Grunt [ogru] — bounty_dice_sides from no entry to 3.
+• Slot 54, no unit → Grunt [ogru] — bounty_num_dice from no entry to 1.
+• Slot 54, no unit → Grunt [ogru] — bounty_roll from no entry to 38–40.
+• Slot 54, no unit → Grunt [ogru] — ffgs_spawn_interval from no entry to 6.00.
+• Slot 54, no unit → Grunt [ogru] — ffgs_spawn_unlock_phase from no entry to 1.
+• Slot 54, no unit → Grunt [ogru] — hit from no entry to 31–34.
+• Slot 54, no unit → Grunt [ogru] — level from no entry to 3.
+• Slot 54, no unit → Grunt [ogru] — move from no entry to 345.
+• Slot 54, no unit → Grunt [ogru] — point from no entry to 0.2.
+• Slot 54, no unit → Grunt [ogru] — public_base_XP from no entry to 60.
+• Slot 54, no unit → Grunt [ogru] — range from no entry to 115.
+• Slot 54, no unit → Grunt [ogru] — udg_spawn_unit from no entry to ogru.
+• Slot 54, no unit → Grunt [ogru] — unit from no entry to Grunt [ogru].
+• Slot 54, no unit → Grunt [ogru] — weapons enabled from no entry to 1.
+• Slot 55, no unit → Kodo Beast [oXKd] — HP from no entry to 775.
+• Slot 55, no unit → Kodo Beast [oXKd] — armor from no entry to 1.
+• Slot 55, no unit → Kodo Beast [oXKd] — armor_type from no entry to 2.
+• Slot 55, no unit → Kodo Beast [oXKd] — att_CD from no entry to 1.2.
+• Slot 55, no unit → Kodo Beast [oXKd] — att_base from no entry to 34.
+• Slot 55, no unit → Kodo Beast [oXKd] — att_dice_sides from no entry to 2.
+• Slot 55, no unit → Kodo Beast [oXKd] — att_num_dice from no entry to 1.
+• Slot 55, no unit → Kodo Beast [oXKd] — backswing from no entry to 0.3.
+• Slot 55, no unit → Kodo Beast [oXKd] — bounty_base from no entry to 49.
+• Slot 55, no unit → Kodo Beast [oXKd] — bounty_dice_sides from no entry to 3.
+• Slot 55, no unit → Kodo Beast [oXKd] — bounty_num_dice from no entry to 1.
+• Slot 55, no unit → Kodo Beast [oXKd] — bounty_roll from no entry to 50–52.
+• Slot 55, no unit → Kodo Beast [oXKd] — ffgs_spawn_interval from no entry to 6.75.
+• Slot 55, no unit → Kodo Beast [oXKd] — ffgs_spawn_unlock_phase from no entry to 0.
+• Slot 55, no unit → Kodo Beast [oXKd] — hit from no entry to 35–36.
+• Slot 55, no unit → Kodo Beast [oXKd] — level from no entry to 3.
+• Slot 55, no unit → Kodo Beast [oXKd] — move from no entry to 340.
+• Slot 55, no unit → Kodo Beast [oXKd] — point from no entry to 0.3.
+• Slot 55, no unit → Kodo Beast [oXKd] — public_base_XP from no entry to 60.
+• Slot 55, no unit → Kodo Beast [oXKd] — range from no entry to 475.
+• Slot 55, no unit → Kodo Beast [oXKd] — udg_spawn_unit from no entry to oXKd.
+• Slot 55, no unit → Kodo Beast [oXKd] — unit from no entry to Kodo Beast [oXKd].
+• Slot 55, no unit → Kodo Beast [oXKd] — weapons enabled from no entry to 1.
