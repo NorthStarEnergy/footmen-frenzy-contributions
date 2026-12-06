@@ -1,0 +1,90 @@
+PR #14 · Heroes and spells
+Solo | game data | unit
+
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Speed Base [umvs] — 330 → 320.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Attack 1 - Damage Base [ua1b] — 32 → 34.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Attack 1 - Range [ua1r] — 350 → 150.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Attack 1 - Weapon Type [ua1w] — no map override → normal.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Attack 1 - Projectile Speed [ua1z] — 750 → 0.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Attack 2 - Damage Base [ua2b] — 35 → 30.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Attack 2 - Range [ua2r] — 350 → 130.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Attack 2 - Weapon Type [ua2w] — missile → normal.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Attack 2 - Projectile Speed [ua2z] — 700 → no map override.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Normal [uabi] — A07U,A00L,A0GF,A0A0,A09R → A07U,A0GF,A0A0,A09R.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Acquisition Range [uacq] — 500 → 175.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Collision Size [ucol] — 28 → 31.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Attack 1 - Weapon Sound [ucs1] — no map override → MetalHeavySlice.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Attack 2 - Weapon Sound [ucs2] — no map override → MetalHeavySlice.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Attack 1 - Animation Damage Point [udp1] — 0.3 → 0.2.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Death Time (seconds) [udtm] — 2 → 1.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Hit Points Maximum (Base) [uhpm] — 600 → 750.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Turn Rate [umvr] — 0.7 → 0.60000002.
+• SKELETON WARRIOR 3 DR SUMMON 2 [u00K], Speed Base [umvs] — 350 → 340.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 1 - Damage Base [ua1b] — 44 → 55.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 1 - Targets Allowed [ua1g] — debris,ground,item,ward → ground,debris,item,ward.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 1 - Range [ua1r] — 450 → 225.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 1 - Attack Type [ua1t] — chaos → normal.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 1 - Weapon Type [ua1w] — no map override → normal.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 1 - Projectile Speed [ua1z] — 900 → 0.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 2 - Damage Base [ua2b] — 45 → 50.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 2 - Range [ua2r] — 450 → 200.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 2 - Weapon Type [ua2w] — missile → normal.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 2 - Projectile Speed [ua2z] — 800 → no map override.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Acquisition Range [uacq] — 550 → 250.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Collision Size [ucol] — 28 → 31.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 1 - Weapon Sound [ucs1] — no map override → MetalHeavySlice.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 2 - Weapon Sound [ucs2] — no map override → MetalHeavySlice.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Attack 1 - Animation Damage Point [udp1] — 0.3 → 0.2.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Death Time (seconds) [udtm] — 2 → 1.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Hit Points Maximum (Base) [uhpm] — 900 → 1100.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Turn Rate [umvr] — 0.7 → 0.60000002.
+• SKELETON WARRIOR 6 DR SUMMON 5 [u00L], Speed Base [umvs] — 400 → 375.
+• FROST WYRM 3 [u00O], Attack 1 - Targets Allowed [ua1g] — debris,ground,item,ward → air,debris,ground,item,ward.
+• FROST WYRM 3 [u00O], Defense Base [udef] — 2 → 5.
+• FROST WYRM 2 [u00P], Defense Base [udef] — no map override → 4.
+• GHOUL HERMIT 1 [u00S], Priority [upri] — no map override → 2.
+• GHOUL HERMIT 2 [u00T], Priority [upri] — no map override → 2.
+• GHOUL HERMIT 3 [u00U], Priority [upri] — no map override → 2.
+• GHOUL HERMIT 4 [u00V], Priority [upri] — no map override → 2.
+• GHOUL HERMIT 5 [u00W], Priority [upri] — no map override → 3.
+• GHOUL HERMIT 6 [u00X], Priority [upri] — no map override → 3.
+• u012 [u012], object parent — no map override → ucry.
+• u012 [u012], Attack 1 - Damage Base [ua1b] — no map override → 25.
+• u012 [u012], Attack 1 - Cooldown Time [ua1c] — no map override → 1.2000001.
+• u012 [u012], Attack 1 - Range [ua1r] — no map override → 140.
+• u012 [u012], Attack 1 - Damage Sides per Die [ua1s] — no map override → 4.
+• u012 [u012], Attack 1 - Attack Type [ua1t] — no map override → normal.
+• u012 [u012], Attack 1 - Weapon Type [ua1w] — no map override → normal.
+• u012 [u012], Attack 1 - Projectile Speed [ua1z] — no map override → 0.
+• u012 [u012], Normal [uabi] — no map override → A0GF.
+• u012 [u012], Acquisition Range [uacq] — no map override → 150.
+• u012 [u012], Gold Bounty Awarded - Base [ubba] — no map override → 20.
+• u012 [u012], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 1.
+• u012 [u012], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.30000001.
+• u012 [u012], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 4.
+• u012 [u012], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• u012 [u012], Collision Size [ucol] — no map override → 28.
+• u012 [u012], Attack 1 - Weapon Sound [ucs1] — no map override → MetalHeavySlice.
+• u012 [u012], Default Active Ability [udaa] — no map override → _.
+• u012 [u012], Death Type [udea] — no map override → 0.
+• u012 [u012], Dependency Equivalents [udep] — no map override → (empty).
+• u012 [u012], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• u012 [u012], Can Drop Items On Death [udro] — no map override → 0.
+• u012 [u012], Death Time (seconds) [udtm] — no map override → 1.
+• u012 [u012], Defense Upgrade Bonus [udup] — no map override → 1.
+• u012 [u012], Food Cost [ufoo] — no map override → 0.
+• u012 [u012], Formation Rank [ufor] — no map override → 0.
+• u012 [u012], Gold Cost [ugol] — no map override → 150.
+• u012 [u012], Hit Points Maximum (Base) [uhpm] — no map override → 650.
+• u012 [u012], Hit Points Regeneration Type [uhrt] — no map override → always.
+• u012 [u012], Lumber Cost [ulum] — no map override → 0.
+• u012 [u012], Turn Rate [umvr] — no map override → 0.60000002.
+• u012 [u012], Speed Base [umvs] — no map override → 330.
+• u012 [u012], Upgrades Used [upgr] — no map override → R00K,R00M,Rhme,Rhar,Rugf.
+• u012 [u012], Requirements [ureq] — no map override → (empty).
+• OBSIDIAN STATUE CREEP SHOP 1 [uobs], Priority [upri] — 8 → 7.
+• OBSIDIAN STATUE CREEP SHOP 1 [uobs], Stock Start Delay [usst] — 180 → 430.
+• DARK TROLL 3 [z003], Priority [upri] — no map override → 1.
+• DARK TROLL 1 [z004], Priority [upri] — no map override → 1.
+• DARK TROLL 2 [z005], Priority [upri] — no map override → 1.

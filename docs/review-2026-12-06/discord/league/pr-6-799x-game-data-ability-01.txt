@@ -1,0 +1,73 @@
+PR #6 · Witch Doctor
+799X | game data | ability
+
+• HEALING WARD POS 3 E C DOC [A0M2], Ward Unit Type [hwdu], ranks 1,2,3,4,5,6 — no map override/ohwd/ohwd/ohwd/ohwd/ohwd → owh1/owh2/owh3/owh4/owh5/owh6.
+• AWsX [AWsX], Area of Effect [aare], ranks 1,2,3,4,5,6 — no map override → 300/400/500/600/700/800.
+• AWsX [AWsX], Buffs [abuf], ranks 2,3,4,5,6 — no map override → Beye/Beye/Beye/Beye/Beye.
+• AWsX [AWsX], Cooldown [acdn], ranks 1,2,3,4,5,6 — no map override → 30/25/20/18/15/10.
+• AWsX [AWsX], Duration - Normal [adur], ranks 1,2,3,4,5,6 — no map override → 10/12/15/20/25/30.
+• AWsX [AWsX], Duration - Hero [ahdu], ranks 1,2,3,4,5,6 — no map override → 10/12/15/20/25/30.
+• AWsX [AWsX], Hero Ability [aher] — no map override → 1.
+• AWsX [AWsX], Levels [alev] — no map override → 6.
+• AWsX [AWsX], Level Skip Requirement [alsk] — no map override → 3.
+• AWsX [AWsX], Mana Cost [amcs], ranks 1,2,3,4,5,6 — no map override → 75/75/60/60/50/45.
+• AWsX [AWsX], Priority for Spell Steal [apri] — no map override → 2.
+• AWsX [AWsX], Cast Range [aran], ranks 1,2,3,4,5,6 — no map override → 400/400/500/600/650/700.
+• AWsX [AWsX], Required Level [arlv] — no map override → 1.
+• AWsX [AWsX], Targets Allowed [atar], ranks 5,6 — no map override → _/_.
+• AWsX [AWsX], Ward Unit Type [hwdu], ranks 1,2,3,4,5,6 — no map override → oSw1/oSw2/oSw3/oSw4/oSw5/oSw6.
+• AWsX [AWsX], object parent — no map override → Aeye.
+• AWsZ [AWsZ], Summoned Unit Type [Hwe1], ranks 1,2,3,4,5,6 — no map override → osp1/osp1/ows2/ows3/ows4/ows4.
+• AWsZ [AWsZ], Summoned Unit Count [Hwe2], data column 1, ranks 1,2,3,4,5,6 — no map override → 2/3/2/3/3/4.
+• AWsZ [AWsZ], Buffs [abuf], ranks 5,6 — no map override → BOwd/BOwd.
+• AWsZ [AWsZ], Cooldown [acdn], ranks 1,2,3,4,5,6 — no map override → 11/10/9/8/7/6.
+• AWsZ [AWsZ], Duration - Normal [adur], ranks 1,2,3,4,5,6 — no map override → 20/22.5/25/25/25/30.
+• AWsZ [AWsZ], Duration - Hero [ahdu], ranks 1,2,3,4,5,6 — no map override → 20/22.5/25/25/25/30.
+• AWsZ [AWsZ], Levels [alev] — no map override → 6.
+• AWsZ [AWsZ], Level Skip Requirement [alsk] — no map override → 3.
+• AWsZ [AWsZ], Mana Cost [amcs], ranks 1,2,3,4,5,6 — no map override → 75/75/75/75/75/75.
+• AWsZ [AWsZ], Cast Range [aran], ranks 2,3,4,5,6 — no map override → 525/550/575/600/650.
+• AWsZ [AWsZ], Targets Allowed [atar], ranks 5,6 — no map override → _/_.
+• AWsZ [AWsZ], object parent — no map override → AOsw.
+• Awh1 [Awh1], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.01.
+• Awh1 [Awh1], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Awh1 [Awh1], Area of Effect [aare], rank 1 — no map override → 500.
+• Awh1 [Awh1], Buffs [abuf], rank 1 — no map override → Boar.
+• Awh1 [Awh1], Levels [alev] — no map override → 1.
+• Awh1 [Awh1], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Awh1 [Awh1], object parent — no map override → Aoar.
+• Awh2 [Awh2], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.015.
+• Awh2 [Awh2], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Awh2 [Awh2], Area of Effect [aare], rank 1 — no map override → 500.
+• Awh2 [Awh2], Buffs [abuf], rank 1 — no map override → Boar.
+• Awh2 [Awh2], Levels [alev] — no map override → 1.
+• Awh2 [Awh2], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Awh2 [Awh2], object parent — no map override → Aoar.
+• Awh3 [Awh3], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.03.
+• Awh3 [Awh3], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Awh3 [Awh3], Area of Effect [aare], rank 1 — no map override → 500.
+• Awh3 [Awh3], Buffs [abuf], rank 1 — no map override → Boar.
+• Awh3 [Awh3], Levels [alev] — no map override → 1.
+• Awh3 [Awh3], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Awh3 [Awh3], object parent — no map override → Aoar.
+• Awh4 [Awh4], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.038.
+• Awh4 [Awh4], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Awh4 [Awh4], Area of Effect [aare], rank 1 — no map override → 500.
+• Awh4 [Awh4], Buffs [abuf], rank 1 — no map override → Boar.
+• Awh4 [Awh4], Levels [alev] — no map override → 1.
+• Awh4 [Awh4], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Awh4 [Awh4], object parent — no map override → Aoar.
+• Awh5 [Awh5], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.045.
+• Awh5 [Awh5], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Awh5 [Awh5], Area of Effect [aare], rank 1 — no map override → 500.
+• Awh5 [Awh5], Buffs [abuf], rank 1 — no map override → Boar.
+• Awh5 [Awh5], Levels [alev] — no map override → 1.
+• Awh5 [Awh5], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Awh5 [Awh5], object parent — no map override → Aoar.
+• Awh6 [Awh6], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.05.
+• Awh6 [Awh6], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Awh6 [Awh6], Area of Effect [aare], rank 1 — no map override → 500.
+• Awh6 [Awh6], Buffs [abuf], rank 1 — no map override → Boar.
+• Awh6 [Awh6], Levels [alev] — no map override → 1.
+• Awh6 [Awh6], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Awh6 [Awh6], object parent — no map override → Aoar.

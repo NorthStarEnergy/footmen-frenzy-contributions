@@ -14,7 +14,7 @@ Skip #8 and #9. Wiki #10 is independent. The four-step rebase rehearsal matched 
 ## Review the numbers
 
 - [Discord posts by heroes, spells, units and items](discord/README.md) — map-specific old and new values.
-- [League editor changes by PR](discord/league-fields-by-pr.txt) — old and new values on the league baseline.
+- [League editor changes by PR](discord/league/README.md) — old and new values on the league baseline.
 - [Complete changelog and intermediate build history](discord/complete-review.zip) — downloadable archive.
 - [Original authoring inputs](https://github.com/NorthStarEnergy/Footmen-Frenzy/tree/dd6c9b7e9b1b3ca400f2062a0536dd3842743b5d/overnight-authoring) and [verified native map diffs](tonight-source/). Local-only FFA is recorded separately. Older experiments are not additional merge requests.
 

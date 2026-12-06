@@ -1,0 +1,4 @@
+PR #14 · Heroes and spells
+Solo | game data | item
+
+• RING OF J33BUS [I002], Gold Cost [igol] — 30000 → 50000.

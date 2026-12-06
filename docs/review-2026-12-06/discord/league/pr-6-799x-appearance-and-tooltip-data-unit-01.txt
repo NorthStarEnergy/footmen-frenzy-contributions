@@ -1,0 +1,37 @@
+PR #6 · Witch Doctor
+799X | appearance and tooltip data | unit
+
+• Witch Doctor [H04Y], Tooltip - Extended [utub] — Skills: Forked Bolt, Phase Shift, Healing Ward ↵ Ultimate: Transmute ↵  ↵ Skill level: Advanced ↵ Category: Transmute ↵  ↵ Pro Tip: Use Healing Ward during mass to heal allies. ↵ 1st skill: Healing Ward ↵  ↵ Attacks land and air units. ↵  → Serpent Ward (Z), Sentry Ward (X), Healing Ward (C) and Transmute (V). ↵  ↵ Use Healing Ward to sustain nearby allies. Attacks land and air units..
+• oSw1 [oSw1], object parent — no map override → oeye.
+• oSw1 [oSw1], Normal Skin [uabs] — no map override → Adt1,ATCL.
+• oSw2 [oSw2], object parent — no map override → oeye.
+• oSw2 [oSw2], Normal Skin [uabs] — no map override → Adt1,ATCL.
+• oSw3 [oSw3], object parent — no map override → oeye.
+• oSw3 [oSw3], Normal Skin [uabs] — no map override → Adt1,ATCL.
+• oSw4 [oSw4], object parent — no map override → oeye.
+• oSw4 [oSw4], Normal Skin [uabs] — no map override → Adt1,ATCL.
+• oSw5 [oSw5], object parent — no map override → oeye.
+• oSw5 [oSw5], Normal Skin [uabs] — no map override → Adt1,ATCL.
+• oSw6 [oSw6], object parent — no map override → oeye.
+• oSw6 [oSw6], Normal Skin [uabs] — no map override → Adt1,ATCL.
+• owh1 [owh1], object parent — no map override → ohwd.
+• owh1 [owh1], Normal Skin [uabs] — no map override → Awh1.
+• owh2 [owh2], object parent — no map override → ohwd.
+• owh2 [owh2], Normal Skin [uabs] — no map override → Awh2.
+• owh3 [owh3], object parent — no map override → ohwd.
+• owh3 [owh3], Normal Skin [uabs] — no map override → Awh3.
+• owh4 [owh4], object parent — no map override → ohwd.
+• owh4 [owh4], Normal Skin [uabs] — no map override → Awh4.
+• owh5 [owh5], object parent — no map override → ohwd.
+• owh5 [owh5], Normal Skin [uabs] — no map override → Awh5.
+• owh6 [owh6], object parent — no map override → ohwd.
+• owh6 [owh6], Normal Skin [uabs] — no map override → Awh6.
+• ows2 [ows2], object parent — no map override → osp2.
+• ows2 [ows2], Normal Skin [uabs] — no map override → A0IF,ACmi.
+• ows2 [ows2], Name - Editor Suffix [unsf] — no map override →  (Level 3).
+• ows3 [ows3], object parent — no map override → osp3.
+• ows3 [ows3], Normal Skin [uabs] — no map override → A0IX,ACmi.
+• ows3 [ows3], Name - Editor Suffix [unsf] — no map override →  (Level 4).
+• ows4 [ows4], object parent — no map override → osp4.
+• ows4 [ows4], Normal Skin [uabs] — no map override → A0IY,ACmi.
+• ows4 [ows4], Name - Editor Suffix [unsf] — no map override →  (Level 5&6).

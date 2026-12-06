@@ -1,0 +1,95 @@
+PR #15 · Army, bounties and Public XP
+799X | game data | ability
+
+• BURNING ARROWS [A0GM], Damage Bonus [Hfa1], data column 1, rank 1 — 5 → 10.
+• AKfz [AKfz], Attack Speed Increase (%) [Blo1], data column 1, rank 1 — no map override → 0.5.
+• AKfz [AKfz], Duration - Normal [adur], rank 1 — no map override → 30.
+• AKfz [AKfz], Duration - Hero [ahdu], rank 1 — no map override → 30.
+• AKfz [AKfz], Hero Ability [aher] — no map override → 0.
+• AKfz [AKfz], Levels [alev] — no map override → 1.
+• AKfz [AKfz], Mana Cost [amcs], rank 1 — no map override → 0.
+• AKfz [AKfz], Requirements [areq] — no map override → (empty).
+• AKfz [AKfz], object parent — no map override → Afzy.
+• AXMh [AXMh], Chance to Reduce Damage (%) [Ssk1], data column 1, ranks 1,2,3,4,5,6,7 — no map override → 100/100/100/100/100/100/100.
+• AXMh [AXMh], Minimum Damage [Ssk2], data column 2, ranks 1,2,3,4,5,6,7 — no map override → 3/3/3/3/3/3/3.
+• AXMh [AXMh], Ignored Damage [Ssk3], data column 3, ranks 1,2,3,4,5,6,7 — no map override → 8/10/12/14/16/18/20.
+• AXMh [AXMh], Include Ranged Damage [Ssk4], data column 4, ranks 1,2,3,4,5,6,7 — no map override → 1/1/1/1/1/1/1.
+• AXMh [AXMh], Include Melee Damage [Ssk5], data column 5, ranks 1,2,3,4,5,6,7 — no map override → 1/1/1/1/1/1/1.
+• AXMh [AXMh], Hero Ability [aher] — no map override → 0.
+• AXMh [AXMh], Item Ability [aite] — no map override → 0.
+• AXMh [AXMh], Levels [alev] — no map override → 7.
+• AXMh [AXMh], Requirements [areq] — no map override → (empty).
+• AXMh [AXMh], Requirements - Levels [arqa] — no map override → (empty).
+• AXMh [AXMh], object parent — no map override → Assk.
+• AXMm [AXMm], Hero Ability [aher] — no map override → 0.
+• AXMm [AXMm], Item Ability [aite] — no map override → 0.
+• AXMm [AXMm], Levels [alev] — no map override → 7.
+• AXMm [AXMm], Requirements [areq] — no map override → (empty).
+• AXMm [AXMm], Requirements - Levels [arqa] — no map override → (empty).
+• AXMm [AXMm], Damage Reduction [isr2], data column 2, ranks 1,2,3,4,5,6,7 — no map override → 0/0.050000001/0.1/0.15000001/0.2/0.25/0.30000001.
+• AXMm [AXMm], object parent — no map override → AIsr.
+• AXMr [AXMr], Hero Ability [aher] — no map override → 0.
+• AXMr [AXMr], Item Ability [aite] — no map override → 0.
+• AXMr [AXMr], Levels [alev] — no map override → 1.
+• AXMr [AXMr], Requirements [areq] — no map override → (empty).
+• AXMr [AXMr], Requirements - Levels [arqa] — no map override → (empty).
+• AXMr [AXMr], object parent — no map override → Arsk.
+• AXSp [AXSp], Attack Speed Increase [Isx1], data column 1, rank 1 — no map override → 0.5.
+• AXSp [AXSp], object parent — no map override → AIsx.
+• AXSt [AXSt], Chance to Evade [Eev1], data column 1, rank 1 — no map override → 0.1.
+• AXSt [AXSt], object parent — no map override → ACev.
+• AXT0 [AXT0], Follow Through Time [Ncl1], data column 1, rank 1 — no map override → 0.
+• AXT0 [AXT0], Target Type [Ncl2], data column 2, rank 1 — no map override → 0.
+• AXT0 [AXT0], Options [Ncl3], data column 3, rank 1 — no map override → 2.
+• AXT0 [AXT0], Art Duration [Ncl4], data column 4, rank 1 — no map override → 0.
+• AXT0 [AXT0], Disable Other Abilities [Ncl5], data column 5, rank 1 — no map override → 0.
+• AXT0 [AXT0], Base Order ID [Ncl6], data column 6, rank 1 — no map override → channel.
+• AXT0 [AXT0], Cooldown [acdn], rank 1 — no map override → 60.
+• AXT0 [AXT0], Hero Ability [aher] — no map override → 0.
+• AXT0 [AXT0], Levels [alev] — no map override → 1.
+• AXT0 [AXT0], Mana Cost [amcs], rank 1 — no map override → 0.
+• AXT0 [AXT0], object parent — no map override → ANcl.
+• AXT1 [AXT1], Follow Through Time [Ncl1], data column 1, rank 1 — no map override → 0.
+• AXT1 [AXT1], Target Type [Ncl2], data column 2, rank 1 — no map override → 0.
+• AXT1 [AXT1], Options [Ncl3], data column 3, rank 1 — no map override → 2.
+• AXT1 [AXT1], Art Duration [Ncl4], data column 4, rank 1 — no map override → 0.
+• AXT1 [AXT1], Disable Other Abilities [Ncl5], data column 5, rank 1 — no map override → 0.
+• AXT1 [AXT1], Base Order ID [Ncl6], data column 6, rank 1 — no map override → channel.
+• AXT1 [AXT1], Cooldown [acdn], rank 1 — no map override → 60.
+• AXT1 [AXT1], Hero Ability [aher] — no map override → 0.
+• AXT1 [AXT1], Levels [alev] — no map override → 1.
+• AXT1 [AXT1], Mana Cost [amcs], rank 1 — no map override → 0.
+• AXT1 [AXT1], object parent — no map override → ANcl.
+• AXT2 [AXT2], Follow Through Time [Ncl1], data column 1, rank 1 — no map override → 0.
+• AXT2 [AXT2], Target Type [Ncl2], data column 2, rank 1 — no map override → 0.
+• AXT2 [AXT2], Options [Ncl3], data column 3, rank 1 — no map override → 2.
+• AXT2 [AXT2], Art Duration [Ncl4], data column 4, rank 1 — no map override → 0.
+• AXT2 [AXT2], Disable Other Abilities [Ncl5], data column 5, rank 1 — no map override → 0.
+• AXT2 [AXT2], Base Order ID [Ncl6], data column 6, rank 1 — no map override → channel.
+• AXT2 [AXT2], Cooldown [acdn], rank 1 — no map override → 60.
+• AXT2 [AXT2], Hero Ability [aher] — no map override → 0.
+• AXT2 [AXT2], Levels [alev] — no map override → 1.
+• AXT2 [AXT2], Mana Cost [amcs], rank 1 — no map override → 0.
+• AXT2 [AXT2], object parent — no map override → ANcl.
+• AXT3 [AXT3], Follow Through Time [Ncl1], data column 1, rank 1 — no map override → 0.
+• AXT3 [AXT3], Target Type [Ncl2], data column 2, rank 1 — no map override → 0.
+• AXT3 [AXT3], Options [Ncl3], data column 3, rank 1 — no map override → 2.
+• AXT3 [AXT3], Art Duration [Ncl4], data column 4, rank 1 — no map override → 0.
+• AXT3 [AXT3], Disable Other Abilities [Ncl5], data column 5, rank 1 — no map override → 0.
+• AXT3 [AXT3], Base Order ID [Ncl6], data column 6, rank 1 — no map override → channel.
+• AXT3 [AXT3], Cooldown [acdn], rank 1 — no map override → 60.
+• AXT3 [AXT3], Hero Ability [aher] — no map override → 0.
+• AXT3 [AXT3], Levels [alev] — no map override → 1.
+• AXT3 [AXT3], Mana Cost [amcs], rank 1 — no map override → 0.
+• AXT3 [AXT3], object parent — no map override → ANcl.
+• AXT4 [AXT4], Follow Through Time [Ncl1], data column 1, rank 1 — no map override → 0.
+• AXT4 [AXT4], Target Type [Ncl2], data column 2, rank 1 — no map override → 0.
+• AXT4 [AXT4], Options [Ncl3], data column 3, rank 1 — no map override → 2.
+• AXT4 [AXT4], Art Duration [Ncl4], data column 4, rank 1 — no map override → 0.
+• AXT4 [AXT4], Disable Other Abilities [Ncl5], data column 5, rank 1 — no map override → 0.
+• AXT4 [AXT4], Base Order ID [Ncl6], data column 6, rank 1 — no map override → channel.
+• AXT4 [AXT4], Cooldown [acdn], rank 1 — no map override → 60.
+• AXT4 [AXT4], Hero Ability [aher] — no map override → 0.
+• AXT4 [AXT4], Levels [alev] — no map override → 1.
+• AXT4 [AXT4], Mana Cost [amcs], rank 1 — no map override → 0.
+• AXT4 [AXT4], object parent — no map override → ANcl.

@@ -1,0 +1,12 @@
+PR #14 · Heroes and spells
+Solo | appearance and tooltip data | buff
+
+• B02C [B02C], Icon [fart] — no map override → ReplaceableTextures\CommandButtons\BTNDeadProphetStaff.blp.
+• B02C [B02C], Tooltip [ftip] — no map override → Death Ward.
+• B02C [B02C], Tooltip - Extended [fube] — no map override → This unit has Death Ward, it will take damage over time.
+• B02C [B02C], object parent — no map override → BEim.
+• Blood Mark [B02D], Name (Editor Only) [fnam] — no map override → Blood Mark.
+• Blood Mark [B02D], Target [ftat] — no map override → Abilities\Spells\Undead\DeathandDecay\DeathandDecayTarget.mdl.
+• Blood Mark [B02D], Tooltip [ftip] — no map override → Blood Mark.
+• Blood Mark [B02D], Tooltip - Extended [fube] — no map override → This unit has been Blood Marked.
+• Blood Mark [B02D], object parent — no map override → BEsh.

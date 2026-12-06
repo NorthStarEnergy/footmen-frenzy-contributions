@@ -1,0 +1,8 @@
+PR #14 · Heroes and spells
+799X | game data | buff
+
+• Veil of Silence [BkSv], Name (Editor Only) [fnam] — no map override → Veil of Silence.
+• Veil of Silence [BkSv], Target [ftat] — no map override → (empty).
+• Veil of Silence [BkSv], Tooltip [ftip] — no map override → Silenced.
+• Veil of Silence [BkSv], Tooltip - Extended [fube] — no map override → Cannot cast spells and moves 25% slower..
+• Veil of Silence [BkSv], object parent — no map override → BNsi.

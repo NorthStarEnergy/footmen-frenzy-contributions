@@ -1,0 +1,59 @@
+PR #15 · Army, bounties and Public XP
+799X | appearance and tooltip data | ability
+
+• Burning Arrows [A0GM], Tooltip - Learn - Extended [arut] — Allows the hero to add extra damage to their attacks by spending mana. ↵  ↵ Level 1 - DMG +<AHfa,DataA1> ↵ Level 2 - DMG +<AHfa,DataA2> ↵ Level 3 - DMG +<AHfa,DataA3> ↵ Level 4 - DMG +<AHfa,DataA4> ↵ Level 5 - DMG +<AHfa,DataA5> ↵ Level 6 - DMG +<AHfa,DataA6> → Adds 10 damage per arrow for 7 mana per shot..
+• Burning Arrows [A0GM], Tooltip - Normal [atp1], ranks 4,5,6 — Searing Arrows - [Level 4]/Searing Arrows - [Level 5]/Searing Arrows - [Level 6] → Searing Arrows/Searing Arrows/Searing Arrows.
+• Burning Arrows [A0GM], Tooltip - Normal - Extended [aub1], ranks 1,2,3,4,5,6 — Adds <A0GM,DataA1> damage. Consumes <A0GM,Cost1> mana / hit./Allows the hero to add <AHfa,DataA2> damage to their attacks by spending mana./Allows the hero to add <AHfa,DataA3> damage to their attacks by spending mana./Allows the hero to add <AHfa,DataA4> damage to their attacks by spending mana./Allows the hero to add <AHfa,DataA5> damage to their attacks by spending mana./Allows the hero to add <AHfa,DataA6> damage to their attacks by spending mana. → Adds 10 damage per arrow for 7 mana per shot./Adds 10 damage per arrow for 7 mana per shot./Adds 10 damage per arrow for 7 mana per shot./Adds 10 damage per arrow for 7 mana per shot./Adds 10 damage per arrow for 7 mana per shot./Adds 10 damage per arrow for 7 mana per shot..
+• Frenzy [AKfz], Button Position - Normal (X) [abpx] — no map override → 0.
+• Frenzy [AKfz], Button Position - Normal (Y) [abpy] — no map override → 0.
+• Frenzy [AKfz], Hotkey - Normal [ahky] — no map override → Z.
+• Frenzy [AKfz], Name [anam] — no map override → Frenzy.
+• Frenzy [AKfz], Editor Suffix [ansf] — no map override → (Elintian Kodo Beast).
+• Frenzy [AKfz], Tooltip - Normal [atp1], rank 1 — no map override → Frenzy.
+• Frenzy [AKfz], Tooltip - Normal - Extended [aub1], rank 1 — no map override → Increases the unit's attack rate by 50% and movement speed by 25% for 30 seconds..
+• Frenzy [AKfz], Button Position - Turn Off (X) [aubx] — no map override → 0.
+• Frenzy [AKfz], Button Position - Turn Off (Y) [auby] — no map override → 0.
+• Frenzy [AKfz], Hotkey - Turn Off [auhk] — no map override → Z.
+• Frenzy [AKfz], object parent — no map override → Afzy.
+• Stone Skin [AXMh], Icon - Normal [aart] — no map override → ReplaceableTextures\PassiveButtons\PASBTNHardenedSkin.blp.
+• Stone Skin [AXMh], Name [anam] — no map override → Stone Skin.
+• Stone Skin [AXMh], Tooltip - Normal [atp1], ranks 1,2,3,4,5,6,7 — no map override → Stone Skin 0/6/Stone Skin 1/6/Stone Skin 2/6/Stone Skin 3/6/Stone Skin 4/6/Stone Skin 5/6/Stone Skin 6/6.
+• Stone Skin [AXMh], Tooltip - Normal - Extended [aub1], ranks 1,2,3,4,5,6,7 — no map override → Blocks 8 damage per attack (minimum 3 damage taken). 0% bonus magic resistance./Blocks 10 damage per attack (minimum 3 damage taken). 5% bonus magic resistance./Blocks 12 damage per attack (minimum 3 damage taken). 10% bonus magic resistance./Blocks 14 damage per attack (minimum 3 damage taken). 15% bonus magic resistance./Blocks 16 damage per attack (minimum 3 damage taken). 20% bonus magic resistance./Blocks 18 damage per attack (minimum 3 damage taken). 25% bonus magic resistance./Blocks 20 damage per attack (minimum 3 damage taken). 30% bonus magic resistance..
+• Stone Skin [AXMh], object parent — no map override → Assk.
+• AXMm [AXMm], object parent — no map override → AIsr.
+• AXMr [AXMr], object parent — no map override → Arsk.
+• Stim attack speed [AXSp], Icon - Normal [aart] — no map override → (empty).
+• Stim attack speed [AXSp], Name [anam] — no map override → Stim attack speed.
+• Stim attack speed [AXSp], Tooltip - Normal [atp1], rank 1 — no map override → Stim attack speed.
+• Stim attack speed [AXSp], Tooltip - Normal - Extended [aub1], rank 1 — no map override → (empty).
+• Stim attack speed [AXSp], object parent — no map override → AIsx.
+• Stim (passive) [AXSt], Icon - Normal [aart] — no map override → ReplaceableTextures\CommandButtons\BTNSC2-Marine.blp.
+• Stim (passive) [AXSt], Name [anam] — no map override → Stim (passive).
+• Stim (passive) [AXSt], Tooltip - Normal [atp1], rank 1 — no map override → Stim (passive).
+• Stim (passive) [AXSt], Tooltip - Normal - Extended [aub1], rank 1 — no map override → Automatically pays 100 HP on attack for maximum move speed and +50% attack speed for 10 seconds. Requires over 100 HP. Recharges in 30 seconds..
+• Stim (passive) [AXSt], object parent — no map override → ACev.
+• Ghoul / Burning Archer [AXT0], Icon - Normal [aart] — no map override → ReplaceableTextures\CommandButtons\BTNSelectHeroOn.blp.
+• Ghoul / Burning Archer [AXT0], Name [anam] — no map override → Ghoul / Burning Archer.
+• Ghoul / Burning Archer [AXT0], Tooltip - Normal [atp1], rank 1 — no map override → Ghoul / Burning Archer.
+• Ghoul / Burning Archer [AXT0], Tooltip - Normal - Extended [aub1], rank 1 — no map override → Switch future production between Ghoul and Burning Archer. Existing troops keep their form and share one army cap. Free to switch. This building must keep the new selection for 60 seconds..
+• Ghoul / Burning Archer [AXT0], object parent — no map override → ANcl.
+• Dryad / Mountain Giant [AXT1], Icon - Normal [aart] — no map override → ReplaceableTextures\CommandButtons\BTNMountainGiant.blp.
+• Dryad / Mountain Giant [AXT1], Name [anam] — no map override → Dryad / Mountain Giant.
+• Dryad / Mountain Giant [AXT1], Tooltip - Normal [atp1], rank 1 — no map override → Dryad / Mountain Giant.
+• Dryad / Mountain Giant [AXT1], Tooltip - Normal - Extended [aub1], rank 1 — no map override → Switch future production between Dryads and Mountain Giants. One Giant every 12 seconds. Both share the army cap. Free to switch. This building must keep the new selection for 60 seconds..
+• Dryad / Mountain Giant [AXT1], object parent — no map override → ANcl.
+• Knight / Marine [AXT2], Icon - Normal [aart] — no map override → ReplaceableTextures\CommandButtons\BTNSelectHeroOn.blp.
+• Knight / Marine [AXT2], Name [anam] — no map override → Knight / Marine.
+• Knight / Marine [AXT2], Tooltip - Normal [atp1], rank 1 — no map override → Knight / Marine.
+• Knight / Marine [AXT2], Tooltip - Normal - Extended [aub1], rank 1 — no map override → Switch future production between Knight and Marine. Existing troops keep their form and share one army cap. Free to switch. This building must keep the new selection for 60 seconds..
+• Knight / Marine [AXT2], object parent — no map override → ANcl.
+• Berserker / Grunt [AXT3], Icon - Normal [aart] — no map override → ReplaceableTextures\CommandButtons\BTNSelectHeroOn.blp.
+• Berserker / Grunt [AXT3], Name [anam] — no map override → Berserker / Grunt.
+• Berserker / Grunt [AXT3], Tooltip - Normal [atp1], rank 1 — no map override → Berserker / Grunt.
+• Berserker / Grunt [AXT3], Tooltip - Normal - Extended [aub1], rank 1 — no map override → Switch future production between Berserker and Grunt. Existing troops keep their form and share one army cap. Free to switch. This building must keep the new selection for 60 seconds..
+• Berserker / Grunt [AXT3], object parent — no map override → ANcl.
+• Warlock / Kodo Beast [AXT4], Icon - Normal [aart] — no map override → ReplaceableTextures\CommandButtons\BTNSelectHeroOn.blp.
+• Warlock / Kodo Beast [AXT4], Name [anam] — no map override → Warlock / Kodo Beast.
+• Warlock / Kodo Beast [AXT4], Tooltip - Normal [atp1], rank 1 — no map override → Warlock / Kodo Beast.
+• Warlock / Kodo Beast [AXT4], Tooltip - Normal - Extended [aub1], rank 1 — no map override → Switch future production between Warlock and Kodo Beast. Existing troops keep their form and share one army cap. Free to switch. This building must keep the new selection for 60 seconds..
+• Warlock / Kodo Beast [AXT4], object parent — no map override → ANcl.

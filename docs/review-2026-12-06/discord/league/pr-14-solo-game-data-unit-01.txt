@@ -1,0 +1,831 @@
+PR #14 · Heroes and spells
+Solo | game data | unit
+
+• KEEPER OF THE GROVE [E002], uhab — AEer,AEah,A007,AEtq → AEer,AEah,Ak5t,AEtq.
+• PRIESTESS OF THE MOON [E003], uagi — 20 → 18.
+• PRIESTESS OF THE MOON [E003], uagp — 2.5 → 3.25.
+• PRIESTESS OF THE MOON [E003], Gold Bounty Awarded - Base [ubba] — 450 → 250.
+• PRIESTESS OF THE MOON [E003], uinp — 1.5 → 1.
+• PRIESTESS OF THE MOON [E003], uint — 17 → 18.
+• PRIESTESS OF THE MOON [E003], Speed Base [umvs] — no map override → 350.
+• PRIESTESS OF THE MOON [E003], ustp — 2 → 1.75.
+• PRIESTESS OF THE MOON [E003], ustr — 17 → 16.
+• FALCON [E00E], uhab — ANsg,AOhx,AHab,ANtm → Af5b,AOhx,AHab,ANtm.
+• DEMON HUNTER [E00F], Animation - Cast Backswing [ucbs] — no map override → 0.30000001.
+• SHADOW [E00O], upra — INT → no map override.
+• SHIP S DOCTOR [E00P], Animation - Cast Backswing [ucbs] — no map override → 0.5.
+• SHIP S DOCTOR [E00P], upra — INT → no map override.
+• HEAVENLY DEATH HEALER [E00T], uagi — 17 → no map override.
+• HEAVENLY DEATH HEALER [E00T], Gold Bounty Awarded - Base [ubba] — 300 → 250.
+• HEAVENLY DEATH HEALER [E00T], Animation - Cast Backswing [ucbs] — no map override → 0.5.
+• HEAVENLY DEATH HEALER [E00T], uinp — no map override → 3.
+• HEAVENLY DEATH HEALER [E00T], Speed Base [umvs] — 310 → 300.
+• HEAVENLY DEATH HEALER [E00T], ustp — 2 → 1.9.
+• THE CRAZIEST CAT EVER [E00U], Animation - Cast Backswing [ucbs] — no map override → 1.
+• THE CRAZIEST CAT EVER [E00U], Animation - Cast Point [ucpt] — 0.3 → 0.40000001.
+• THE CRAZIEST CAT EVER [E00U], uhab — A019,AHtc,ANca,A0TN → A019,AHtc,AChz,A0TN.
+• ANGEL OF DOOM [E00V], uagi — 23 → 24.
+• ANGEL OF DOOM [E00V], uagp — 2.5 → 3.
+• ANGEL OF DOOM [E00V], Gold Bounty Awarded - Base [ubba] — 300 → 500.
+• ANGEL OF DOOM [E00V], uinp — 0.5 → 0.
+• ANGEL OF DOOM [E00V], Speed Base [umvs] — 400 → 350.
+• ANGEL OF DOOM [E00V], ustr — 23 → 28.
+• AKAMA [E00Z], uhab — ASHS,A0LH,ALDR,A00Q → ASHS,A0LH,ALDR,AkSv.
+• THE GUARD [E010], Attack 1 - Cooldown Time [ua1c] — 2 → 1.9.
+• THE GUARD [E010], Attack 1 - Range [ua1r] — 150 → 160.
+• THE GUARD [E010], Acquisition Range [uacq] — no map override → 250.
+• THE GUARD [E010], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.5.
+• THE GUARD [E010], Animation - Cast Backswing [ucbs] — no map override → 0.5.
+• THE GUARD [E010], Attack 1 - Animation Damage Point [udp1] — no map override → 0.25.
+• THE GUARD [E010], uhab — A0GU,ANht,A0H8,A0GL → A0GU,Agh4,A0H8,A0GL.
+• THE GUARD [E010], upra — no map override → STR.
+• RATLING GUNNER [E011], Animation - Cast Backswing [ucbs] — 0.2 → 0.30000001.
+• RATLING GUNNER [E011], uhab — A0KE,ADEC,A0BI,A00X → A0KE,ADEC,Ar5u,Ar5b.
+• SHREDDER [E018], Animation - Cast Backswing [ucbs] — 0.2 → 0.40000001.
+• SHREDDER [E018], Animation - Cast Point [ucpt] — no map override → 0.2.
+• FALCON NOMUTE [E01G], uhab — ANsg,AOhx,AHab,ANst → Af5b,AOhx,AHab,ANst.
+• PALADIN [H005], Animation - Cast Backswing [ucbs] — no map override → 1.
+• ARCHMAGE [H008], Animation - Cast Backswing [ucbs] — 1 → 0.60000002.
+• BLOOD MAGE [H009], Animation - Cast Backswing [ucbs] — 1.5 → 0.5.
+• BLOOD MAGE [H009], upra — no map override → AGI.
+• HALPMEH [H00K], Animation - Cast Backswing [ucbs] — 0.5 → 0.40000001.
+• HALPMEH [H00K], Animation - Cast Point [ucpt] — 0.3 → 0.25.
+• STRONGEST MAN EVER [H00T], uagp — 2.75 → 2.5.
+• STRONGEST MAN EVER [H00T], Animation - Cast Backswing [ucbs] — no map override → 1.
+• STRONGEST MAN EVER [H00T], Animation - Cast Point [ucpt] — 0.4 → 0.30000001.
+• STRONGEST MAN EVER [H00T], Hit Points Regeneration Rate [uhpr] — 1 → 0.75.
+• STRONGEST MAN EVER [H00T], ustp — 2.75 → 2.5.
+• CORRUPTOR [H015], Animation - Cast Backswing [ucbs] — 0.5 → 0.30000001.
+• FOOTGIRL [H01F], Animation - Cast Backswing [ucbs] — no map override → 1.25.
+• JAINA [H01I], Animation - Cast Backswing [ucbs] — 1.5 → 1.
+• DARK NECROMANCER [H01R], Animation - Cast Backswing [ucbs] — 0.8 → 0.5.
+• EXPOHATE [H01U], Animation - Cast Backswing [ucbs] — no map override → 0.5.
+• RANGER [H02D], uagi — 20 → no map override.
+• RANGER [H02D], uagp — 2.2 → 2.
+• RANGER [H02D], Gold Bounty Awarded - Base [ubba] — 400 → 250.
+• RANGER [H02D], Animation - Cast Backswing [ucbs] — 0.2 → 0.30000001.
+• RANGER [H02D], uinp — 1.8 → 2.0999999.
+• RANGER [H02D], ustp — 2 → no map override.
+• RANGER [H02D], ustr — 17 → 21.
+• THE SUMMONER [H02E], Animation - Cast Backswing [ucbs] — 1.5 → 1.
+• THE SUMMONER [H02E], uhab — AEer,A0IJ,ANsq,A039 → AEer,A0IJ,As5p,A039.
+• PIRATE [H02G], Animation - Cast Backswing [ucbs] — 1.5 → 1.
+• YETI [H02I], Animation - Cast Backswing [ucbs] — 1.5 → 0.60000002.
+• TACTICIAN [H02Z], Animation - Cast Backswing [ucbs] — no map override → 0.75.
+• WOOJ [H03N], upra — AGI → INT.
+• MAN S BEST FRIEND [H03Q], uagi — 13 → 1.
+• MAN S BEST FRIEND [H03Q], uagp — 2 → 0.25.
+• MAN S BEST FRIEND [H03Q], Gold Bounty Awarded - Base [ubba] — 500 → 125.
+• MAN S BEST FRIEND [H03Q], uhab — A0CA,A0HR,A0HS,A0C9 → A0CA,A0HR,A0HS,ANst.
+• MAN S BEST FRIEND [H03Q], uint — 2 → 35.
+• MAN S BEST FRIEND [H03Q], ustp — 2 → 1.
+• MAN S BEST FRIEND [H03Q], ustr — 13 → 1.
+• ARCHANGEL [H03U], Animation - Cast Backswing [ucbs] — 0.8 → 0.60000002.
+• GUARDIAN [H043], Animation - Cast Backswing [ucbs] — 0.5 → 0.050000001.
+• GUARDIAN [H043], Animation - Cast Point [ucpt] — 0.2 → 0.050000001.
+• GUARDIAN [H043], uhab — A0DL,AFOR,ATfd,AZd1 → A0DL,AFg1,ATfd,AZd1.
+• NERUBIAN QUEEN [H04X], Attack 1 - Damage Number of Dice [ua1d] — no map override → 3.
+• NERUBIAN QUEEN [H04X], Attack 1 - Range [ua1r] — 650 → 600.
+• NERUBIAN QUEEN [H04X], Attack 1 - Projectile Speed [ua1z] — no map override → 950.
+• NERUBIAN QUEEN [H04X], Attack 1 - Animation Backswing Point [ubs1] — 0.4 → 0.30000001.
+• NERUBIAN QUEEN [H04X], Animation - Cast Backswing [ucbs] — 0.3 → 0.25.
+• NERUBIAN QUEEN [H04X], Animation - Cast Point [ucpt] — no map override → 0.25.
+• NERUBIAN QUEEN [H04X], Attack 1 - Animation Damage Point [udp1] — 0.3 → 0.2.
+• Gragas [HGr1], Attack 1 - Cooldown Time [ua1c] — 2.004 → 2.1770001.
+• Gragas [HGr1], Tooltip - Extended [utub] — Roll explosive barrels, fortify yourself and charge ground enemies. → Gragas ↵ Barrel Roll  •  Drunken Fortitude  •  Body Slam ↵ Ultimate  Explosive Cask ↵  ↵ Normal start and growth per level ↵ STR  22  +2.6  (primary) ↵ AGI  18  +1.7 ↵ INT  17  +1.8 ↵  ↵ Attacks ground units..
+• Gul'dan [HOr1], Attack 1 - Cooldown Time [ua1c] — 2 → 1.9.
+• Gul'dan [HOr1], Tooltip - Extended [utub] — Command an orb to slow enemies, heal allies and pull enemies together. → Gul'dan ↵ Felbolt  •  Felfire Pulse  •  Soul Pact ↵ Ultimate  Nether Vortex ↵  ↵ Normal start and growth per level ↵ STR  17  +1.7 ↵ AGI  17  +1.6 ↵ INT  22  +2.5  (primary) ↵  ↵ Attacks ground and air units..
+• SYLVANUS [N00H], uagi — 22 → no map override.
+• SYLVANUS [N00H], uagp — 2.5 → no map override.
+• SYLVANUS [N00H], Gold Bounty Awarded - Base [ubba] — 350 → 250.
+• SYLVANUS [N00H], Animation - Cast Backswing [ucbs] — 0.2 → 0.30000001.
+• SYLVANUS [N00H], uinp — 2 → no map override.
+• SYLVANUS [N00H], uint — 18 → no map override.
+• SYLVANUS [N00H], ustp — 2 → no map override.
+• AVALANCHE [N00O], ustr — 20 → 19.
+• HATOUP [N015], upra — INT → no map override.
+• FIRELORD [N01D], Attack 1 - Range [ua1r] — no map override → 600.
+• FIRELORD [N01D], uagi — 24 → 20.
+• FIRELORD [N01D], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.30000001.
+• FIRELORD [N01D], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• FIRELORD [N01D], uint — 16 → 17.
+• SHADOW SHIFTER [N01L], Animation - Cast Point [ucpt] — no map override → 0.25.
+• ARCHITECT [N035], Animation - Cast Backswing [ucbs] — no map override → 0.40000001.
+• WHEELCHAIR WARLOCK [N03B], upra — no map override → INT.
+• DARK RANGER BLACK ARROW [N05H], Attack 1 - Cooldown Time [ua1c] — 1.8 → 1.9.
+• DARK RANGER BLACK ARROW [N05H], Attack 1 - Projectile Speed [ua1z] — 1200 → 1300.
+• DARK RANGER BLACK ARROW [N05H], Animation - Cast Backswing [ucbs] — 0.4 → 0.2.
+• DARK RANGER BLACK ARROW [N05H], Turn Rate [umvr] — 0.7 → no map override.
+• Nal2 [Nal2], Gold Bounty Awarded - Base [ubba] — 300 → 450.
+• Nal2 [Nal2], Gold Bounty Awarded - Number of Dice [ubdi] — 2 → 0.
+• Nal2 [Nal2], Gold Bounty Awarded - Sides per Die [ubsi] — 2 → 0.
+• Nal3 [Nal3], Gold Bounty Awarded - Base [ubba] — 400 → 500.
+• Nal3 [Nal3], Gold Bounty Awarded - Number of Dice [ubdi] — 3 → 0.
+• Nal3 [Nal3], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 0.
+• Nalm [Nalm], Gold Bounty Awarded - Base [ubba] — 225 → 300.
+• Nalm [Nalm], Gold Bounty Awarded - Number of Dice [ubdi] — 3 → 0.
+• Nalm [Nalm], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 0.
+• SHADOW HUNTER [O006], Animation - Cast Backswing [ucbs] — no map override → 0.75.
+• SHADOW HUNTER [O006], upra — INT → no map override.
+• FOX [O008], Animation - Cast Backswing [ucbs] — 0.2 → 0.40000001.
+• FOX [O008], Animation - Cast Point [ucpt] — 0.2 → 0.25.
+• DINO DIN [O00D], Animation - Cast Backswing [ucbs] — 0.75 → 0.40000001.
+• DINO DIN [O00D], uhab — A005,A0IB,ANfb,A00Y → A005,A0IB,Ad5f,A00Y.
+• BLOODDANCER [O00G], uhab — A0EK,A07X,A07H,A078 → A0C6,A0K6.
+• ELEMENTAL SPIRIT [O00I], Animation - Cast Backswing [ucbs] — 0.7 → 0.5.
+• SHERE KHAN [O00X], uagi — 20 → 19.
+• SHERE KHAN [O00X], uagp — 2.6 → 2.5.
+• SHERE KHAN [O00X], uinp — 1.2 → 1.5.
+• SHERE KHAN [O00X], ustp — 2.2 → 2.
+• SHERE KHAN [O00X], ustr — 18 → 17.
+• TROLL HERO [O016], Attack 1 - Cooldown Time [ua1c] — 2 → 2.0999999.
+• TROLL HERO [O016], Attack 1 - Damage Sides per Die [ua1s] — 10 → 9.
+• TROLL HERO [O016], uhab — A0L0,AOhx,A0ID,A0OH → A0L0,A0IA,A0ID,A0OH.
+• TROLL HERO [O016], upra — STR → no map override.
+• SEA GIANT [O01L], Animation - Cast Backswing [ucbs] — 0.15 → 0.30000001.
+• SEA GIANT [O01L], Animation - Cast Point [ucpt] — 0.15 → 0.25.
+• DEATH KNIGHT [U002], Animation - Cast Backswing [ucbs] — no map override → 0.75.
+• DREAD LORD [U004], Animation - Cast Backswing [ucbs] — 1 → 0.75.
+• REAPER [U00R], Animation - Cast Point [ucpt] — 0.3 → 0.25.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Attack 1 - Damage Base [ua1b] — 40 → 47.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Attack 1 - Range [ua1r] — 425 → 200.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Attack 1 - Weapon Type [ua1w] — no map override → normal.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Attack 1 - Projectile Speed [ua1z] — 800 → 0.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Attack 2 - Damage Base [ua2b] — 45 → 40.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Attack 2 - Range [ua2r] — 425 → 175.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Attack 2 - Weapon Type [ua2w] — missile → normal.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Attack 2 - Projectile Speed [ua2z] — 800 → no map override.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Acquisition Range [uacq] — 500 → 225.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Collision Size [ucol] — 28 → 30.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Attack 1 - Weapon Sound [ucs1] — no map override → MetalHeavySlice.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Attack 2 - Weapon Sound [ucs2] — no map override → MetalHeavySlice.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Attack 1 - Animation Damage Point [udp1] — 0.3 → 0.2.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Death Time (seconds) [udtm] — 2 → 1.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Hit Points Maximum (Base) [uhpm] — 775 → 950.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Attack 2 - Projectile Homing Enabled [umh2] — 1 → no map override.
+• SKELETON WARRIOR 5 DR SUMMON 4 [abom], Speed Base [umvs] — 330 → 360.
+• TREANT LV5 [e006], Hit Points Maximum (Base) [uhpm] — 975 → 950.
+• DRUID OF THE TALON DINO ULTI [e00B], Priority [upri] — no map override → 8.
+• TREANT LV3 [e00N], Hit Points Maximum (Base) [uhpm] — 900 → 800.
+• TREANT LV1 [e00R], Priority [upri] — 6 → no map override.
+• TREANT LV6 [e00S], Hit Points Maximum (Base) [uhpm] — 1200 → 1100.
+• PEASANT CREEP SHOP 1 [h000], Gold Cost [ugol] — 250 → 225.
+• PEASANT CREEP SHOP 1 [h000], Lumber Bounty Awarded - Base [ulba] — 250 → 225.
+• PEASANT CREEP SHOP 1 [h000], Stock Initial After Start Delay [usit] — 6 → 8.
+• PEASANT CREEP SHOP 1 [h000], Stock Maximum [usma] — 6 → 8.
+• PEASANT CREEP SHOP 1 [h000], Stock Replenish Interval [usrg] — 5 → 3.
+• PHOENIX 2 [h00P], Priority [upri] — no map override → 6.
+• PHOENIX 3 [h00Q], Priority [upri] — no map override → 6.
+• PRIEST OF PROTECTION CREEP SHOP 1 [h00R], Priority [upri] — 8 → no map override.
+• PRIEST OF PROTECTION CREEP SHOP 1 [h00R], Stock Start Delay [usst] — 60 → 190.
+• CHIMERA 1 [h019], Priority [upri] — no map override → 6.
+• CHIMERA 3 [h01A], Priority [upri] — no map override → 6.
+• CHIMERA 2 [h01C], Priority [upri] — no map override → 6.
+• h01D [h01D], Priority [upri] — no map override → 6.
+• h01E [h01E], Priority [upri] — no map override → 6.
+• NETHER DRAGON TESTER [h01T], Priority [upri] — no map override → 6.
+• NETHER EGG [h01X], Priority [upri] — no map override → 6.
+• NETHER DRAGON2 TESTER2 [h01Y], Priority [upri] — no map override → 6.
+• NETHER DRAGON TESTER3 [h01Z], Priority [upri] — no map override → 6.
+• MARINE [h030], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 3.
+• MARINE [h030], Animation - Cast Backswing [ucbs] — no map override → 0.1.
+• MARINE [h031], Attack 1 - Damage Base [ua1b] — no map override → 48.
+• MARINE [h031], Gold Bounty Awarded - Base [ubba] — no map override → 26.
+• MARINE [h031], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 3.
+• MARINE [h031], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.5.
+• MARINE [h031], Animation - Cast Backswing [ucbs] — 0.15 → 0.1.
+• MARINE LEVEL 4 [h032], Attack 1 - Cooldown Time [ua1c] — 1.4 → 1.2999999.
+• MARINE LEVEL 4 [h032], Attack 1 - Range [ua1r] — 700 → 750.
+• MARINE LEVEL 4 [h032], Acquisition Range [uacq] — 700 → 750.
+• MARINE LEVEL 4 [h032], Gold Bounty Awarded - Base [ubba] — 30 → 35.
+• MARINE LEVEL 4 [h032], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• MARINE LEVEL 4 [h032], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.5.
+• MARINE LEVEL 4 [h032], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• MARINE LEVEL 6 [h033], Attack 1 - Damage Base [ua1b] — 57 → 60.
+• MARINE LEVEL 6 [h033], Attack 1 - Cooldown Time [ua1c] — 1.3 → 1.2000001.
+• MARINE LEVEL 6 [h033], Attack 1 - Range [ua1r] — 750 → 850.
+• MARINE LEVEL 6 [h033], Attack 2 - Cooldown Time [ua2c] — 1.5 → 1.4.
+• MARINE LEVEL 6 [h033], Attack 2 - Range [ua2r] — 700 → 750.
+• MARINE LEVEL 6 [h033], Acquisition Range [uacq] — 750 → 850.
+• MARINE LEVEL 6 [h033], Gold Bounty Awarded - Base [ubba] — 35 → 55.
+• MARINE LEVEL 6 [h033], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 3.
+• MARINE LEVEL 6 [h033], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.5.
+• MARINE LEVEL 6 [h033], Level [ulev] — 4 → 5.
+• MARINE LEVEL 1 [h034], Gold Bounty Awarded - Base [ubba] — 20 → 15.
+• MARINE LEVEL 1 [h034], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 3.
+• MARINE LEVEL 1 [h034], Animation - Cast Backswing [ucbs] — no map override → 0.1.
+• MARINE LEVEL 1 [h034], Animation - Run Speed [urun] — no map override → 220.
+• MARINE LEVEL 5 [h035], Attack 1 - Cooldown Time [ua1c] — 1.4 → 1.2999999.
+• MARINE LEVEL 5 [h035], Attack 1 - Range [ua1r] — 725 → 800.
+• MARINE LEVEL 5 [h035], Gold Bounty Awarded - Base [ubba] — 30 → 45.
+• MARINE LEVEL 5 [h035], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• MARINE LEVEL 5 [h035], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.5.
+• Shadow Step Vision [hkRv], object parent — no map override → hfoo.
+• Shadow Step Vision [hkRv], Normal [uabi] — no map override → Aloc,Atru.
+• Shadow Step Vision [hkRv], Attacks Enabled [uaen] — no map override → 0.
+• Shadow Step Vision [hkRv], Gold Bounty Awarded - Base [ubba] — no map override → 0.
+• Shadow Step Vision [hkRv], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 0.
+• Shadow Step Vision [hkRv], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 0.
+• Shadow Step Vision [hkRv], Animation - Cast Backswing [ucbs] — no map override → 0.
+• Shadow Step Vision [hkRv], Collision Size [ucol] — no map override → 8.
+• Shadow Step Vision [hkRv], Animation - Cast Point [ucpt] — no map override → 0.
+• Shadow Step Vision [hkRv], Death Type [udea] — no map override → 0.
+• Shadow Step Vision [hkRv], Death Time (seconds) [udtm] — no map override → 0.1.
+• Shadow Step Vision [hkRv], Can Flee [ufle] — no map override → 0.
+• Shadow Step Vision [hkRv], Food Cost [ufoo] — no map override → 0.
+• Shadow Step Vision [hkRv], Gold Cost [ugol] — no map override → 50.
+• Shadow Step Vision [hkRv], Hit Points Maximum (Base) [uhpm] — no map override → 500000.
+• Shadow Step Vision [hkRv], Hit Points Regeneration Rate [uhpr] — no map override → 0.
+• Shadow Step Vision [hkRv], Hit Points Regeneration Type [uhrt] — no map override → none.
+• Shadow Step Vision [hkRv], Mana Initial Amount [umpi] — no map override → 100000.
+• Shadow Step Vision [hkRv], Mana Maximum [umpm] — no map override → 100000.
+• Shadow Step Vision [hkRv], Speed Base [umvs] — no map override → 0.
+• Shadow Step Vision [hkRv], Type [umvt] — no map override → (empty).
+• Shadow Step Vision [hkRv], Name [unam] — no map override → Shadow Step Vision.
+• Shadow Step Vision [hkRv], Upgrades Used [upgr] — no map override → (empty).
+• Shadow Step Vision [hkRv], Sight Radius (Day) [usid] — no map override → 563.
+• Shadow Step Vision [hkRv], Sight Radius (Night) [usin] — no map override → 563.
+• Card (Dummy) [htf1], Normal [uabi] — Aloc → no map override.
+• Card (Dummy) [htf1], Acquisition Range [uacq] — 0 → no map override.
+• Card (Dummy) [htf1], Attacks Enabled [uaen] — 0 → no map override.
+• Card (Dummy) [htf1], Gold Bounty Awarded - Base [ubba] — 0 → no map override.
+• Card (Dummy) [htf1], Gold Bounty Awarded - Number of Dice [ubdi] — 0 → no map override.
+• Card (Dummy) [htf1], Animation - Blend Time (seconds) [uble] — 0 → no map override.
+• Card (Dummy) [htf1], Gold Bounty Awarded - Sides per Die [ubsi] — 0 → no map override.
+• Card (Dummy) [htf1], Animation - Cast Backswing [ucbs] — 0 → no map override.
+• Card (Dummy) [htf1], Collision Size [ucol] — 0 → no map override.
+• Card (Dummy) [htf1], Animation - Cast Point [ucpt] — 0 → no map override.
+• Card (Dummy) [htf1], Death Type [udea] — 2 → no map override.
+• Card (Dummy) [htf1], Defense Upgrade Bonus [udup] — 0 → no map override.
+• Card (Dummy) [htf1], Food Cost [ufoo] — 0 → no map override.
+• Card (Dummy) [htf1], Hotkey [uhot] — (empty) → no map override.
+• Card (Dummy) [htf1], Hit Points Maximum (Base) [uhpm] — 100 → no map override.
+• Card (Dummy) [htf1], Hit Points Regeneration Rate [uhpr] — 0 → no map override.
+• Card (Dummy) [htf1], Hit Points Regeneration Type [uhrt] — none → no map override.
+• Card (Dummy) [htf1], Icon - Game Interface [uico] — ReplaceableTextures\CommandButtons\BTNSelectHeroOn.blp → no map override.
+• Card (Dummy) [htf1], Projectile Impact - Z [uimz] — 0 → no map override.
+• Card (Dummy) [htf1], Projectile Launch - Z [ulpz] — 0 → no map override.
+• Card (Dummy) [htf1], Model File [umdl] — war3mapImported\TFPickedCard.mdx → no map override.
+• Card (Dummy) [htf1], Height Minimum [umvf] — 60 → no map override.
+• Card (Dummy) [htf1], Height [umvh] — 60 → no map override.
+• Card (Dummy) [htf1], Turn Rate [umvr] — 3 → no map override.
+• Card (Dummy) [htf1], Type [umvt] — fly → no map override.
+• Card (Dummy) [htf1], Maximum Pitch Angle (degrees) [umxp] — 0 → no map override.
+• Card (Dummy) [htf1], Maximum Roll Angle (degrees) [umxr] — 0 → no map override.
+• Card (Dummy) [htf1], Name [unam] — Card (Dummy) → no map override.
+• Card (Dummy) [htf1], Upgrades Used [upgr] — (empty) → no map override.
+• Card (Dummy) [htf1], Propulsion Window (degrees) [uprw] — 1 → no map override.
+• Card (Dummy) [htf1], Scaling Value [usca] — 1 → no map override.
+• Card (Dummy) [htf1], Shadow Image - Height [ushh] — 0 → no map override.
+• Card (Dummy) [htf1], Shadow Image (Unit) [ushu] — (empty) → no map override.
+• Card (Dummy) [htf1], Shadow Image - Width [ushw] — 0 → no map override.
+• Card (Dummy) [htf1], Shadow Image - Center X [ushx] — 0 → no map override.
+• Card (Dummy) [htf1], Shadow Image - Center Y [ushy] — 0 → no map override.
+• Card (Dummy) [htf1], Sight Radius (Day) [usid] — 0 → no map override.
+• Card (Dummy) [htf1], Sight Radius (Night) [usin] — 0 → no map override.
+• Card (Dummy) [htf1], Unit Sound Set [usnd] — (empty) → no map override.
+• Card (Dummy) [htf1], Special [uspa] — (empty) → no map override.
+• Card (Dummy) [htf1], Targeted as [utar] — none → no map override.
+• Card (Dummy) [htf1], Tooltip - Basic [utip] — (empty) → no map override.
+• Card (Dummy) [htf1], Tooltip - Extended [utub] — (empty) → no map override.
+• GOATZILLA CREEP SHOP 2 [n001], Priority [upri] — 8 → 7.
+• GOATZILLA CREEP SHOP 2 [n001], Stock Start Delay [usst] — 220 → 600.
+• RENEGADE WIZARD CREEP SHOP 1 [n005], Stock Start Delay [usst] — 40 → 0.
+• INFERNAL 3 [n008], Normal [uabi] — ACmi,Apig,ACrk → A08R,ACmi,Apig,ACrk.
+• INFERNAL 3 [n008], Defense Base [udef] — 11 → 12.
+• INFERNAL 3 [n008], Hit Points Maximum (Base) [uhpm] — 3750 → 4000.
+• INFERNAL 3 [n008], Hit Points Regeneration Rate [uhpr] — 5 → 8.
+• INFERNAL 3 [n008], Turn Rate [umvr] — no map override → 0.5.
+• INFERNAL 3 [n008], Priority [upri] — no map override → 5.
+• INFERNAL 2 [n009], Attack 1 - Range [ua1r] — 120 → 130.
+• INFERNAL 2 [n009], Normal [uabi] — ACmi,Apig,ACrk → A0GQ,ACmi,Apig,ACrk.
+• INFERNAL 2 [n009], Attack 1 - Animation Backswing Point [ubs1] — 0.5 → 0.40000001.
+• INFERNAL 2 [n009], Defense Base [udef] — 5 → 7.
+• INFERNAL 2 [n009], Hit Points Regeneration Rate [uhpr] — 4 → 5.
+• INFERNAL 2 [n009], Level [ulev] — 10 → 12.
+• INFERNAL 2 [n009], Priority [upri] — no map override → 5.
+• ZEPPELIN CREEP SHOP 1 [n00A], Normal [uabi] — A0FX,Sch3,Achd,Aloa,Adro → A0BQ,A0FX,Sch3,Achd,Aloa,Adro.
+• ZEPPELIN CREEP SHOP 1 [n00A], Animation - Cast Backswing [ucbs] — no map override → 0.1.
+• ZEPPELIN CREEP SHOP 1 [n00A], Hit Points Maximum (Base) [uhpm] — 450 → 600.
+• ZEPPELIN CREEP SHOP 1 [n00A], Priority [upri] — 8 → 7.
+• OWL SCOUT 6 [n00B], Attack 1 - Range [ua1r] — 650 → 700.
+• GREAT HAWK LEVEL 4 [n00F], Normal [uabi] — A0WO,Sshm,ANtr,Alit → Sshm,ANtr,Alit.
+• n00J [n00J], Attack 1 - Damage Base [ua1b] — 80 → 65.
+• n00J [n00J], Attack 1 - Cooldown Time [ua1c] — 1.1 → 1.2000001.
+• n00J [n00J], Attack 1 - Targets Allowed [ua1g] — no map override → ground,structure,debris,item,ward.
+• n00J [n00J], Attack 1 - Range [ua1r] — 150 → 250.
+• n00J [n00J], Attack 1 - Projectile Speed [ua1z] — no map override → 1200.
+• n00J [n00J], Normal [uabi] — ANta,ACmi,A02G,A057,ACrk → Az6e,Az6t,ACmi,A02G,A057,ACrk.
+• n00J [n00J], Gold Bounty Awarded - Base [ubba] — 125 → 150.
+• n00J [n00J], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• n00J [n00J], Animation - Cast Point [ucpt] — no map override → 0.2.
+• n00J [n00J], Defense Base [udef] — 12 → 13.
+• n00J [n00J], Hit Points Maximum (Base) [uhpm] — 3500 → 2500.
+• n00J [n00J], Hit Points Regeneration Rate [uhpr] — 10 → 5.
+• n00J [n00J], Turn Rate [umvr] — no map override → 0.63.
+• n00J [n00J], Priority [upri] — no map override → 8.
+• n00L [n00L], Attack 1 - Targets Allowed [ua1g] — no map override → air,debris,ground,item,ward.
+• n00L [n00L], Attack 1 - Range [ua1r] — no map override → 600.
+• n00L [n00L], Normal [uabi] — ACmi,ACrk,A02V,Advm → ACmi,ACrk,A02V,Asp4.
+• n00L [n00L], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.40000001.
+• n00L [n00L], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• n00L [n00L], Animation - Cast Point [ucpt] — no map override → 0.2.
+• n00L [n00L], Defense Base [udef] — 5 → 8.
+• n00L [n00L], Attack 1 - Animation Damage Point [udp1] — no map override → 0.25.
+• n00L [n00L], Hit Points Maximum (Base) [uhpm] — no map override → 1250.
+• n00L [n00L], Turn Rate [umvr] — no map override → 0.69999999.
+• n00L [n00L], Speed Base [umvs] — no map override → 330.
+• GIANT SEA TURTLE CREEP SHOP 1 [n00Q], Priority [upri] — 8 → 7.
+• GIANT SEA TURTLE CREEP SHOP 1 [n00Q], Stock Start Delay [usst] — 40 → 0.
+• JAMIE THE HIGH PRIEST CREEP SHOP 1 [n00S], Priority [upri] — 8 → no map override.
+• JAMIE THE HIGH PRIEST CREEP SHOP 1 [n00S], Stock Start Delay [usst] — 200 → 300.
+• ROCKY GOLEM CREEP SHOP 2 [n00T], Turn Rate [umvr] — 0.7 → 0.60000002.
+• ROCKY GOLEM CREEP SHOP 2 [n00T], Speed Base [umvs] — 320 → 310.
+• ROCKY GOLEM CREEP SHOP 2 [n00T], Upgrades Used [upgr] — R00K,R00M,Rhme,Rhar,R003,R001,R002,R005 → Rhme,Rhar,R003,R001,R002,R005.
+• ROCKY GOLEM CREEP SHOP 2 [n00T], Stock Replenish Interval [usrg] — 90 → 60.
+• ROCKY GOLEM CREEP SHOP 2 [n00T], Stock Start Delay [usst] — 120 → 240.
+• GRANITE GOLEM [n00U], Attack 1 - Damage Base [ua1b] — 75 → 100.
+• GRANITE GOLEM [n00U], Attack 1 - Cooldown Time [ua1c] — 1.2 → 1.1.
+• GRANITE GOLEM [n00U], Gold Bounty Awarded - Base [ubba] — 2500 → 2000.
+• GRANITE GOLEM [n00U], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.2.
+• GRANITE GOLEM [n00U], Animation - Cast Point [ucpt] — 0.3 → 0.2.
+• GRANITE GOLEM [n00U], Attack 1 - Animation Damage Point [udp1] — no map override → 0.2.
+• GRANITE GOLEM [n00U], Hit Points Maximum (Base) [uhpm] — 5000 → 6000.
+• GRANITE GOLEM [n00U], Mana Initial Amount [umpi] — 1000 → 1500.
+• GRANITE GOLEM [n00U], Mana Maximum [umpm] — 1000 → 1500.
+• GRANITE GOLEM [n00U], Mana Regeneration [umpr] — 2 → 5.
+• GRANITE GOLEM [n00U], Turn Rate [umvr] — no map override → 0.60000002.
+• GRANITE GOLEM [n00U], Speed Base [umvs] — 350 → 360.
+• GRANITE GOLEM [n00U], Upgrades Used [upgr] — R00K,R00M,Rhme,Rhar,R003,R001,R002,R005 → (empty).
+• GRANITE GOLEM [n00U], Stock Replenish Interval [usrg] — 1200 → 99999.
+• OWL SCOUT 2 [n00W], Attack 1 - Animation Backswing Point [ubs1] — 0.4 → 0.2.
+• OWL SCOUT 2 [n00W], Attack 1 - Animation Damage Point [udp1] — 0.4 → 0.2.
+• OWL SCOUT 4 [n00X], Attack 1 - Range [ua1r] — 550 → 600.
+• n00Y [n00Y], Attack 1 - Damage Base [ua1b] — 100 → 95.
+• n00Y [n00Y], Attack 1 - Cooldown Time [ua1c] — 1 → 1.1.
+• n00Y [n00Y], Attack 1 - Targets Allowed [ua1g] — no map override → ground,structure,debris,item,ward.
+• n00Y [n00Y], Attack 1 - Range [ua1r] — 150 → 300.
+• n00Y [n00Y], Attack 1 - Damage Sides per Die [ua1s] — 7 → 5.
+• n00Y [n00Y], Attack 1 - Projectile Speed [ua1z] — no map override → 1200.
+• n00Y [n00Y], Normal [uabi] — Atau,A057,A02E,ACrk,A01A,ACmi → Az6t,Az6f,A057,A02E,ACrk,A01A,ACmi.
+• n00Y [n00Y], Gold Bounty Awarded - Base [ubba] — 150 → 200.
+• n00Y [n00Y], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.2.
+• n00Y [n00Y], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• n00Y [n00Y], Animation - Cast Point [ucpt] — no map override → 0.2.
+• n00Y [n00Y], Defense Base [udef] — 16 → 18.
+• n00Y [n00Y], Attack 1 - Animation Damage Point [udp1] — no map override → 0.2.
+• n00Y [n00Y], Hit Points Maximum (Base) [uhpm] — 5000 → 3000.
+• n00Y [n00Y], Hit Points Regeneration Rate [uhpr] — 15 → 10.
+• n00Y [n00Y], Turn Rate [umvr] — no map override → 0.60000002.
+• n00Y [n00Y], Speed Base [umvs] — 450 → 400.
+• n00Y [n00Y], Priority [upri] — no map override → 8.
+• BLANK THE WAR GOLEM CREEP SHOP 1 [n011], Hit Points Maximum (Base) [uhpm] — 1400 → 1500.
+• BLANK THE WAR GOLEM CREEP SHOP 1 [n011], Hit Points Regeneration Rate [uhpr] — 6 → 8.
+• BLANK THE WAR GOLEM CREEP SHOP 1 [n011], Speed Base [umvs] — 340 → 320.
+• BLANK THE WAR GOLEM CREEP SHOP 1 [n011], Stock Start Delay [usst] — 140 → 260.
+• POCKET FACTORY LEVEL 4 [n013], Hit Points Maximum (Base) [uhpm] — 550 → 750.
+• POCKET FACTORY LEVEL 5 [n016], Gold Bounty Awarded - Base [ubba] — 45 → 50.
+• POCKET FACTORY LEVEL 5 [n016], Hit Points Maximum (Base) [uhpm] — 700 → 900.
+• LAVA SPAWN 4 5 [n01E], Attack 1 - Cooldown Time [ua1c] — 1.3 → 1.2000001.
+• LAVA SPAWN 4 5 [n01E], Attack 1 - Range [ua1r] — 700 → 725.
+• LAVA SPAWN 4 5 [n01E], Acquisition Range [uacq] — 700 → 725.
+• LAVA SPAWN 4 5 [n01E], Gold Bounty Awarded - Base [ubba] — 40 → 38.
+• LAVA SPAWN 4 5 [n01E], Attack 1 - Animation Damage Point [udp1] — 0.3 → 0.2.
+• LAVA SPAWN 4 5 [n01E], Attack 2 - Animation Damage Point [udp2] — 0.3 → 0.2.
+• LAVA SPAWN 4 5 [n01E], Speed Base [umvs] — 310 → 330.
+• LAVA SPAWN 6 [n01F], Attack 1 - Damage Base [ua1b] — 55 → 65.
+• LAVA SPAWN 6 [n01F], Attack 1 - Cooldown Time [ua1c] — 1.3 → 1.2000001.
+• LAVA SPAWN 6 [n01F], Attack 1 - Range [ua1r] — 700 → 750.
+• LAVA SPAWN 6 [n01F], Acquisition Range [uacq] — 700 → 750.
+• LAVA SPAWN 6 [n01F], Attack 1 - Animation Damage Point [udp1] — 0.3 → 0.2.
+• GNOLL WARDEN WAVE UNIT 1 3 TOUGHER [n02F], object parent — no map override → nfa2.
+• GNOLL WARDEN WAVE UNIT 1 3 TOUGHER [n02F], Normal [uabi] — no map override → ACba,A0BW,Andm,ARal.
+• GNOLL WARDEN WAVE UNIT 1 3 TOUGHER [n02F], Gold Bounty Awarded - Base [ubba] — no map override → 45.
+• GNOLL WARDEN WAVE UNIT 1 3 TOUGHER [n02F], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 6.
+• GNOLL WARDEN WAVE UNIT 1 3 TOUGHER [n02F], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 3.
+• GNOLL WARDEN WAVE UNIT 1 3 TOUGHER [n02F], Collision Size [ucol] — no map override → 40.
+• GNOLL WARDEN WAVE UNIT 1 3 TOUGHER [n02F], Defense Type [udty] — no map override → fort.
+• GNOLL WARDEN WAVE UNIT 1 3 TOUGHER [n02F], Hit Points Maximum (Base) [uhpm] — no map override → 750.
+• GNOLL WARDEN WAVE UNIT 1 3 TOUGHER [n02F], Level [ulev] — no map override → 5.
+• GNOLL WARDEN WAVE UNIT 1 3 TOUGHER [n02F], Mana Initial Amount [umpi] — no map override → 500.
+• GNOLL WARDEN WAVE UNIT 1 3 TOUGHER [n02F], Mana Maximum [umpm] — no map override → 500.
+• GNOLL WARDEN WAVE UNIT 1 3 TOUGHER [n02F], Mana Regeneration [umpr] — no map override → 1.5.
+• n030 [n030], object parent — no map override → nfa2.
+• n030 [n030], Normal [uabi] — no map override → A0KG,A0BW,Andm,ARal,ACba.
+• n030 [n030], Gold Bounty Awarded - Base [ubba] — no map override → 50.
+• n030 [n030], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 6.
+• n030 [n030], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 3.
+• n030 [n030], Collision Size [ucol] — no map override → 40.
+• n030 [n030], Defense Type [udty] — no map override → fort.
+• n030 [n030], Hit Points Maximum (Base) [uhpm] — no map override → 900.
+• n030 [n030], Level [ulev] — no map override → 5.
+• n030 [n030], Mana Initial Amount [umpi] — no map override → 750.
+• n030 [n030], Mana Maximum [umpm] — no map override → 750.
+• n030 [n030], Mana Regeneration [umpr] — no map override → 2.
+• n031 [n031], object parent — no map override → nfa1.
+• n031 [n031], Normal [uabi] — no map override → A0BW,Andm,ARal.
+• n031 [n031], Gold Bounty Awarded - Base [ubba] — no map override → 20.
+• n031 [n031], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 6.
+• n031 [n031], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 3.
+• n031 [n031], Defense Base [udef] — no map override → 2.
+• n031 [n031], Defense Type [udty] — no map override → large.
+• n031 [n031], Mana Maximum [umpm] — no map override → 350.
+• n031 [n031], Mana Regeneration [umpr] — no map override → 1.
+• n031 [n031], Priority [upri] — no map override → 3.
+• n032 [n032], object parent — no map override → nfa2.
+• n032 [n032], Normal [uabi] — no map override → ACba,A0BW,Andm,ARal.
+• n032 [n032], Gold Bounty Awarded - Base [ubba] — no map override → 45.
+• n032 [n032], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 6.
+• n032 [n032], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 3.
+• n032 [n032], Defense Type [udty] — no map override → fort.
+• n032 [n032], Hit Points Maximum (Base) [uhpm] — no map override → 450.
+• n032 [n032], Mana Maximum [umpm] — no map override → 400.
+• n032 [n032], Mana Regeneration [umpr] — no map override → 1.2000001.
+• n032 [n032], Priority [upri] — no map override → 3.
+• LEO CREEP SHOP 2 [n033], Priority [upri] — 8 → no map override.
+• DEATHWING GROUND GROUND 2 [n03C], Priority [upri] — no map override → 7.
+• DEATHWING GROUND GROUND 3 [n03D], Priority [upri] — no map override → 7.
+• DEATHWING GROUND GROUND 1 [n03E], Priority [upri] — no map override → 7.
+• OWL SCOUT 3 [n03G], Attack 1 - Range [ua1r] — 500 → 550.
+• OWL SCOUT 5 [n03H], Attack 1 - Range [ua1r] — 600 → 650.
+• MAURODER 1 [n042], Priority [upri] — 8 → 7.
+• MAURODER 2 [n043], Priority [upri] — 8 → 7.
+• MAURODER 3 [n044], Priority [upri] — 8 → 7.
+• BREWER SUMMON [n049], Attack 1 - Cooldown Time [ua1c] — 1.2 → 1.2999999.
+• BREWER SUMMON [n049], Attack 1 - Animation Backswing Point [ubs1] — 0.2 → 0.30000001.
+• BREWER SUMMON [n049], Attack 1 - Animation Damage Point [udp1] — 0.2 → 0.30000001.
+• FOREST TROLL CREEP SHOP 2 [n052], Priority [upri] — no map override → 6.
+• FOREST TROLL CREEP SHOP 2 [n052], Stock Start Delay [usst] — 60 → 0.
+• NIGHTMARE 1 QUEEN FIEND 1 [n05K], Attack 1 - Damage Base [ua1b] — 17 → 16.
+• NIGHTMARE 2 QUEEN FIEND 2 [n05S], Attack 1 - Projectile Speed [ua1z] — 725 → 750.
+• NIGHTMARE 2 QUEEN FIEND 2 [n05S], Gold Bounty Awarded - Base [ubba] — 30 → 28.
+• NIGHTMARE 2 QUEEN FIEND 2 [n05S], Hit Points Maximum (Base) [uhpm] — 600 → 700.
+• NIGHTMARE 2 QUEEN FIEND 2 [n05S], Level [ulev] — 2 → no map override.
+• NIGHTMARE 4 QUEEN FIEND 4 [n05T], Attack 1 - Range [ua1r] — 700 → 775.
+• NIGHTMARE 4 QUEEN FIEND 4 [n05T], Attack 1 - Projectile Speed [ua1z] — 800 → 850.
+• NIGHTMARE 4 QUEEN FIEND 4 [n05T], Normal [uabi] — A0NP,A0A3,A03T,A0NR → A0HP,A0A3,A03T,A0NR.
+• NIGHTMARE 4 QUEEN FIEND 4 [n05T], Acquisition Range [uacq] — 725 → 775.
+• NIGHTMARE 4 QUEEN FIEND 4 [n05T], Gold Bounty Awarded - Base [ubba] — 38 → 35.
+• NIGHTMARE 4 QUEEN FIEND 4 [n05T], Default Active Ability [udaa] — A0NP → (empty).
+• NIGHTMARE 4 QUEEN FIEND 4 [n05T], Hit Points Maximum (Base) [uhpm] — 850 → 900.
+• NIGHTMARE 3 QUEEN FIEND 3 [n05U], Attack 1 - Range [ua1r] — 650 → 725.
+• NIGHTMARE 3 QUEEN FIEND 3 [n05U], Attack 1 - Projectile Speed [ua1z] — 750 → 800.
+• NIGHTMARE 3 QUEEN FIEND 3 [n05U], Normal [uabi] — A0MP,A09R,A09R,A0NR → A09R,A09R,A0NR.
+• NIGHTMARE 3 QUEEN FIEND 3 [n05U], Acquisition Range [uacq] — 700 → 725.
+• NIGHTMARE 3 QUEEN FIEND 3 [n05U], Gold Bounty Awarded - Base [ubba] — 33 → 30.
+• NIGHTMARE 3 QUEEN FIEND 3 [n05U], Default Active Ability [udaa] — A0MP → (empty).
+• NIGHTMARE 3 QUEEN FIEND 3 [n05U], Hit Points Maximum (Base) [uhpm] — 750 → 800.
+• NIGHTMARE 5 QUEEN FIEND 5 [n05V], Attack 1 - Range [ua1r] — 725 → 775.
+• NIGHTMARE 5 QUEEN FIEND 5 [n05V], Normal [uabi] — A0NN,Afbk,A0A3,A03T,A0NR → A0HP,Afbk,A0A3,A03T,A0NR.
+• NIGHTMARE 5 QUEEN FIEND 5 [n05V], Acquisition Range [uacq] — 750 → 775.
+• NIGHTMARE 5 QUEEN FIEND 5 [n05V], Gold Bounty Awarded - Base [ubba] — 44 → 40.
+• NIGHTMARE 5 QUEEN FIEND 5 [n05V], Default Active Ability [udaa] — A0NN → (empty).
+• NIGHTMARE 5 QUEEN FIEND 5 [n05V], Attack 1 - Animation Damage Point [udp1] — 0.3 → 0.2.
+• NIGHTMARE 5 QUEEN FIEND 5 [n05V], Hit Points Maximum (Base) [uhpm] — 900 → 1000.
+• NIGHTMARE 6 QUEEN FIEND 6 [n05W], Attack 1 - Damage Base [ua1b] — 75 → 85.
+• NIGHTMARE 6 QUEEN FIEND 6 [n05W], Attack 1 - Range [ua1r] — 750 → 900.
+• NIGHTMARE 6 QUEEN FIEND 6 [n05W], Attack 1 - Projectile Speed [ua1z] — 900 → 1000.
+• NIGHTMARE 6 QUEEN FIEND 6 [n05W], Normal [uabi] — A0NO,Afbk,ACmi,A0NR → Afbk,ACmi,A0NR,A0HP.
+• NIGHTMARE 6 QUEEN FIEND 6 [n05W], Acquisition Range [uacq] — 750 → 900.
+• NIGHTMARE 6 QUEEN FIEND 6 [n05W], Default Active Ability [udaa] — A0NO → (empty).
+• NIGHTMARE 6 QUEEN FIEND 6 [n05W], Hit Points Maximum (Base) [uhpm] — 950 → 1100.
+• n5b1 [n5b1], object parent — no map override → ngz2.
+• n5b1 [n5b1], Attack 1 - Damage Base [ua1b] — no map override → 33.
+• n5b1 [n5b1], Attack 1 - Cooldown Time [ua1c] — no map override → 1.2000001.
+• n5b1 [n5b1], Attack 1 - Range [ua1r] — no map override → 145.
+• n5b1 [n5b1], Normal [uabi] — no map override → ACce,ANbh.
+• n5b1 [n5b1], Gold Bounty Awarded - Base [ubba] — no map override → 34.
+• n5b1 [n5b1], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 1.
+• n5b1 [n5b1], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.30000001.
+• n5b1 [n5b1], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 5.
+• n5b1 [n5b1], Animation - Cast Backswing [ucbs] — no map override → 0.30000001.
+• n5b1 [n5b1], Defense Base [udef] — no map override → 5.
+• n5b1 [n5b1], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• n5b1 [n5b1], Hit Points Maximum (Base) [uhpm] — no map override → 1100.
+• n5b1 [n5b1], Level [ulev] — no map override → 2.
+• n5b1 [n5b1], Speed Base [umvs] — no map override → 330.
+• n5b3 [n5b3], object parent — no map override → ngz3.
+• n5b3 [n5b3], Attack 1 - Damage Base [ua1b] — no map override → 43.
+• n5b3 [n5b3], Attack 1 - Cooldown Time [ua1c] — no map override → 1.25.
+• n5b3 [n5b3], Attack 1 - Range [ua1r] — no map override → 150.
+• n5b3 [n5b3], Normal [uabi] — no map override → A0GF,A08Q,ANbh,ANbl.
+• n5b3 [n5b3], Gold Bounty Awarded - Base [ubba] — no map override → 44.
+• n5b3 [n5b3], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• n5b3 [n5b3], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.2.
+• n5b3 [n5b3], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• n5b3 [n5b3], Collision Size [ucol] — no map override → 40.
+• n5b3 [n5b3], Animation - Cast Point [ucpt] — no map override → 0.2.
+• n5b3 [n5b3], Defense Base [udef] — no map override → 5.
+• n5b3 [n5b3], Attack 1 - Animation Damage Point [udp1] — no map override → 0.2.
+• n5b3 [n5b3], Hit Points Maximum (Base) [uhpm] — no map override → 1650.
+• n5b3 [n5b3], Level [ulev] — no map override → 4.
+• n5b3 [n5b3], Speed Base [umvs] — no map override → 340.
+• n5b4 [n5b4], object parent — no map override → ngz4.
+• n5b4 [n5b4], Attack 1 - Damage Base [ua1b] — no map override → 50.
+• n5b4 [n5b4], Attack 1 - Cooldown Time [ua1c] — no map override → 1.25.
+• n5b4 [n5b4], Attack 1 - Range [ua1r] — no map override → 150.
+• n5b4 [n5b4], Normal [uabi] — no map override → A0GF,A08Q,ANbh,ANbl.
+• n5b4 [n5b4], Gold Bounty Awarded - Base [ubba] — no map override → 55.
+• n5b4 [n5b4], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 3.
+• n5b4 [n5b4], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.30000001.
+• n5b4 [n5b4], Defense Base [udef] — no map override → 7.
+• n5b4 [n5b4], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• n5b4 [n5b4], Hit Points Maximum (Base) [uhpm] — no map override → 2475.
+• n5b4 [n5b4], Level [ulev] — no map override → 6.
+• n5b4 [n5b4], Speed Base [umvs] — no map override → 310.
+• n5p1 [n5p1], object parent — no map override → nqb1.
+• n5p1 [n5p1], Attack 1 - Damage Base [ua1b] — no map override → 14.
+• n5p1 [n5p1], Attack 1 - Cooldown Time [ua1c] — no map override → 1.2000001.
+• n5p1 [n5p1], Attack 1 - Damage Sides per Die [ua1s] — no map override → 2.
+• n5p1 [n5p1], Attack 1 - Attack Type [ua1t] — no map override → magic.
+• n5p1 [n5p1], Normal [uabi] — no map override → (empty).
+• n5p1 [n5p1], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.40000001.
+• n5p1 [n5p1], Default Active Ability [udaa] — no map override → Afzy.
+• n5p1 [n5p1], Defense Base [udef] — no map override → 3.
+• n5p1 [n5p1], Attack 1 - Animation Damage Point [udp1] — no map override → 0.40000001.
+• n5p1 [n5p1], Defense Upgrade Bonus [udup] — no map override → 0.
+• n5p1 [n5p1], Hit Points Maximum (Base) [uhpm] — no map override → 624.
+• n5p1 [n5p1], Level [ulev] — no map override → 2.
+• n5p1 [n5p1], Speed Base [umvs] — no map override → 320.
+• n5p2 [n5p2], object parent — no map override → nqb2.
+• n5p2 [n5p2], Attack 1 - Damage Base [ua1b] — no map override → 26.
+• n5p2 [n5p2], Attack 1 - Cooldown Time [ua1c] — no map override → 1.2000001.
+• n5p2 [n5p2], Attack 1 - Range [ua1r] — no map override → 625.
+• n5p2 [n5p2], Gold Bounty Awarded - Base [ubba] — no map override → 25.
+• n5p2 [n5p2], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 4.
+• n5p2 [n5p2], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.30000001.
+• n5p2 [n5p2], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• n5p2 [n5p2], Animation - Cast Point [ucpt] — no map override → 0.2.
+• n5p2 [n5p2], Defense Base [udef] — no map override → 1.
+• n5p2 [n5p2], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• n5p2 [n5p2], Defense Type [udty] — no map override → large.
+• n5p2 [n5p2], Defense Upgrade Bonus [udup] — no map override → 0.
+• n5p2 [n5p2], Hit Points Maximum (Base) [uhpm] — no map override → 700.
+• n5p2 [n5p2], Level [ulev] — no map override → 2.
+• n5p2 [n5p2], Speed Base [umvs] — no map override → 320.
+• n5p3 [n5p3], object parent — no map override → nqb3.
+• n5p3 [n5p3], Attack 1 - Damage Base [ua1b] — no map override → 42.
+• n5p3 [n5p3], Attack 1 - Cooldown Time [ua1c] — no map override → 1.2999999.
+• n5p3 [n5p3], Attack 1 - Range [ua1r] — no map override → 625.
+• n5p3 [n5p3], Gold Bounty Awarded - Base [ubba] — no map override → 29.
+• n5p3 [n5p3], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 3.
+• n5p3 [n5p3], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• n5p3 [n5p3], Collision Size [ucol] — no map override → 32.
+• n5p3 [n5p3], Animation - Cast Point [ucpt] — no map override → 0.2.
+• n5p3 [n5p3], Defense Base [udef] — no map override → 3.
+• n5p3 [n5p3], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• n5p3 [n5p3], Defense Type [udty] — no map override → large.
+• n5p3 [n5p3], Defense Upgrade Bonus [udup] — no map override → 0.
+• n5p3 [n5p3], Hit Points Maximum (Base) [uhpm] — no map override → 810.
+• n5p3 [n5p3], Level [ulev] — no map override → 3.
+• n5p3 [n5p3], Speed Base [umvs] — no map override → 320.
+• n5p4 [n5p4], object parent — no map override → nqb3.
+• n5p4 [n5p4], Attack 1 - Damage Base [ua1b] — no map override → 45.
+• n5p4 [n5p4], Attack 1 - Cooldown Time [ua1c] — no map override → 1.2999999.
+• n5p4 [n5p4], Attack 1 - Range [ua1r] — no map override → 675.
+• n5p4 [n5p4], Acquisition Range [uacq] — no map override → 650.
+• n5p4 [n5p4], Gold Bounty Awarded - Base [ubba] — no map override → 35.
+• n5p4 [n5p4], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 3.
+• n5p4 [n5p4], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.30000001.
+• n5p4 [n5p4], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• n5p4 [n5p4], Collision Size [ucol] — no map override → 32.
+• n5p4 [n5p4], Animation - Cast Point [ucpt] — no map override → 0.2.
+• n5p4 [n5p4], Defense Base [udef] — no map override → 3.
+• n5p4 [n5p4], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• n5p4 [n5p4], Defense Type [udty] — no map override → large.
+• n5p4 [n5p4], Defense Upgrade Bonus [udup] — no map override → 0.
+• n5p4 [n5p4], Hit Points Maximum (Base) [uhpm] — no map override → 850.
+• n5p4 [n5p4], Level [ulev] — no map override → 3.
+• n5p4 [n5p4], Speed Base [umvs] — no map override → 320.
+• n5p5 [n5p5], object parent — no map override → nqb4.
+• n5p5 [n5p5], Attack 1 - Damage Base [ua1b] — no map override → 58.
+• n5p5 [n5p5], Attack 1 - Range [ua1r] — no map override → 700.
+• n5p5 [n5p5], Normal [uabi] — no map override → Afbk,Afzy.
+• n5p5 [n5p5], Acquisition Range [uacq] — no map override → 700.
+• n5p5 [n5p5], Gold Bounty Awarded - Base [ubba] — no map override → 45.
+• n5p5 [n5p5], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 3.
+• n5p5 [n5p5], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• n5p5 [n5p5], Collision Size [ucol] — no map override → 32.
+• n5p5 [n5p5], Animation - Cast Point [ucpt] — no map override → 0.2.
+• n5p5 [n5p5], Defense Base [udef] — no map override → 5.
+• n5p5 [n5p5], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• n5p5 [n5p5], Defense Type [udty] — no map override → large.
+• n5p5 [n5p5], Defense Upgrade Bonus [udup] — no map override → 0.
+• n5p5 [n5p5], Hit Points Maximum (Base) [uhpm] — no map override → 900.
+• n5p5 [n5p5], Level [ulev] — no map override → 3.
+• n5p5 [n5p5], Speed Base [umvs] — no map override → 320.
+• n5p6 [n5p6], object parent — no map override → nqb4.
+• n5p6 [n5p6], Attack 1 - Damage Base [ua1b] — no map override → 62.
+• n5p6 [n5p6], Attack 1 - Cooldown Time [ua1c] — no map override → 1.2999999.
+• n5p6 [n5p6], Attack 1 - Range [ua1r] — no map override → 750.
+• n5p6 [n5p6], Normal [uabi] — no map override → ACmi,Afbk,Afzy.
+• n5p6 [n5p6], Acquisition Range [uacq] — no map override → 750.
+• n5p6 [n5p6], Gold Bounty Awarded - Base [ubba] — no map override → 48.
+• n5p6 [n5p6], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 5.
+• n5p6 [n5p6], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• n5p6 [n5p6], Collision Size [ucol] — no map override → 32.
+• n5p6 [n5p6], Animation - Cast Point [ucpt] — no map override → 0.2.
+• n5p6 [n5p6], Defense Base [udef] — no map override → 6.
+• n5p6 [n5p6], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• n5p6 [n5p6], Defense Type [udty] — no map override → large.
+• n5p6 [n5p6], Hit Points Maximum (Base) [uhpm] — no map override → 1000.
+• n5p6 [n5p6], Level [ulev] — no map override → 4.
+• n5p6 [n5p6], Speed Base [umvs] — no map override → 320.
+• n5t1 [n5t1], object parent — no map override → efon.
+• n5t1 [n5t1], Attack 1 - Damage Base [ua1b] — no map override → 24.
+• n5t1 [n5t1], Attack 1 - Cooldown Time [ua1c] — no map override → 1.5.
+• n5t1 [n5t1], Normal [uabi] — no map override → (empty).
+• n5t1 [n5t1], Gold Bounty Awarded - Base [ubba] — no map override → 18.
+• n5t1 [n5t1], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• n5t1 [n5t1], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.30000001.
+• n5t1 [n5t1], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• n5t1 [n5t1], Defense Base [udef] — no map override → 2.
+• n5t1 [n5t1], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• n5t1 [n5t1], Hit Points Maximum (Base) [uhpm] — no map override → 585.
+• n5t1 [n5t1], Speed Base [umvs] — no map override → 340.
+• n5t2 [n5t2], object parent — no map override → efon.
+• n5t2 [n5t2], Attack 1 - Damage Base [ua1b] — no map override → 30.
+• n5t2 [n5t2], Attack 1 - Cooldown Time [ua1c] — no map override → 1.5.
+• n5t2 [n5t2], Normal [uabi] — no map override → (empty).
+• n5t2 [n5t2], Gold Bounty Awarded - Base [ubba] — no map override → 19.
+• n5t2 [n5t2], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• n5t2 [n5t2], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.30000001.
+• n5t2 [n5t2], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• n5t2 [n5t2], Defense Base [udef] — no map override → 3.
+• n5t2 [n5t2], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• n5t2 [n5t2], Hit Points Maximum (Base) [uhpm] — no map override → 700.
+• n5t2 [n5t2], Turn Rate [umvr] — no map override → 0.60000002.
+• n5t2 [n5t2], Speed Base [umvs] — no map override → 370.
+• n5t3 [n5t3], object parent — no map override → efon.
+• n5t3 [n5t3], Attack 1 - Damage Base [ua1b] — no map override → 40.
+• n5t3 [n5t3], Attack 1 - Cooldown Time [ua1c] — no map override → 1.2999999.
+• n5t3 [n5t3], Attack 1 - Range [ua1r] — no map override → 150.
+• n5t3 [n5t3], Normal [uabi] — no map override → A0GF.
+• n5t3 [n5t3], Gold Bounty Awarded - Base [ubba] — no map override → 25.
+• n5t3 [n5t3], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• n5t3 [n5t3], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.30000001.
+• n5t3 [n5t3], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• n5t3 [n5t3], Defense Base [udef] — no map override → 3.
+• n5t3 [n5t3], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• n5t3 [n5t3], Hit Points Maximum (Base) [uhpm] — no map override → 800.
+• n5t3 [n5t3], Hit Points Regeneration Rate [uhpr] — no map override → 2.
+• n5t3 [n5t3], Hit Points Regeneration Type [uhrt] — no map override → always.
+• n5t3 [n5t3], Turn Rate [umvr] — no map override → 0.60000002.
+• n5t3 [n5t3], Speed Base [umvs] — no map override → 395.
+• CLOCKWERK GOBLIN LEVEL 2 [ncg1], Priority [upri] — 1 → 5.
+• CLOCKWERK GOBLIN LEVEL 3 [ncg2], Priority [upri] — 1 → 5.
+• CLOCKWERK GOBLIN LEVEL 4 [ncg3], Priority [upri] — 1 → 5.
+• CLOCKWERK GOBLIN LEVEL 1 [ncgb], Priority [upri] — 1 → 5.
+• nfa1 [nfa1], Defense Base [udef] — no map override → 2.
+• nfa1 [nfa1], Defense Type [udty] — no map override → large.
+• nfa1 [nfa1], Priority [upri] — no map override → 3.
+• nfa2 [nfa2], Gold Bounty Awarded - Base [ubba] — 20 → 45.
+• nfa2 [nfa2], Defense Base [udef] — 4 → no map override.
+• nfa2 [nfa2], Defense Type [udty] — no map override → fort.
+• nfa2 [nfa2], Hit Points Maximum (Base) [uhpm] — 700 → 450.
+• nfa2 [nfa2], Priority [upri] — no map override → 3.
+• nfac [nfac], Gold Bounty Awarded - Base [ubba] — 20 → 30.
+• nfac [nfac], Priority [upri] — no map override → 3.
+• INFERNAL 1 [ninf], Priority [upri] — no map override → 6.
+• nlv1 [nlv1], Attack 1 - Damage Base [ua1b] — no map override → 10.
+• nlv1 [nlv1], Attack 1 - Cooldown Time [ua1c] — no map override → 1.4.
+• nlv1 [nlv1], Attack 1 - Damage Number of Dice [ua1d] — no map override → 3.
+• nlv1 [nlv1], Attack 1 - Damage Sides per Die [ua1s] — no map override → 8.
+• nlv1 [nlv1], Hit Points Maximum (Base) [uhpm] — 800 → 700.
+• nlv2 [nlv2], Attack 1 - Damage Base [ua1b] — no map override → 19.
+• nlv2 [nlv2], Attack 1 - Cooldown Time [ua1c] — no map override → 1.4.
+• nlv2 [nlv2], Attack 1 - Damage Number of Dice [ua1d] — no map override → 1.
+• nlv2 [nlv2], Attack 1 - Range [ua1r] — no map override → 500.
+• nlv2 [nlv2], Attack 1 - Damage Sides per Die [ua1s] — no map override → 24.
+• nlv2 [nlv2], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.5.
+• nlv2 [nlv2], Attack 1 - Animation Damage Point [udp1] — no map override → 0.2.
+• nlv2 [nlv2], Hit Points Maximum (Base) [uhpm] — 851 → 750.
+• nlv3 [nlv3], Attack 1 - Cooldown Time [ua1c] — 1.3 → 1.2000001.
+• QUILBEAST PIG 1 [nqb1], Attack 1 - Damage Base [ua1b] — 15 → 14.
+• QUILBEAST PIG 1 [nqb1], Attack 1 - Range [ua1r] — 600 → no map override.
+• DIRE QUILBEAST PIG 2 [nqb2], Attack 1 - Damage Base [ua1b] — 28 → 26.
+• nwe2 [nwe2], Normal [uabi] — ANtr,Alit,Apiv → no map override.
+• SPIRIT HAWK RANGER DINO LEVEL 3 [nwe3], Normal [uabi] — A0WK,Alit,ANtr,Apiv → Ashm,Alit,ANtr.
+• BIG BAD WOLF WOLF 6 [o001], Attack 1 - Damage Base [ua1b] — 45 → 50.
+• BIG BAD WOLF WOLF 6 [o001], Hit Points Maximum (Base) [uhpm] — 1000 → 1100.
+• SHADOW WOLF WOLF 4 [o007], Attack 1 - Damage Base [ua1b] — 38 → 42.
+• SHADOW WOLF WOLF 4 [o007], Hit Points Maximum (Base) [uhpm] — 950 → 1000.
+• TERROR WOLF LEVEL 2 [o00C], Attack 2 - Damage Base [ua2b] — 50 → 75.
+• TERROR WOLF LEVEL 2 [o00C], Attack 2 - Cooldown Time [ua2c] — 1.3 → 1.2000001.
+• TERROR WOLF LEVEL 2 [o00C], Attack 1 - Animation Backswing Point [ubs1] — 0.5 → 0.2.
+• TERROR WOLF LEVEL 2 [o00C], Attack 1 - Animation Damage Point [udp1] — no map override → 0.2.
+• TERROR WOLF LEVEL 2 [o00C], Priority [upri] — no map override → 9.
+• TERROR WOLF [o00E], Attack 2 - Damage Base [ua2b] — 60 → 110.
+• TERROR WOLF [o00E], Attack 2 - Cooldown Time [ua2c] — 1.2 → 1.
+• TERROR WOLF [o00E], Attack 1 - Animation Backswing Point [ubs1] — 0.5 → 0.2.
+• TERROR WOLF [o00E], Attack 1 - Animation Damage Point [udp1] — no map override → 0.2.
+• TERROR WOLF [o00E], Priority [upri] — no map override → 9.
+• TERROR WOLF [o00F], Attack 2 - Cooldown Time [ua2c] — 1.2 → 1.
+• TERROR WOLF [o00F], Attack 1 - Animation Backswing Point [ubs1] — 0.5 → 0.2.
+• TERROR WOLF [o00F], Attack 1 - Animation Damage Point [udp1] — no map override → 0.2.
+• TERROR WOLF [o00F], Priority [upri] — no map override → 9.
+• SHAMAN CREEP SHOP 1 [o00H], Defense Upgrade Bonus [udup] — 0 → 1.
+• SHAMAN CREEP SHOP 1 [o00H], Stock Start Delay [usst] — 45 → no map override.
+• SORCERESS CREEP SHOP 2 [o00K], Normal [uabi] — ACpy,A0CP,A0DB,A0BP → A0KH,ACpy,A0CP.
+• SORCERESS CREEP SHOP 2 [o00K], Upgrades Used [upgr] — Rhme,Rhar,R003,R001,R002,R005 → R00K,R00M,Rhme,Rhar,R003,R001,R002,R005.
+• SORCERESS CREEP SHOP 2 [o00K], Priority [upri] — no map override → 6.
+• POSSESSED TOME LEVEL 1 2 [o00P], Attack 1 - Cooldown Time [ua1c] — no map override → 1.4.
+• POSSESSED TOME LEVEL 3 [o00Q], Attack 1 - Cooldown Time [ua1c] — no map override → 1.2999999.
+• POSSESSED TOME LEVEL 3 [o00Q], Attack 1 - Animation Backswing Point [ubs1] — 0.5 → 0.40000001.
+• POSSESSED TOME LEVEL 4 [o00R], Attack 1 - Cooldown Time [ua1c] — no map override → 1.2999999.
+• POSSESSED TOME LEVEL 4 [o00R], Attack 1 - Range [ua1r] — 725 → 750.
+• POSSESSED TOME LEVEL 4 [o00R], Acquisition Range [uacq] — 700 → 750.
+• POSSESSED TOME LEVEL 4 [o00R], Attack 1 - Animation Backswing Point [ubs1] — 0.5 → 0.40000001.
+• POSSESSED TOME LEVEL 5 6 [o00S], Attack 1 - Cooldown Time [ua1c] — no map override → 1.2999999.
+• POSSESSED TOME LEVEL 5 6 [o00S], Attack 1 - Range [ua1r] — 750 → 800.
+• POSSESSED TOME LEVEL 5 6 [o00S], Acquisition Range [uacq] — 700 → 800.
+• POSSESSED TOME LEVEL 5 6 [o00S], Attack 1 - Animation Backswing Point [ubs1] — 0.5 → 0.40000001.
+• DEATH WARD [o011], Normal [uabi] — A0F0,A0F1,A0FG → A0F0,A0IP.
+• DEATH WARD [o011], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 1.
+• DEATH WARD [o011], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• DEATH WARD [o011], Animation - Cast Backswing [ucbs] — no map override → 0.
+• DEATH WARD [o011], Default Active Ability [udaa] — no map override → A0IP.
+• SHADOW WOLF WOLF 5 [o014], Attack 1 - Damage Base [ua1b] — 42 → 46.
+• SHADOW WOLF WOLF 5 [o014], Hit Points Maximum (Base) [uhpm] — 975 → 1050.
+• SHADOW WOLF WOLF 3 [o015], Attack 1 - Damage Base [ua1b] — 35 → 39.
+• SHADOW WOLF WOLF 3 [o015], Hit Points Maximum (Base) [uhpm] — 900 → 950.
+• TENTACLE [o018], Priority [upri] — no map override → 8.
+• oh71 [oh71], object parent — no map override → ohwd.
+• oh71 [oh71], Normal [uabi] — no map override → Ah71.
+• oh71 [oh71], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• oh71 [oh71], Upgrades Used [upgr] — no map override → (empty).
+• oh71 [oh71], Race [urac] — no map override → creeps.
+• oh72 [oh72], object parent — no map override → ohwd.
+• oh72 [oh72], Normal [uabi] — no map override → Ah72.
+• oh72 [oh72], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• oh72 [oh72], Upgrades Used [upgr] — no map override → (empty).
+• oh72 [oh72], Race [urac] — no map override → creeps.
+• oh73 [oh73], object parent — no map override → ohwd.
+• oh73 [oh73], Normal [uabi] — no map override → Ah73.
+• oh73 [oh73], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• oh73 [oh73], Upgrades Used [upgr] — no map override → (empty).
+• oh73 [oh73], Race [urac] — no map override → creeps.
+• oh74 [oh74], object parent — no map override → ohwd.
+• oh74 [oh74], Normal [uabi] — no map override → Ah74.
+• oh74 [oh74], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• oh74 [oh74], Upgrades Used [upgr] — no map override → (empty).
+• oh74 [oh74], Race [urac] — no map override → creeps.
+• oh75 [oh75], object parent — no map override → ohwd.
+• oh75 [oh75], Normal [uabi] — no map override → Ah75.
+• oh75 [oh75], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• oh75 [oh75], Upgrades Used [upgr] — no map override → (empty).
+• oh75 [oh75], Race [urac] — no map override → creeps.
+• oh76 [oh76], object parent — no map override → ohwd.
+• oh76 [oh76], Normal [uabi] — no map override → Ah76.
+• oh76 [oh76], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• oh76 [oh76], Upgrades Used [upgr] — no map override → (empty).
+• oh76 [oh76], Race [urac] — no map override → creeps.
+• SERPENT WARD LEVEL 3 [osp2], Attack 1 - Range [ua1r] — 700 → 725.
+• SERPENT WARD LEVEL 3 [osp2], Attack 1 - Projectile Speed [ua1z] — no map override → 1000.
+• SERPENT WARD LEVEL 3 [osp2], Acquisition Range [uacq] — 700 → 725.
+• SERPENT WARD LEVEL 3 [osp2], Gold Bounty Awarded - Base [ubba] — 10 → 15.
+• SERPENT WARD LEVEL 3 [osp2], Attack 1 - Animation Damage Point [udp1] — 0.2 → no map override.
+• SERPENT WARD LEVEL 4 [osp3], Attack 1 - Damage Base [ua1b] — 65 → 60.
+• SERPENT WARD LEVEL 4 [osp3], Attack 1 - Projectile Speed [ua1z] — no map override → 1000.
+• SERPENT WARD LEVEL 4 [osp3], Gold Bounty Awarded - Base [ubba] — 10 → 17.
+• SERPENT WARD LEVEL 4 [osp3], Attack 1 - Animation Damage Point [udp1] — 0.2 → no map override.
+• SERPENT WARD LEVEL 5 6 [osp4], Attack 1 - Damage Base [ua1b] — 75 → 70.
+• SERPENT WARD LEVEL 5 6 [osp4], Attack 1 - Projectile Speed [ua1z] — no map override → 1000.
+• SERPENT WARD LEVEL 5 6 [osp4], Gold Bounty Awarded - Base [ubba] — no map override → 25.
+• SERPENT WARD LEVEL 5 6 [osp4], Attack 1 - Animation Backswing Point [ubs1] — 0.5 → no map override.
+• SERPENT WARD LEVEL 5 6 [osp4], Attack 1 - Animation Damage Point [udp1] — 0.2 → no map override.
+• DIRE WOLF WOLF 1 [osw2], Attack 1 - Damage Base [ua1b] — 18 → 20.
+• DIRE WOLF WOLF 1 [osw2], Hit Points Maximum (Base) [uhpm] — 550 → 600.
+• SHADOW WOLF WOLF 2 [osw3], Attack 1 - Damage Base [ua1b] — 32 → 35.
+• SHADOW WOLF WOLF 2 [osw3], Hit Points Maximum (Base) [uhpm] — 750 → 800.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Attack 1 - Damage Base [ua1b] — 35 → 40.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Attack 1 - Range [ua1r] — 400 → 175.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Attack 1 - Weapon Type [ua1w] — no map override → normal.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Attack 1 - Projectile Speed [ua1z] — 800 → 0.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Attack 2 - Range [ua2r] — 400 → 165.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Attack 2 - Weapon Type [ua2w] — missile → normal.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Attack 2 - Projectile Speed [ua2z] — 750 → no map override.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Normal [uabi] — ACev,A00L,A0GF,A0A2,A0US → ACev,A0GF,A0A2,A0US.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Acquisition Range [uacq] — 500 → 200.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Collision Size [ucol] — 28 → 31.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Attack 1 - Weapon Sound [ucs1] — no map override → MetalHeavySlice.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Attack 2 - Weapon Sound [ucs2] — no map override → MetalHeavySlice.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Attack 1 - Animation Damage Point [udp1] — 0.3 → 0.2.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Death Time (seconds) [udtm] — 2 → 1.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Hit Points Maximum (Base) [uhpm] — 700 → 800.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Attack 2 - Projectile Homing Enabled [umh2] — 1 → no map override.
+• SKELETON WARRIOR 4 DR SUMMON 3 [u00G], Turn Rate [umvr] — 0.7 → 0.60000002.
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Attack 1 - Damage Base [ua1b] — 40 → 16.
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Attack 1 - Range [ua1r] — 350 → 125.
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Attack 1 - Attack Type [ua1t] — no map override → normal.
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Attack 1 - Weapon Type [ua1w] — no map override → normal.
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Attack 1 - Projectile Speed [ua1z] — 750 → 0.
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Normal [uabi] — A00L,A0GF → A0GF.
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Acquisition Range [uacq] — 450 → 150.
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Attack 1 - Animation Backswing Point [ubs1] — 0.3 → 0.2.
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Animation - Cast Backswing [ucbs] — no map override → 0.2.
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Attack 1 - Weapon Sound [ucs1] — no map override → MetalHeavySlice.
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Attack 1 - Animation Damage Point [udp1] — 0.3 → 0.2.
+• SKELETON WARRIOR 2 DR SUMMON 1 [u00I], Death Time (seconds) [udtm] — 2 → 1.

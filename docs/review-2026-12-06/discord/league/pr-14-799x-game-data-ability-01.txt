@@ -1,0 +1,240 @@
+PR #14 · Heroes and spells
+799X | game data | ability
+
+• FROST NOVA LICH [A00P], Area of Effect [aare], rank 1 — no map override → 200.
+• MOON WALK [A019], Backstab Damage [Owk3], data column 3, rank 6 — 500 → 450.
+• MOON WALK [A019], Duration - Normal [adur], ranks 1,2,3,4,5,6 — 16/20/22/25/27/30 → 15/16/17/18/19/20.
+• MOON WALK [A019], Duration - Hero [ahdu], ranks 1,2,3,4,5,6 — 16/20/23/25/27/30 → 15/16/17/18/19/20.
+• CLEAVING ATTACK POS 3 E C MYRMIDON [A05W], Area of Effect [aare], ranks 2,3,4,5,6 — 250/250/250/250/250 → 260/270/280/290/300.
+• CLEAVING ATTACK POS 3 E C MYRMIDON [A05W], Distributed Damage Factor [nca1], data column 1, ranks 4,6 — 0.6/0.8 → 0.55000001/0.75.
+• CHARGE POS 2 W X TRIGGER [A08G], Cast Range [aran], ranks 1,2,3,4,5,6 — 1100/1100/1100/1200/1200/1200 → 1000/1000/1000/1100/1100/1100.
+• CLEAVING ATTACK POS 2 W X [A08O], Area of Effect [aare], ranks 2,3,4,5,6 — 250/250/250/250/250 → 260/270/280/290/300.
+• CLEAVING ATTACK POS 2 W X [A08O], Distributed Damage Factor [nca1], data column 1, ranks 1,4,5,6 — no map override/0.6/0.70000005/0.8 → 0.30000001/0.55000001/0.69999999/0.75.
+• CHARGE WHEELCHAIR ULTIE [A0AP], Cast Range [aran], ranks 1,2,3,4,5,6 — 1100/1100/1100/1200/1200/1200 → 1000/1000/1000/1100/1100/1100.
+• HELLFIRE POS 4 R V TRIGGER [A0CC], Cooldown [acdn], ranks 1,2,3 — 200/190/180 → 220/210/200.
+• FLAME STRIKE HELLFIRE [A0CD], Area of Effect [aare], ranks 1,2,3 — 225/250/275 → 202.5/225/247.5.
+• TIGER STRIKE [A0CT], Damage Multiplier [Ocr2], data column 2, ranks 1,2,3,4,5,6 — no map override/no map override/no map override/5.5/6/6.5 → 2/2.5/3/4/5/6.
+• TIGER STRIKE [A0CT], Chance to Evade [Ocr4], data column 4, ranks 3,4,5,6 — 0.3/0.4/0.5/0.6 → 0.25/0.30000001/0.40000001/0.5.
+• TIGER SWIPE [A0DG], Mana Cost [amcs], ranks 1,2,3,4,5,6 — no map override/no map override/no map override/no map override/100/100 → 100/110/125/135/150/150.
+• A0DT [A0DT], Cast Range [aran], rank 1 — 800 → 900.
+• A0DU [A0DU], Cast Range [aran], rank 1 — 800 → 900.
+• PRISON CELL POS 4 R V TRIGGER [A0GL], Mana Cost [amcs], ranks 1,2,3 — 200/200/200 → 150/150/150.
+• JUSTICE HOOK POS 1 Q Z TRIGGER [A0GU], Mana Cost [amcs], ranks 1,2,3,4,5,6 — 100/100/100/100/100/100 → 75/75/75/75/75/75.
+• INVISIBILITY POS 3 E C [A0H8], Mana Cost [amcs], ranks 1,2,3,4,5,6 — 75/75/75/75/75/75 → 55/55/55/55/55/55.
+• SPIRIT LINK POS 1 Q Z [A0KE], Duration - Normal [adur], ranks 1,2,3,4,5,6 — 30/30/30/30/30/30 → 120/120/120/120/120/120.
+• SPIRIT LINK POS 1 Q Z [A0KE], Duration - Hero [ahdu], ranks 1,2,3,4,5,6 — 30/30/30/30/30/30 → 120/120/120/120/120/120.
+• SPIRIT LINK POS 1 Q Z [A0KE], Mana Cost [amcs], ranks 1,2,3,4,5,6 — no map override/75/75/75/75/75 → 10/10/10/10/10/10.
+• SPIRIT LINK POS 1 Q Z [A0KE], Distributed Damage Factor [spl1], data column 1, ranks 1,2,3,4,5,6 — no map override/0.55/0.6/0.6/0.6/0.6 → 0.30000001/0.30000001/0.30000001/0.30000001/0.30000001/0.30000001.
+• SPIRIT LINK POS 1 Q Z [A0KE], Maximum Number of Targets [spl2], data column 2, ranks 1,2,3,4,5,6 — 8/10/12/14/16/20 → 4/5/6/7/8/8.
+• WEB QUEEN USED [A0LB], Cast Range [aran], ranks 1,2,3,4,5,6 — 700/800/800/825/850/900 → 650/750/750/775/800/850.
+• STAFF OF THE JUNGLE POS 1 Q Z TRIGGER [A0LO], Cast Range [aran], ranks 1,2,3,4,5,6 — 1100/1100/1100/1100/1100/1100 → 1050/1050/1050/1050/1050/1050.
+• SPIDERLING SWARM POS 4 R V TRIGGER [A0NF], Area of Effect [aare], ranks 1,2,3 — 250/300/350 → 200/225/250.
+• SPIDERLING SWARM POS 4 R V TRIGGER [A0NF], Cooldown [acdn], ranks 1,2,3 — 200/190/180 → 220/210/200.
+• FORKED BOLT POS 3 MAD WIZ [A0SA], Mana Cost [amcs], ranks 1,2,3,4,5,6 — 100/100/100/100/100/100 → 50/50/50/50/50/50.
+• TRAMPLE AVALANCHE [A0ST], Cast Range [aran], ranks 1,2,3,4,5,6 — 1100/1100/1100/1200/1200/1200 → 1000/1000/1000/1100/1100/1100.
+• AChz [AChz], Chance To Miss (%) [Nsi2], data column 2, ranks 1,2,3,4,5,6 — no map override → 0.1/0.2/0.30000001/0.40000001/0.5/0.60000002.
+• AChz [AChz], Movement Speed Modifier [Nsi3], data column 3, ranks 1,2,3,4,5,6 — no map override → 0.1/0.2/0.30000001/0.40000001/0.5/0.60000002.
+• AChz [AChz], Area of Effect [aare], ranks 1,2,3,4,5,6 — no map override → 250/350/400/450/500/550.
+• AChz [AChz], Buffs [abuf], ranks 5,6 — no map override → BNdh/BNdh.
+• AChz [AChz], Cooldown [acdn], ranks 1,2,5,6 — no map override → 10/11/12/12.
+• AChz [AChz], Duration - Normal [adur], ranks 1,2,3,4,5,6 — no map override → 7/8/9/9/9/9.
+• AChz [AChz], Duration - Hero [ahdu], ranks 2,3,4,5,6 — no map override → 5.5/6/6.5/7/7.5.
+• AChz [AChz], Levels [alev] — no map override → 6.
+• AChz [AChz], Level Skip Requirement [alsk] — no map override → 3.
+• AChz [AChz], Mana Cost [amcs], ranks 1,2,3,4,5,6 — no map override → 90/90/90/90/100/100.
+• AChz [AChz], Cast Range [aran], ranks 1,2,3,4,5,6 — no map override → 600/750/800/825/850/900.
+• AChz [AChz], Targets Allowed [atar], ranks 5,6 — no map override → air,ground,enemy,organic,neutral/air,ground,enemy,organic,neutral.
+• AChz [AChz], object parent — no map override → ANdh.
+• DECOY BOMB SOVIET SNIPER W [ADEC], Mana Cost [amcs], ranks 1,2,3,4,5,6 — 80/80/80/90/90/90 → 10/10/10/10/10/10.
+• IMMOLATION POS 2 W X [AEim], Area of Effect [aare], ranks 1,2,3 — 210/215/225 → 235/240/250.
+• FURY DIVE UNCLE NEW [AHCR], Area of Effect [aare], ranks 1,2,3 — 400/500/600 → 375/450/550.
+• FURY DIVE UNCLE NEW [AHCR], Cooldown [acdn], ranks 1,2,3 — 260/240/220 → 270/250/230.
+• CLEAVING ATTACK POS 3 E C [ANca], Area of Effect [aare], ranks 2,3,4,5,6 — 250/250/250/250/250 → 260/270/280/290/300.
+• CLEAVING ATTACK POS 3 E C [ANca], Distributed Damage Factor [nca1], data column 1, ranks 1,4,5,6 — no map override/0.6/0.70000005/0.8 → 0.30000001/0.55000001/0.69999999/0.75.
+• DOOM [ANdo], Summoned Unit Duration (seconds) [Ndo3], data column 3, ranks 1,2,3 — 70/70/70 → 65/65/65.
+• DOOM [ANdo], Cooldown [acdn], ranks 1,2,3 — 180/170/160 → 220/220/220.
+• INCINERATE POS 3 E C FL [ANic], Death Damage Full Amount [Nic2], data column 2, rank 2 — 55 → 50.
+• INCINERATE POS 3 E C FL [ANic], Death Damage Full Area [Nic3], data column 3, rank 2 — 150 → 130.
+• CHAIN LIGHTNING [AOcl], Damage per Target [Ocl1], data column 1, ranks 4,5,6 — 265/330/575 → 275/350/580.
+• CHAIN LIGHTNING [AOcl], Number of Targets Hit [Ocl2], data column 2, rank 1 — 5 → 6.
+• FERAL SPIRIT [AOsf], Number of Summoned Units [Osf2], data column 2, ranks 1,5,6 — no map override/6/7 → 2/7/8.
+• Ad5f [Ad5f], Damage [Htb1], data column 1, ranks 1,2,3,4,5,6 — no map override → 125/175/225/285/350/600.
+• Ad5f [Ad5f], Cooldown [acdn], ranks 1,2,3,4,5,6 — no map override → 9/9.5/10/10.5/11/11.
+• Ad5f [Ad5f], Duration - Normal [adur], ranks 1,2,3,4,5,6 — no map override → 4/5/6/7/8/15.
+• Ad5f [Ad5f], Duration - Hero [ahdu], ranks 2,3,4,5,6 — no map override → 2.25/2.5/2.75/3/3.5.
+• Ad5f [Ad5f], Levels [alev] — no map override → 6.
+• Ad5f [Ad5f], Level Skip Requirement [alsk] — no map override → 3.
+• Ad5f [Ad5f], Mana Cost [amcs], ranks 5,6 — no map override → 75/85.
+• Ad5f [Ad5f], Missile Speed [amsp] — no map override → 1100.
+• Ad5f [Ad5f], Cast Range [aran], ranks 1,2,3,5,6 — no map override → 750/775/775/825/850.
+• Ad5f [Ad5f], Targets Allowed [atar], ranks 5,6 — no map override → air,ground,organic,enemy,neutral/air,ground,organic,enemy,neutral.
+• Ad5f [Ad5f], object parent — no map override → ANfb.
+• Af5b [Af5b], Summoned Unit Type [Hwe1], ranks 1,2,3,4,5,6 — no map override → n5b1/n5b1/n5b3/n5b4/n5b4/n00E.
+• Af5b [Af5b], Summoned Unit Count [Hwe2], data column 1, ranks 2,3,4,5,6 — no map override → 2/2/2/3/2.
+• Af5b [Af5b], Area of Effect [aare], ranks 5,6 — no map override → 200/200.
+• Af5b [Af5b], Buffs [abuf], ranks 5,6 — no map override → BNsg/BNsg.
+• Af5b [Af5b], Cooldown [acdn], ranks 1,2,3,4,5,6 — no map override → 30/45/45/45/45/45.
+• Af5b [Af5b], Duration - Normal [adur], ranks 5,6 — no map override → 70/70.
+• Af5b [Af5b], Duration - Hero [ahdu], ranks 5,6 — no map override → 70/70.
+• Af5b [Af5b], Levels [alev] — no map override → 6.
+• Af5b [Af5b], Level Skip Requirement [alsk] — no map override → 3.
+• Af5b [Af5b], Mana Cost [amcs], ranks 5,6 — no map override → 150/200.
+• Af5b [Af5b], Targets Allowed [atar], ranks 5,6 — no map override → _/_.
+• Af5b [Af5b], object parent — no map override → ANsg.
+• Agh4 [Agh4], Damage Increase (%) [Roa1], data column 1, ranks 1,2,3,4,5,6 — no map override → 0.15000001/0.2/0.30000001/0.40000001/0.44999999/0.5.
+• Agh4 [Agh4], Defense Increase [Roa2], data column 2, ranks 1,2,3,4,5,6 — no map override → 2/3/4/6/8/10.
+• Agh4 [Agh4], Area of Effect [aare], ranks 1,2,3,4,5,6 — no map override → 600/700/900/900/950/1000.
+• Agh4 [Agh4], Buffs [abuf], ranks 5,6 — no map override → BNht/BNht.
+• Agh4 [Agh4], Cooldown [acdn], ranks 1,2,3,4,5,6 — no map override → 10/10/11/11/11/11.
+• Agh4 [Agh4], Duration - Normal [adur], ranks 1,2,3,4,5,6 — no map override → 7/7/7/7/7/7.
+• Agh4 [Agh4], Duration - Hero [ahdu], ranks 1,2,3,4,5,6 — no map override → 7/7/7/7/7/7.
+• Agh4 [Agh4], Levels [alev] — no map override → 6.
+• Agh4 [Agh4], Level Skip Requirement [alsk] — no map override → 3.
+• Agh4 [Agh4], Mana Cost [amcs], ranks 1,2,3,4,5,6 — no map override → 50/60/70/80/90/100.
+• Agh4 [Agh4], Targets Allowed [atar], ranks 5,6 — no map override → air,ground,enemy,neutral/air,ground,enemy,neutral.
+• Agh4 [Agh4], object parent — no map override → ANht.
+• Ah71 [Ah71], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.0099999998.
+• Ah71 [Ah71], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Ah71 [Ah71], Area of Effect [aare], rank 1 — no map override → 500.
+• Ah71 [Ah71], Buffs [abuf], rank 1 — no map override → Boar.
+• Ah71 [Ah71], Levels [alev] — no map override → 1.
+• Ah71 [Ah71], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Ah71 [Ah71], object parent — no map override → Aoar.
+• Ah72 [Ah72], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.015.
+• Ah72 [Ah72], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Ah72 [Ah72], Area of Effect [aare], rank 1 — no map override → 500.
+• Ah72 [Ah72], Buffs [abuf], rank 1 — no map override → Boar.
+• Ah72 [Ah72], Levels [alev] — no map override → 1.
+• Ah72 [Ah72], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Ah72 [Ah72], object parent — no map override → Aoar.
+• Ah73 [Ah73], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.029999999.
+• Ah73 [Ah73], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Ah73 [Ah73], Area of Effect [aare], rank 1 — no map override → 500.
+• Ah73 [Ah73], Buffs [abuf], rank 1 — no map override → Boar.
+• Ah73 [Ah73], Levels [alev] — no map override → 1.
+• Ah73 [Ah73], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Ah73 [Ah73], object parent — no map override → Aoar.
+• Ah74 [Ah74], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.037999999.
+• Ah74 [Ah74], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Ah74 [Ah74], Area of Effect [aare], rank 1 — no map override → 500.
+• Ah74 [Ah74], Buffs [abuf], rank 1 — no map override → Boar.
+• Ah74 [Ah74], Levels [alev] — no map override → 1.
+• Ah74 [Ah74], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Ah74 [Ah74], object parent — no map override → Aoar.
+• Ah75 [Ah75], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.045000002.
+• Ah75 [Ah75], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Ah75 [Ah75], Area of Effect [aare], rank 1 — no map override → 500.
+• Ah75 [Ah75], Buffs [abuf], rank 1 — no map override → Boar.
+• Ah75 [Ah75], Levels [alev] — no map override → 1.
+• Ah75 [Ah75], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Ah75 [Ah75], object parent — no map override → Aoar.
+• Ah76 [Ah76], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.050000001.
+• Ah76 [Ah76], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Ah76 [Ah76], Area of Effect [aare], rank 1 — no map override → 500.
+• Ah76 [Ah76], Buffs [abuf], rank 1 — no map override → Boar.
+• Ah76 [Ah76], Levels [alev] — no map override → 1.
+• Ah76 [Ah76], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Ah76 [Ah76], object parent — no map override → Aoar.
+• Ak5t [Ak5t], Summoned Unit [Osf1], ranks 1,2,3,4,5,6 — no map override → n5t1/n5t2/n5t3/e00C/e006/e00S.
+• Ak5t [Ak5t], Number of Summoned Units [Osf2], data column 2, ranks 1,2,3,4,5,6 — no map override → 3/4/5/6/7/9.
+• Ak5t [Ak5t], Area of Effect [aare], ranks 5,6 — no map override → 200/200.
+• Ak5t [Ak5t], Buffs [abuf], ranks 1,2,3,4,5,6 — no map override → BEfn/BEfn/BEfn/BEfn/BEfn/BEfn.
+• Ak5t [Ak5t], Cooldown [acdn], ranks 1,2,3,4,5,6 — no map override → 20/20/20/20/20/25.
+• Ak5t [Ak5t], Duration - Normal [adur], ranks 5,6 — no map override → 60/60.
+• Ak5t [Ak5t], Duration - Hero [ahdu], ranks 5,6 — no map override → 60/60.
+• Ak5t [Ak5t], Levels [alev] — no map override → 6.
+• Ak5t [Ak5t], Level Skip Requirement [alsk] — no map override → 3.
+• Ak5t [Ak5t], Mana Cost [amcs], ranks 1,2,3,4,5,6 — no map override → 50/75/80/90/100/150.
+• Ak5t [Ak5t], Race [arac] — no map override → other.
+• Ak5t [Ak5t], Cast Range [aran], ranks 5,6 — no map override → 800/800.
+• Ak5t [Ak5t], Targets Allowed [atar], ranks 5,6 — no map override → _/_.
+• Ak5t [Ak5t], object parent — no map override → ACs7.
+• Veil of Silence (pulse) [AkSi], Attacks Prevented [Nsi1], data column 1, ranks 1,2,3 — no map override → 8/8/8.
+• Veil of Silence (pulse) [AkSi], Chance To Miss (%) [Nsi2], data column 2, ranks 1,2,3 — no map override → 0/0/0.
+• Veil of Silence (pulse) [AkSi], Movement Speed Modifier [Nsi3], data column 3, ranks 1,2,3 — no map override → 0.25/0.25/0.25.
+• Veil of Silence (pulse) [AkSi], Attack Speed Modifier [Nsi4], data column 4, ranks 1,2,3 — no map override → 0/0/0.
+• Veil of Silence (pulse) [AkSi], Area of Effect [aare], ranks 1,2,3 — no map override → 500/600/700.
+• Veil of Silence (pulse) [AkSi], Buffs [abuf], ranks 1,2,3 — no map override → BkSv/BkSv/BkSv.
+• Veil of Silence (pulse) [AkSi], Caster [acat] — no map override → (empty).
+• Veil of Silence (pulse) [AkSi], Cooldown [acdn], ranks 1,2,3 — no map override → 0/0/0.
+• Veil of Silence (pulse) [AkSi], Duration - Normal [adur], ranks 1,2,3 — no map override → 1.1/1.1/1.1.
+• Veil of Silence (pulse) [AkSi], Effect [aeat] — no map override → (empty).
+• Veil of Silence (pulse) [AkSi], Duration - Hero [ahdu], ranks 1,2,3 — no map override → 1.1/1.1/1.1.
+• Veil of Silence (pulse) [AkSi], Hero Ability [aher] — no map override → 0.
+• Veil of Silence (pulse) [AkSi], Levels [alev] — no map override → 3.
+• Veil of Silence (pulse) [AkSi], Mana Cost [amcs], ranks 1,2,3 — no map override → 0/0/0.
+• Veil of Silence (pulse) [AkSi], Name [anam] — no map override → Veil of Silence (pulse).
+• Veil of Silence (pulse) [AkSi], Cast Range [aran], ranks 1,2,3 — no map override → 10000/10000/10000.
+• Veil of Silence (pulse) [AkSi], Requirements [areq] — no map override → (empty).
+• Veil of Silence (pulse) [AkSi], Targets Allowed [atar], ranks 1,2,3 — no map override → air,ground,enemies,vuln/air,ground,enemies,vuln/air,ground,enemies,vuln.
+• Veil of Silence (pulse) [AkSi], Target [atat] — no map override → (empty).
+• Veil of Silence (pulse) [AkSi], object parent — no map override → ANsi.
+• AkSv [AkSv], Buffs [abuf], ranks 1,2,3 — no map override → (empty)/(empty)/(empty).
+• AkSv [AkSv], Caster [acat] — no map override → (empty).
+• AkSv [AkSv], Cooldown [acdn], ranks 1,2,3 — no map override → 220/210/200.
+• AkSv [AkSv], Check Dependencies [achd] — no map override → 0.
+• AkSv [AkSv], Duration - Normal [adur], ranks 1,2,3 — no map override → 0.0099999998/0.0099999998/0.0099999998.
+• AkSv [AkSv], Effect [aeat] — no map override → (empty).
+• AkSv [AkSv], Duration - Hero [ahdu], ranks 1,2,3 — no map override → 0.0099999998/0.0099999998/0.0099999998.
+• AkSv [AkSv], Hero Ability [aher] — no map override → 1.
+• AkSv [AkSv], Levels [alev] — no map override → 3.
+• AkSv [AkSv], Level Skip Requirement [alsk] — no map override → 5.
+• AkSv [AkSv], Mana Cost [amcs], ranks 1,2,3 — no map override → 150/150/150.
+• AkSv [AkSv], Required Level [arlv] — no map override → 6.
+• AkSv [AkSv], Target [atat] — no map override → (empty).
+• AkSv [AkSv], Movement Speed Increase [bsk1], data column 1, ranks 1,2,3 — no map override → 0/0/0.
+• AkSv [AkSv], Attack Speed Increase [bsk2], data column 2, ranks 1,2,3 — no map override → 0/0/0.
+• AkSv [AkSv], Damage Taken Increase [bsk3], data column 3, ranks 1,2,3 — no map override → 0/0/0.
+• AkSv [AkSv], object parent — no map override → Absk.
+• Ar5b [Ar5b], Attack Speed Increase (%) [Blo1], data column 1, ranks 1,2,3,4,5,6 — no map override → 0.25/0.5/0.75/1/1.25/1.5.
+• Ar5b [Ar5b], Movement Speed Increase (%) [Blo2], data column 2, ranks 2,3,4,5,6 — no map override → 0.40000001/0.55000001/0.70000005/0.85000002/1.
+• Ar5b [Ar5b], Scaling Factor [Blo3], data column 3, ranks 1,2,3,4,5,6 — no map override → 0.2/0.25/0.30000001/0.30000001/0.34999999/0.40000001.
+• Ar5b [Ar5b], Buffs [abuf], ranks 2,3,4,5,6 — no map override → Bblo/Bblo/Bblo/Bblo/Bblo.
+• Ar5b [Ar5b], Cooldown [acdn], ranks 1,2,3,4,5,6 — no map override → 2.5/2.5/2.5/3/4/4.
+• Ar5b [Ar5b], Check Dependencies [achd] — no map override → 0.
+• Ar5b [Ar5b], Duration - Normal [adur], ranks 1,2,3,4,5,6 — no map override → 30/35/40/45/50/60.
+• Ar5b [Ar5b], Duration - Hero [ahdu], ranks 1,2,3,4,5,6 — no map override → 30/35/40/45/50/60.
+• Ar5b [Ar5b], Hero Ability [aher] — no map override → 1.
+• Ar5b [Ar5b], Levels [alev] — no map override → 6.
+• Ar5b [Ar5b], Level Skip Requirement [alsk] — no map override → 3.
+• Ar5b [Ar5b], Mana Cost [amcs], ranks 1,2,3,4,5,6 — no map override → 5/5/5/5/5/5.
+• Ar5b [Ar5b], Order String - Turn Off [aoru] — no map override → bloodlust.
+• Ar5b [Ar5b], Race [arac] — no map override → other.
+• Ar5b [Ar5b], Cast Range [aran], ranks 2,3,4,5,6 — no map override → 625/650/675/700/725.
+• Ar5b [Ar5b], Requirements [areq] — no map override → (empty).
+• Ar5b [Ar5b], Required Level [arlv] — no map override → 1.
+• Ar5b [Ar5b], Targets Allowed [atar], ranks 1,2,3,4,5,6 — no map override → air,friend,ground,neutral,organic,self/air,friend,ground,neutral,organic,self/air,friend,ground,neutral,organic,self/air,friend,ground,neutral,organic,self/air,friend,ground,neutral,organic,self/air,friend,ground,neutral,organic,self.
+• Ar5b [Ar5b], object parent — no map override → Ablo.
+• Ar5u [Ar5u], Number of Waves [Hbz1], data column 1, ranks 1,2,3,4,5,6 — no map override → 3/3/3/8/9/11.
+• Ar5u [Ar5u], Damage [Hbz2], data column 2, ranks 1,2,3,4,5,6 — no map override → 145/180/250/100/130/180.
+• Ar5u [Ar5u], Number of Shards [Hbz3], data column 3, ranks 1,2,3,4,5,6 — no map override → 3/3/3/11/13/16.
+• Ar5u [Ar5u], Building Reduction [Hbz4], data column 4, ranks 1,2,3,4,5,6 — no map override → 0.1/0.1/0.1/0.1/0.1/0.1.
+• Ar5u [Ar5u], Maximum Damage per Wave [Hbz6], data column 6, ranks 1,2,3,4,5,6 — no map override → 99999/99999/99999/99999/99999/99999.
+• Ar5u [Ar5u], Area of Effect [aare], ranks 1,2,3,4,5,6 — no map override → 225/275/325/350/400/450.
+• Ar5u [Ar5u], Casting Time [acas], ranks 1,2,3 — no map override → 0.44999999/0.44999999/0.44999999.
+• Ar5u [Ar5u], Cooldown [acdn], ranks 1,2,3,4,5,6 — no map override → 220/200/180/9/10/11.
+• Ar5u [Ar5u], Duration - Normal [adur], ranks 1,2,3 — no map override → 3/3/3.
+• Ar5u [Ar5u], Effects [aeff], ranks 1,2,3 — no map override → X000/X000/X000.
+• Ar5u [Ar5u], Duration - Hero [ahdu], ranks 1,2,3 — no map override → 3/3/3.
+• Ar5u [Ar5u], Level Skip Requirement [alsk] — no map override → 5.
+• Ar5u [Ar5u], Mana Cost [amcs], ranks 1,2,3,4,5,6 — no map override → 15/15/15/150/150/150.
+• Ar5u [Ar5u], Race [arac] — no map override → other.
+• Ar5u [Ar5u], Cast Range [aran], ranks 2,3,4,5,6 — no map override → 850/900/875/900/950.
+• Ar5u [Ar5u], Required Level [arlv] — no map override → 6.
+• Ar5u [Ar5u], object parent — no map override → AHbz.
+• As5p [As5p], Summoned Unit Type [Hwe1], ranks 1,2,3,4,5,6 — no map override → n5p1/n5p2/n5p3/n5p4/n5p5/n5p6.
+• As5p [As5p], Summoned Unit Count [Hwe2], data column 1, ranks 2,3,4,5,6 — no map override → 2/3/3/3/4.
+• As5p [As5p], Area of Effect [aare], ranks 5,6 — no map override → 200/200.
+• As5p [As5p], Buffs [abuf], ranks 5,6 — no map override → BNsq/BNsq.
+• As5p [As5p], Cooldown [acdn], ranks 1,2,3,4,5,6 — no map override → 22/26/26/26/26/26.
+• As5p [As5p], Duration - Normal [adur], ranks 1,2,3,4,5,6 — no map override → 50/40/45/50/55/55.
+• As5p [As5p], Duration - Hero [ahdu], ranks 1,2,3,4,5,6 — no map override → 45/30/35/35/40/40.
+• As5p [As5p], Levels [alev] — no map override → 6.
+• As5p [As5p], Level Skip Requirement [alsk] — no map override → 3.
+• As5p [As5p], Mana Cost [amcs], ranks 5,6 — no map override → 100/125.
+• As5p [As5p], Targets Allowed [atar], ranks 5,6 — no map override → _/_.
+• As5p [As5p], object parent — no map override → ANsq.
+• Asp4 [Asp4], Cast Range [aran], rank 1 — no map override → 1000.
+• Asp4 [Asp4], Life Per Buff [dvm3], data column 3, rank 1 — no map override → 25.
+• Asp4 [Asp4], Summoned Unit Damage [dvm5], data column 5, rank 1 — no map override → 450.
+• Asp4 [Asp4], object parent — no map override → Advm.

@@ -1,0 +1,16 @@
+PR #14 · Heroes and spells
+Solo | game data | buff
+
+• B02C [B02C], object parent — no map override → BEim.
+• B02D [B02D], object parent — no map override → BEsh.
+• Guardian Dome [BZd1], Icon [fart] — no map override → ReplaceableTextures\CommandButtons\BTNDivineIntervention.blp.
+• Guardian Dome [BZd1], Name (Editor Only) [fnam] — no map override → Guardian Dome.
+• Guardian Dome [BZd1], Target [ftat] — no map override → (empty).
+• Guardian Dome [BZd1], Tooltip [ftip] — no map override → Guardian Dome.
+• Guardian Dome [BZd1], Tooltip - Extended [fube] — no map override → Movement speed reduced by 60% while inside an enemy Guardian dome..
+• Guardian Dome [BZd1], object parent — no map override → Basl.
+• Veil of Silence [BkSv], Name (Editor Only) [fnam] — no map override → Veil of Silence.
+• Veil of Silence [BkSv], Target [ftat] — no map override → (empty).
+• Veil of Silence [BkSv], Tooltip [ftip] — no map override → Silenced.
+• Veil of Silence [BkSv], Tooltip - Extended [fube] — no map override → Cannot cast spells and moves 25% slower..
+• Veil of Silence [BkSv], object parent — no map override → BNsi.

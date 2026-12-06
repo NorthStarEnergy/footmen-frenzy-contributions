@@ -1,0 +1,103 @@
+PR #14 · Heroes and spells
+Solo | appearance and tooltip data | unit
+
+• n5p3 [n5p3], Portrait Model File [upor] — no map override → (empty).
+• n5p3 [n5p3], Scaling Value [usca] — no map override → 1.25.
+• n5p3 [n5p3], Selection Scale [ussc] — no map override → 1.7000001.
+• n5p4 [n5p4], object parent — no map override → nqb3.
+• n5p4 [n5p4], Name - Editor Suffix [unsf] — no map override →  (PIG #4).
+• n5p4 [n5p4], Scaling Value [usca] — no map override → 1.25.
+• n5p4 [n5p4], Selection Scale [ussc] — no map override → 1.7000001.
+• n5p5 [n5p5], object parent — no map override → nqb4.
+• n5p5 [n5p5], Tinting Color 3 (Blue) [uclb] — no map override → 100.
+• n5p5 [n5p5], Name - Editor Suffix [unsf] — no map override →  (PIG #5).
+• n5p5 [n5p5], Scaling Value [usca] — no map override → 1.1.
+• n5p6 [n5p6], object parent — no map override → nqb4.
+• n5p6 [n5p6], Tinting Color 1 (Red) [uclr] — no map override → 0.
+• n5p6 [n5p6], Name - Editor Suffix [unsf] — no map override →  (PIG #6).
+• n5p6 [n5p6], Portrait Model File [upor] — no map override → (empty).
+• n5p6 [n5p6], Scaling Value [usca] — no map override → 1.25.
+• n5p6 [n5p6], Selection Scale [ussc] — no map override → 2.2.
+• n5t1 [n5t1], object parent — no map override → efon.
+• n5t1 [n5t1], Name - Editor Suffix [unsf] — no map override → (Lv1).
+• n5t1 [n5t1], Selection Scale [ussc] — no map override → 1.2999999.
+• n5t2 [n5t2], object parent — no map override → efon.
+• n5t2 [n5t2], Name - Editor Suffix [unsf] — no map override → (Lv2).
+• n5t2 [n5t2], Scaling Value [usca] — no map override → 1.1.
+• n5t2 [n5t2], Selection Scale [ussc] — no map override → 1.2999999.
+• n5t3 [n5t3], object parent — no map override → efon.
+• n5t3 [n5t3], Name - Editor Suffix [unsf] — no map override → (Lv3).
+• n5t3 [n5t3], Scaling Value [usca] — no map override → 1.2000001.
+• n5t3 [n5t3], Selection Scale [ussc] — no map override → 1.2999999.
+• Terror Wolf [o00C], Selection Scale [ussc] — no map override → 1.7999999.
+• Sorceress [o00K], Tooltip - Extended [utub] — Versatile spellcaster, Can cast Wind Walk, Polymorph, Abolish Magic and Illusion.   ↵  ↵ Attacks land and air units. → Versatile spellcaster, Can cast Windwalk, Polymorph, Abolish Magic and Illusion. Also has evasion and spell resistance.  ↵  ↵ Attacks land and air units..
+• Death Ward [o011], Scaling Value [usca] — 0.8 → 1.
+• oh71 [oh71], object parent — no map override → ohwd.
+• oh71 [oh71], Normal Skin [uabs] — no map override → Ah71.
+• oh72 [oh72], object parent — no map override → ohwd.
+• oh72 [oh72], Normal Skin [uabs] — no map override → Ah72.
+• oh73 [oh73], object parent — no map override → ohwd.
+• oh73 [oh73], Normal Skin [uabs] — no map override → Ah73.
+• oh74 [oh74], object parent — no map override → ohwd.
+• oh74 [oh74], Normal Skin [uabs] — no map override → Ah74.
+• oh75 [oh75], object parent — no map override → ohwd.
+• oh75 [oh75], Normal Skin [uabs] — no map override → Ah75.
+• oh76 [oh76], object parent — no map override → ohwd.
+• oh76 [oh76], Normal Skin [uabs] — no map override → Ah76.
+• Skeleton Warrior [u00G], Attack 1 - Projectile Art [ua1m] — Abilities\Weapons\Axe\AxeMissile.mdl → .mdl.
+• Skeleton Warrior [u00G], Attack 2 - Projectile Art [ua2m] — Abilities\Weapons\Axe\AxeMissile.mdl → no map override.
+• Skeleton Warrior [u00G], Tinting Color 3 (Blue) [uclb] — 150 → 125.
+• Skeleton Warrior [u00G], Tinting Color 2 (Green) [uclg] — 150 → 125.
+• Skeleton Warrior [u00G], Tinting Color 1 (Red) [uclr] — 150 → 125.
+• Skeleton Warrior [u00G], Name [unam] — Skeleton Warrior 4 → Skeleton Warrior.
+• Skeleton Warrior [u00G], Name - Editor Suffix [unsf] — (DR Summon 3) → (DR Summon 4).
+• Skeleton Warrior [u00G], Portrait Model File [upor] — no map override → units\undead\Skeleton\Skeleton_portrait.mdl.
+• Skeleton Warrior [u00G], Scaling Value [usca] — 1.05 → 1.1.
+• Skeleton Warrior [u00G], Selection Scale [ussc] — 1.5 → 1.1.
+• Skeleton Warrior [u00I], Attack 1 - Projectile Art [ua1m] — Abilities\Weapons\Axe\AxeMissile.mdl → .mdl.
+• Skeleton Warrior [u00I], Model File [umdl] — war3mapImported\SkeletonJuggernaut.mdl → units\undead\Skeleton\Skeleton.mdl.
+• Skeleton Warrior [u00I], Name [unam] — Skeleton Warrior 2 → Skeleton Warrior.
+• Skeleton Warrior [u00I], Portrait Model File [upor] — no map override → units\undead\Skeleton\Skeleton_portrait.mdl.
+• Skeleton Warrior [u00I], Scaling Value [usca] — no map override → 1.
+• Skeleton Warrior [u00I], Selection Scale [ussc] — 1.2 → 1.
+• Skeleton Warrior [u00K], Attack 1 - Projectile Art [ua1m] — Abilities\Weapons\Axe\AxeMissile.mdl → .mdl.
+• Skeleton Warrior [u00K], Attack 2 - Projectile Art [ua2m] — Abilities\Weapons\Axe\AxeMissile.mdl → no map override.
+• Skeleton Warrior [u00K], Tinting Color 3 (Blue) [uclb] — no map override → 150.
+• Skeleton Warrior [u00K], Tinting Color 2 (Green) [uclg] — no map override → 110.
+• Skeleton Warrior [u00K], Tinting Color 1 (Red) [uclr] — no map override → 125.
+• Skeleton Warrior [u00K], Model File [umdl] — war3mapImported\SkeletonJuggernaut.mdl → units\undead\Skeleton\Skeleton.mdl.
+• Skeleton Warrior [u00K], Name [unam] — Skeleton Warrior 3 → Skeleton Warrior.
+• Skeleton Warrior [u00K], Name - Editor Suffix [unsf] — (DR Summon 2) → (DR Summon 3).
+• Skeleton Warrior [u00K], Portrait Model File [upor] — no map override → units\undead\Skeleton\Skeleton_portrait.mdl.
+• Skeleton Warrior [u00K], Scaling Value [usca] — 0.95 → 1.2999999.
+• Skeleton Warrior [u00K], Selection Scale [ussc] — 1.35 → 1.2999999.
+• Skeleton Warrior [u00L], Attack 1 - Projectile Art [ua1m] — Abilities\Weapons\Axe\AxeMissile.mdl → .mdl.
+• Skeleton Warrior [u00L], Attack 2 - Projectile Art [ua2m] — Abilities\Weapons\Axe\AxeMissile.mdl → no map override.
+• Skeleton Warrior [u00L], Tinting Color 2 (Green) [uclg] — 100 → 200.
+• Skeleton Warrior [u00L], Tinting Color 1 (Red) [uclr] — 100 → 75.
+• Skeleton Warrior [u00L], Name [unam] — Skeleton Warrior 6 → Skeleton Warrior.
+• Skeleton Warrior [u00L], Name - Editor Suffix [unsf] — (DR Summon 5) → (DR Summon 6).
+• Skeleton Warrior [u00L], Scaling Value [usca] — 1.25 → 1.4.
+• Skeleton Warrior [u00L], Selection Scale [ussc] — 1.45 → 1.4.
+• Skeleton Warrior [u012], object parent — no map override → ucry.
+• Skeleton Warrior [u012], Attack 1 - Projectile Art [ua1m] — no map override → .mdl.
+• Skeleton Warrior [u012], Tinting Color 3 (Blue) [uclb] — no map override → 125.
+• Skeleton Warrior [u012], Tinting Color 2 (Green) [uclg] — no map override → 125.
+• Skeleton Warrior [u012], Tinting Color 1 (Red) [uclr] — no map override → 125.
+• Skeleton Warrior [u012], Icon - Game Interface [uico] — no map override → ReplaceableTextures\CommandButtons\BTNSkeletonWarrior.blp.
+• Skeleton Warrior [u012], Projectile Launch - X [ulpx] — no map override → 20.
+• Skeleton Warrior [u012], Projectile Launch - Y [ulpy] — no map override → 30.
+• Skeleton Warrior [u012], Projectile Launch - Z [ulpz] — no map override → 80.
+• Skeleton Warrior [u012], Attack 1 - Projectile Arc [uma1] — no map override → 0.1.
+• Skeleton Warrior [u012], Model File [umdl] — no map override → units\undead\Skeleton\Skeleton.mdl.
+• Skeleton Warrior [u012], Name [unam] — no map override → Skeleton Warrior.
+• Skeleton Warrior [u012], Name - Editor Suffix [unsf] — no map override → (DR Summon 2).
+• Skeleton Warrior [u012], Portrait Model File [upor] — no map override → units\undead\Skeleton\Skeleton_portrait.mdl.
+• Skeleton Warrior [u012], Scaling Value [usca] — no map override → 1.2000001.
+• Skeleton Warrior [u012], Shadow Image - Height [ushh] — no map override → 150.
+• Skeleton Warrior [u012], Shadow Image - Width [ushw] — no map override → 150.
+• Skeleton Warrior [u012], Shadow Image - Center X [ushx] — no map override → 50.
+• Skeleton Warrior [u012], Shadow Image - Center Y [ushy] — no map override → 50.
+• Skeleton Warrior [u012], Unit Sound Set [usnd] — no map override → SkeletonArcher.
+• Skeleton Warrior [u012], Selection Scale [ussc] — no map override → 1.2000001.
+• Skeleton Warrior [u012], Tooltip - Extended [utub] — no map override → Ranged combat support creature. Has the Web and Cannibalize abilities. ↵  ↵ Attacks land units..

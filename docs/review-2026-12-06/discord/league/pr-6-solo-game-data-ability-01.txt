@@ -1,0 +1,52 @@
+PR #6 · Witch Doctor
+Solo | game data | ability
+
+• A0E5 [A0E5], Summoned Unit Type [Hwe1], ranks 1,3,4,5,6 — no map override/osp2/no map override/osp4/osp4 → osp1/ows2/ows3/ows4/ows4.
+• SENTRY WARD [A0LF], Ward Unit Type [hwdu], ranks 1,2,3,4,5,6 — no map override/oeye/oeye/oeye/oeye/oeye → oSw1/oSw2/oSw3/oSw4/oSw5/oSw6.
+• HEALING WARD POS 3 E C DOC [A0M2], Cooldown [acdn], ranks 1,2,3,4,5,6 — 12/12/10/10/10/10 → 11/10/9/8/7/7.
+• HEALING WARD POS 3 E C DOC [A0M2], Duration - Normal [adur], ranks 2,3,4,5,6 — 15/15/15/15/15 → 17/20/25/30/35.
+• HEALING WARD POS 3 E C DOC [A0M2], Duration - Hero [ahdu], ranks 2,3,4,5,6 — 15/15/15/15/15 → 17/20/25/30/35.
+• HEALING WARD POS 3 E C DOC [A0M2], Targets Allowed [atar], ranks 5,6 — _/_ → no map override.
+• HEALING WARD POS 3 E C DOC [A0M2], Ward Unit Type [hwdu], ranks 1,2,3,4,5,6 — no map override/ohwd/ohwd/ohwd/ohwd/ohwd → owh1/owh2/owh3/owh4/owh5/owh6.
+• Awh1 [Awh1], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.01.
+• Awh1 [Awh1], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Awh1 [Awh1], Area of Effect [aare], rank 1 — no map override → 500.
+• Awh1 [Awh1], Buffs [abuf], rank 1 — no map override → Boar.
+• Awh1 [Awh1], Levels [alev] — no map override → 1.
+• Awh1 [Awh1], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Awh1 [Awh1], object parent — no map override → Aoar.
+• Awh2 [Awh2], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.015.
+• Awh2 [Awh2], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Awh2 [Awh2], Area of Effect [aare], rank 1 — no map override → 500.
+• Awh2 [Awh2], Buffs [abuf], rank 1 — no map override → Boar.
+• Awh2 [Awh2], Levels [alev] — no map override → 1.
+• Awh2 [Awh2], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Awh2 [Awh2], object parent — no map override → Aoar.
+• Awh3 [Awh3], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.03.
+• Awh3 [Awh3], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Awh3 [Awh3], Area of Effect [aare], rank 1 — no map override → 500.
+• Awh3 [Awh3], Buffs [abuf], rank 1 — no map override → Boar.
+• Awh3 [Awh3], Levels [alev] — no map override → 1.
+• Awh3 [Awh3], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Awh3 [Awh3], object parent — no map override → Aoar.
+• Awh4 [Awh4], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.038.
+• Awh4 [Awh4], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Awh4 [Awh4], Area of Effect [aare], rank 1 — no map override → 500.
+• Awh4 [Awh4], Buffs [abuf], rank 1 — no map override → Boar.
+• Awh4 [Awh4], Levels [alev] — no map override → 1.
+• Awh4 [Awh4], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Awh4 [Awh4], object parent — no map override → Aoar.
+• Awh5 [Awh5], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.045.
+• Awh5 [Awh5], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Awh5 [Awh5], Area of Effect [aare], rank 1 — no map override → 500.
+• Awh5 [Awh5], Buffs [abuf], rank 1 — no map override → Boar.
+• Awh5 [Awh5], Levels [alev] — no map override → 1.
+• Awh5 [Awh5], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Awh5 [Awh5], object parent — no map override → Aoar.
+• Awh6 [Awh6], Amount of Hit Points Regenerated [Oar1], data column 1, rank 1 — no map override → 0.05.
+• Awh6 [Awh6], Percentage [Oar2], data column 2, rank 1 — no map override → 1.
+• Awh6 [Awh6], Area of Effect [aare], rank 1 — no map override → 500.
+• Awh6 [Awh6], Buffs [abuf], rank 1 — no map override → Boar.
+• Awh6 [Awh6], Levels [alev] — no map override → 1.
+• Awh6 [Awh6], Targets Allowed [atar], rank 1 — no map override → ground,air,organic,vuln,invu,friend,neutral.
+• Awh6 [Awh6], object parent — no map override → Aoar.

@@ -1,0 +1,136 @@
+PR #6 · Witch Doctor
+799X | game data | unit
+
+• WITCH DOCTOR [H04Y], uhab — A0LI,A0M2,A0KW,ANtm → A0M2,AWsZ,AWsX,ANtm.
+• oSw1 [oSw1], object parent — no map override → oeye.
+• oSw1 [oSw1], Normal [uabi] — no map override → Adt1,ATCL.
+• oSw1 [oSw1], Gold Bounty Awarded - Base [ubba] — no map override → 10.
+• oSw1 [oSw1], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• oSw1 [oSw1], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• oSw1 [oSw1], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• oSw1 [oSw1], Sight Radius (Day) [usid] — no map override → 600.
+• oSw1 [oSw1], Sight Radius (Night) [usin] — no map override → 600.
+• oSw2 [oSw2], object parent — no map override → oeye.
+• oSw2 [oSw2], Normal [uabi] — no map override → Adt1,ATCL.
+• oSw2 [oSw2], Gold Bounty Awarded - Base [ubba] — no map override → 10.
+• oSw2 [oSw2], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• oSw2 [oSw2], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• oSw2 [oSw2], Hit Points Maximum (Base) [uhpm] — no map override → 100.
+• oSw2 [oSw2], Sight Radius (Day) [usid] — no map override → 600.
+• oSw2 [oSw2], Sight Radius (Night) [usin] — no map override → 600.
+• oSw3 [oSw3], object parent — no map override → oeye.
+• oSw3 [oSw3], Normal [uabi] — no map override → Adt1,ATCL.
+• oSw3 [oSw3], Gold Bounty Awarded - Base [ubba] — no map override → 10.
+• oSw3 [oSw3], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• oSw3 [oSw3], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• oSw3 [oSw3], Hit Points Maximum (Base) [uhpm] — no map override → 125.
+• oSw3 [oSw3], Sight Radius (Day) [usid] — no map override → 600.
+• oSw3 [oSw3], Sight Radius (Night) [usin] — no map override → 600.
+• oSw4 [oSw4], object parent — no map override → oeye.
+• oSw4 [oSw4], Normal [uabi] — no map override → Adt1,ATCL.
+• oSw4 [oSw4], Gold Bounty Awarded - Base [ubba] — no map override → 10.
+• oSw4 [oSw4], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• oSw4 [oSw4], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• oSw4 [oSw4], Hit Points Maximum (Base) [uhpm] — no map override → 175.
+• oSw4 [oSw4], Sight Radius (Day) [usid] — no map override → 600.
+• oSw4 [oSw4], Sight Radius (Night) [usin] — no map override → 600.
+• oSw5 [oSw5], object parent — no map override → oeye.
+• oSw5 [oSw5], Normal [uabi] — no map override → Adt1,ATCL.
+• oSw5 [oSw5], Gold Bounty Awarded - Base [ubba] — no map override → 10.
+• oSw5 [oSw5], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• oSw5 [oSw5], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• oSw5 [oSw5], Hit Points Maximum (Base) [uhpm] — no map override → 200.
+• oSw5 [oSw5], Sight Radius (Day) [usid] — no map override → 600.
+• oSw5 [oSw5], Sight Radius (Night) [usin] — no map override → 600.
+• oSw6 [oSw6], object parent — no map override → oeye.
+• oSw6 [oSw6], Normal [uabi] — no map override → Adt1,ATCL.
+• oSw6 [oSw6], Gold Bounty Awarded - Base [ubba] — no map override → 10.
+• oSw6 [oSw6], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• oSw6 [oSw6], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• oSw6 [oSw6], Hit Points Maximum (Base) [uhpm] — no map override → 250.
+• oSw6 [oSw6], Sight Radius (Day) [usid] — no map override → 600.
+• oSw6 [oSw6], Sight Radius (Night) [usin] — no map override → 600.
+• owh1 [owh1], object parent — no map override → ohwd.
+• owh1 [owh1], Normal [uabi] — no map override → Awh1.
+• owh1 [owh1], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• owh1 [owh1], Upgrades Used [upgr] — no map override → (empty).
+• owh1 [owh1], Race [urac] — no map override → creeps.
+• owh2 [owh2], object parent — no map override → ohwd.
+• owh2 [owh2], Normal [uabi] — no map override → Awh2.
+• owh2 [owh2], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• owh2 [owh2], Upgrades Used [upgr] — no map override → (empty).
+• owh2 [owh2], Race [urac] — no map override → creeps.
+• owh3 [owh3], object parent — no map override → ohwd.
+• owh3 [owh3], Normal [uabi] — no map override → Awh3.
+• owh3 [owh3], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• owh3 [owh3], Upgrades Used [upgr] — no map override → (empty).
+• owh3 [owh3], Race [urac] — no map override → creeps.
+• owh4 [owh4], object parent — no map override → ohwd.
+• owh4 [owh4], Normal [uabi] — no map override → Awh4.
+• owh4 [owh4], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• owh4 [owh4], Upgrades Used [upgr] — no map override → (empty).
+• owh4 [owh4], Race [urac] — no map override → creeps.
+• owh5 [owh5], object parent — no map override → ohwd.
+• owh5 [owh5], Normal [uabi] — no map override → Awh5.
+• owh5 [owh5], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• owh5 [owh5], Upgrades Used [upgr] — no map override → (empty).
+• owh5 [owh5], Race [urac] — no map override → creeps.
+• owh6 [owh6], object parent — no map override → ohwd.
+• owh6 [owh6], Normal [uabi] — no map override → Awh6.
+• owh6 [owh6], Hit Points Maximum (Base) [uhpm] — no map override → 50.
+• owh6 [owh6], Upgrades Used [upgr] — no map override → (empty).
+• owh6 [owh6], Race [urac] — no map override → creeps.
+• ows2 [ows2], object parent — no map override → osp2.
+• ows2 [ows2], Attack 1 - Damage Base [ua1b] — no map override → 50.
+• ows2 [ows2], Attack 1 - Cooldown Time [ua1c] — no map override → 1.3.
+• ows2 [ows2], Attack 1 - Damage Number of Dice [ua1d] — no map override → 1.
+• ows2 [ows2], Attack 1 - Targets Allowed [ua1g] — no map override → air,debris,ground,item,structure,ward.
+• ows2 [ows2], Attack 1 - Range [ua1r] — no map override → 725.
+• ows2 [ows2], Attack 1 - Damage Sides per Die [ua1s] — no map override → 6.
+• ows2 [ows2], Attack 1 - Projectile Speed [ua1z] — no map override → 1000.
+• ows2 [ows2], Normal [uabi] — no map override → A0IF,ACmi.
+• ows2 [ows2], Acquisition Range [uacq] — no map override → 725.
+• ows2 [ows2], Gold Bounty Awarded - Base [ubba] — no map override → 15.
+• ows2 [ows2], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 0.
+• ows2 [ows2], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.3.
+• ows2 [ows2], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 0.
+• ows2 [ows2], Defense Base [udef] — no map override → 1.
+• ows2 [ows2], Attack 1 - Animation Damage Point [udp1] — no map override → 0.3.
+• ows2 [ows2], Hit Points Maximum (Base) [uhpm] — no map override → 150.
+• ows2 [ows2], Level [ulev] — no map override → 1.
+• ows3 [ows3], object parent — no map override → osp3.
+• ows3 [ows3], Attack 1 - Damage Base [ua1b] — no map override → 60.
+• ows3 [ows3], Attack 1 - Cooldown Time [ua1c] — no map override → 1.3.
+• ows3 [ows3], Attack 1 - Damage Number of Dice [ua1d] — no map override → 1.
+• ows3 [ows3], Attack 1 - Targets Allowed [ua1g] — no map override → air,debris,ground,item,structure,ward.
+• ows3 [ows3], Attack 1 - Range [ua1r] — no map override → 750.
+• ows3 [ows3], Attack 1 - Damage Sides per Die [ua1s] — no map override → 5.
+• ows3 [ows3], Attack 1 - Projectile Speed [ua1z] — no map override → 1000.
+• ows3 [ows3], Normal [uabi] — no map override → A0IX,ACmi.
+• ows3 [ows3], Acquisition Range [uacq] — no map override → 750.
+• ows3 [ows3], Gold Bounty Awarded - Base [ubba] — no map override → 17.
+• ows3 [ows3], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 1.
+• ows3 [ows3], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.3.
+• ows3 [ows3], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• ows3 [ows3], Defense Base [udef] — no map override → 2.
+• ows3 [ows3], Attack 1 - Animation Damage Point [udp1] — no map override → 0.3.
+• ows3 [ows3], Hit Points Maximum (Base) [uhpm] — no map override → 175.
+• ows3 [ows3], Level [ulev] — no map override → 1.
+• ows4 [ows4], object parent — no map override → osp4.
+• ows4 [ows4], Attack 1 - Damage Base [ua1b] — no map override → 70.
+• ows4 [ows4], Attack 1 - Cooldown Time [ua1c] — no map override → 1.3.
+• ows4 [ows4], Attack 1 - Damage Number of Dice [ua1d] — no map override → 1.
+• ows4 [ows4], Attack 1 - Targets Allowed [ua1g] — no map override → air,debris,ground,item,structure,ward.
+• ows4 [ows4], Attack 1 - Range [ua1r] — no map override → 800.
+• ows4 [ows4], Attack 1 - Damage Sides per Die [ua1s] — no map override → 6.
+• ows4 [ows4], Attack 1 - Projectile Speed [ua1z] — no map override → 1000.
+• ows4 [ows4], Normal [uabi] — no map override → A0IY,ACmi.
+• ows4 [ows4], Acquisition Range [uacq] — no map override → 800.
+• ows4 [ows4], Gold Bounty Awarded - Base [ubba] — no map override → 25.
+• ows4 [ows4], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 2.
+• ows4 [ows4], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.7.
+• ows4 [ows4], Defense Base [udef] — no map override → 2.
+• ows4 [ows4], Attack 1 - Animation Damage Point [udp1] — no map override → 0.3.
+• ows4 [ows4], Formation Rank [ufor] — no map override → 9.
+• ows4 [ows4], Hit Points Maximum (Base) [uhpm] — no map override → 225.
+• ows4 [ows4], Level [ulev] — no map override → 1.

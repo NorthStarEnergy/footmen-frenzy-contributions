@@ -1,0 +1,258 @@
+PR #15 · Army, bounties and Public XP
+799X | game data | unit
+
+• DEMON HUNTER DEMON FORM LV2 [E000], Food Cost [ufoo] — no map override → 0.
+• DEMON HUNTER DEMON FORM LV3 [E001], Food Cost [ufoo] — no map override → 0.
+• KEEPER OF THE GROVE [E002], Food Cost [ufoo] — no map override → 0.
+• PRIESTESS OF THE MOON [E003], Food Cost [ufoo] — no map override → 0.
+• WARDEN [E005], Food Cost [ufoo] — no map override → 0.
+• EDGE [E007], Food Cost [ufoo] — no map override → 0.
+• POUBELLE [E008], Food Cost [ufoo] — no map override → 0.
+• DEMON HUNTER DEMON FORM LV1 [E009], Food Cost [ufoo] — no map override → 0.
+• JAOOD [E00A], Food Cost [ufoo] — no map override → 0.
+• FALCON [E00E], Food Cost [ufoo] — no map override → 0.
+• DEMON HUNTER [E00F], Food Cost [ufoo] — no map override → 0.
+• FOX DEMON FORM LV1 [E00J], Food Cost [ufoo] — no map override → 0.
+• FOX DEMON FORM LV2 [E00K], Food Cost [ufoo] — no map override → 0.
+• FOX DEMON FORM LV3 [E00L], Food Cost [ufoo] — no map override → 0.
+• SHADOW [E00O], Food Cost [ufoo] — no map override → 0.
+• SHIP S DOCTOR [E00P], Food Cost [ufoo] — no map override → 0.
+• HEAVENLY DEATH HEALER [E00T], Food Cost [ufoo] — 5 → 0.
+• THE CRAZIEST CAT EVER [E00U], Food Cost [ufoo] — 5 → 0.
+• ANGEL OF DOOM [E00V], Food Cost [ufoo] — 5 → 0.
+• DRUNKEN TEMPLAR [E00Y], Food Cost [ufoo] — 5 → 0.
+• AKAMA [E00Z], Food Cost [ufoo] — no map override → 0.
+• THE GUARD [E010], Food Cost [ufoo] — no map override → 0.
+• RATLING GUNNER [E011], Food Cost [ufoo] — no map override → 0.
+• SHREDDER [E018], Food Cost [ufoo] — 5 → 0.
+• FALCON NOMUTE [E01G], Food Cost [ufoo] — no map override → 0.
+• Edmm [Edmm], Food Cost [ufoo] — no map override → 0.
+• PALADIN [H005], Food Cost [ufoo] — no map override → 0.
+• ARCHMAGE [H008], Food Cost [ufoo] — no map override → 0.
+• BLOOD MAGE [H009], Food Cost [ufoo] — no map override → 0.
+• MOUNTAIN KING [H00A], Food Cost [ufoo] — no map override → 0.
+• HALPMEH ETHEREAL FORM [H00E], Food Cost [ufoo] — no map override → 0.
+• HALPMEH [H00K], Food Cost [ufoo] — no map override → 0.
+• STRONGEST MAN EVER [H00T], Food Cost [ufoo] — 5 → 0.
+• DEATH SHEEP [H00U], Food Cost [ufoo] — no map override → 0.
+• CORRUPTOR [H015], Food Cost [ufoo] — no map override → 0.
+• WARRIOR MAGE [H01B], Food Cost [ufoo] — 5 → 0.
+• FOOTGIRL [H01F], Food Cost [ufoo] — no map override → 0.
+• HYDRALISK [H01H], Food Cost [ufoo] — 5 → 0.
+• JAINA [H01I], Food Cost [ufoo] — 5 → 0.
+• GHOSTLY ARCHMAGE [H01Q], Food Cost [ufoo] — no map override → 0.
+• DARK NECROMANCER [H01R], Food Cost [ufoo] — no map override → 0.
+• EXPOHATE [H01U], Food Cost [ufoo] — 5 → 0.
+• THRALL [H02C], Food Cost [ufoo] — no map override → 0.
+• RANGER [H02D], Food Cost [ufoo] — 5 → 0.
+• THE SUMMONER [H02E], Food Cost [ufoo] — 5 → 0.
+• PIRATE [H02G], Food Cost [ufoo] — no map override → 0.
+• YETI [H02I], Food Cost [ufoo] — no map override → 0.
+• PANDER PROSPERO [H02J], Food Cost [ufoo] — no map override → 0.
+• W A R L O C K [H02R], Food Cost [ufoo] — no map override → 0.
+• DA KILLA [H02W], Food Cost [ufoo] — no map override → 0.
+• TACTICIAN [H02Z], Food Cost [ufoo] — no map override → 0.
+• SOVIET SNIPER [H036], Food Cost [ufoo] — no map override → 0.
+• DRAGON TAMER [H03I], Food Cost [ufoo] — no map override → 0.
+• WOOJ [H03N], Food Cost [ufoo] — no map override → 0.
+• MAN S BEST FRIEND [H03Q], Food Cost [ufoo] — no map override → 0.
+• ARCHANGEL [H03U], Food Cost [ufoo] — no map override → 0.
+• GUARDIAN [H043], Food Cost [ufoo] — no map override → 0.
+• THOR [H048], Food Cost [ufoo] — no map override → 0.
+• CHIEFTAN S COMPANION [H04F], Food Cost [ufoo] — no map override → 0.
+• ZEUS [H04T], Food Cost [ufoo] — no map override → 0.
+• MEDIVH [H04U], Food Cost [ufoo] — no map override → 0.
+• DEADEYE [H04W], Food Cost [ufoo] — 5 → 0.
+• NERUBIAN QUEEN [H04X], Food Cost [ufoo] — 5 → 0.
+• CORRUPTOR NOMUTE [H05E], Food Cost [ufoo] — no map override → 0.
+• WITCH DOCTOR NOMUTE [H05N], Food Cost [ufoo] — no map override → 0.
+• Gragas [HGr1], Food Cost [ufoo] — no map override → 0.
+• Gul'dan [HOr1], Food Cost [ufoo] — no map override → 0.
+• Hpal [Hpal], Food Cost [ufoo] — no map override → 0.
+• SEA WITCH NAGA [N00C], Food Cost [ufoo] — no map override → 0.
+• BEASTMASTER [N00D], Food Cost [ufoo] — no map override → 0.
+• SYLVANUS [N00H], Food Cost [ufoo] — no map override → 0.
+• BREWMASTER [N00I], Food Cost [ufoo] — no map override → 0.
+• CATTLEBRUISER [N00N], Food Cost [ufoo] — no map override → 0.
+• AVALANCHE [N00O], Food Cost [ufoo] — no map override → 0.
+• PIT LORD [N00P], Food Cost [ufoo] — no map override → 0.
+• TINKER [N00Z], Food Cost [ufoo] — no map override → 0.
+• HATOUP [N015], Food Cost [ufoo] — no map override → 0.
+• ALCHEMIST [N01C], Food Cost [ufoo] — no map override → 0.
+• FIRELORD [N01D], Food Cost [ufoo] — no map override → 0.
+• ALCHEMIST MORPH LEVEL 4 [N01G], Food Cost [ufoo] — no map override → 0.
+• ALCHEMIST MORPH LEVEL 5 [N01H], Food Cost [ufoo] — no map override → 0.
+• ALCHEMIST MORPH LEVEL 6 [N01I], Food Cost [ufoo] — no map override → 0.
+• SHADOW SHIFTER [N01L], Food Cost [ufoo] — no map override → 0.
+• MAD WIZARD [N027], Food Cost [ufoo] — no map override → 0.
+• MYRMIDON WARRIOR [N02O], Food Cost [ufoo] — no map override → 0.
+• ARCHITECT [N035], Food Cost [ufoo] — no map override → 0.
+• WHEELCHAIR WARLOCK [N03B], Food Cost [ufoo] — no map override → 0.
+• THE NOOK [N03J], Food Cost [ufoo] — no map override → 0.
+• DARK RANGER BLACK ARROW [N05H], Food Cost [ufoo] — no map override → 0.
+• Naka [Naka], Food Cost [ufoo] — no map override → 0.
+• Nal2 [Nal2], Food Cost [ufoo] — no map override → 0.
+• Nal3 [Nal3], Food Cost [ufoo] — no map override → 0.
+• Nalc [Nalc], Food Cost [ufoo] — no map override → 0.
+• Nalm [Nalm], Food Cost [ufoo] — no map override → 0.
+• Nbrn [Nbrn], Food Cost [ufoo] — no map override → 0.
+• Nfir [Nfir], Food Cost [ufoo] — no map override → 0.
+• Nngs [Nngs], Food Cost [ufoo] — no map override → 0.
+• Npbm [Npbm], Food Cost [ufoo] — no map override → 0.
+• Nswt [Nswt], Food Cost [ufoo] — no map override → 0.
+• RAVAGE [O000], Food Cost [ufoo] — no map override → 0.
+• BLADEMASTER [O003], Food Cost [ufoo] — no map override → 0.
+• FAR SEER [O004], Food Cost [ufoo] — no map override → 0.
+• TAUREN CHIEFTAIN [O005], Food Cost [ufoo] — no map override → 0.
+• SHADOW HUNTER [O006], Food Cost [ufoo] — no map override → 0.
+• FOX [O008], Food Cost [ufoo] — no map override → 0.
+• DINO DIN [O00D], Food Cost [ufoo] — 5 → 0.
+• BLOODDANCER [O00G], Food Cost [ufoo] — no map override → 0.
+• ELEMENTAL SPIRIT [O00I], Food Cost [ufoo] — no map override → 0.
+• LAWYER [O00O], Food Cost [ufoo] — no map override → 0.
+• REPTILE [O00T], Food Cost [ufoo] — no map override → 0.
+• SHERE KHAN [O00X], Food Cost [ufoo] — no map override → 0.
+• DARK SORCERESS [O010], Food Cost [ufoo] — no map override → 0.
+• TROLL HERO [O016], Food Cost [ufoo] — no map override → 0.
+• MONKEY KING [O01B], Food Cost [ufoo] — no map override → 0.
+• SEA GIANT [O01L], Food Cost [ufoo] — no map override → 0.
+• DEATH KNIGHT [U002], Food Cost [ufoo] — no map override → 0.
+• LICH [U003], Food Cost [ufoo] — no map override → 0.
+• DREAD LORD [U004], Food Cost [ufoo] — no map override → 0.
+• CRYPT LORD [U005], Food Cost [ufoo] — no map override → 0.
+• SANTA [U00F], Food Cost [ufoo] — no map override → 0.
+• REAPER [U00R], Food Cost [ufoo] — no map override → 0.
+• ELINTIAN TIER 3 [e00G], Normal [uabi] — (empty) → AXT4.
+• ELINTIAN TIER 3 [e00G], Gold Cost [ugol] — 2250 → 2500.
+• e013 [e013], Normal [uabi] — (empty) → AXT4.
+• eXMg [eXMg], object parent — no map override → emtg.
+• eXMg [eXMg], Attack 1 - Damage Base [ua1b] — no map override → 51.
+• eXMg [eXMg], Attack 1 - Cooldown Time [ua1c] — no map override → 1.5.
+• eXMg [eXMg], Attack 1 - Damage Number of Dice [ua1d] — no map override → 2.
+• eXMg [eXMg], Attack 1 - Range [ua1r] — no map override → 140.
+• eXMg [eXMg], Attack 1 - Damage Sides per Die [ua1s] — no map override → 7.
+• eXMg [eXMg], Attack 1 - Attack Type [ua1t] — no map override → normal.
+• eXMg [eXMg], Attack 1 - Weapon Type [ua1w] — no map override → normal.
+• eXMg [eXMg], Normal [uabi] — no map override → Atau,AXMh,AXMr,AXMm.
+• eXMg [eXMg], Attacks Enabled [uaen] — no map override → 1.
+• eXMg [eXMg], Defense Base [udef] — no map override → 0.
+• eXMg [eXMg], Defense Type [udty] — no map override → medium.
+• eXMg [eXMg], Food Cost [ufoo] — no map override → 0.
+• eXMg [eXMg], Hit Points Maximum (Base) [uhpm] — no map override → 2000.
+• eXMg [eXMg], Speed Base [umvs] — no map override → 270.
+• eXMg [eXMg], Upgrades Used [upgr] — no map override → Rhme,Rhar,RXMg.
+• eXMg [eXMg], Requirements [ureq] — no map override → (empty).
+• NIGHT ELF TIER 1 [h002], Gold Cost [ugol] — 500 → 800.
+• ORC TIER 3 [h003], Gold Cost [ugol] — 2250 → 2500.
+• ORC TIER 2 [h00C], Normal [uabi] — (empty) → AXT3.
+• Orc Tier 1 [h00H], Gold Cost [ugol] — 500 → 800.
+• UNDEAD TIER 3 [h00I], Gold Cost [ugol] — 2250 → 2500.
+• NIGHT ELF TIER 3 [h00J], Gold Cost [ugol] — 2250 → 2500.
+• NIGHT ELF TIER 4 [h00L], Normal [uabi] — (empty) → AXT1.
+• NIGHT ELF TIER 4 [h00L], Gold Cost [ugol] — 3500 → 4000.
+• ORC TIER 4 [h00M], Gold Cost [ugol] — 3500 → 4000.
+• UNDEAD TIER 4 [h00N], Gold Cost [ugol] — 3500 → 4000.
+• HUMAN TIER 5 [h00O], Gold Cost [ugol] — 12500 → 13500.
+• HUMAN TIER 3 [h00V], Gold Cost [ugol] — 2250 → 2500.
+• HUMAN TIER 1 [h00W], Gold Cost [ugol] — 500 → 800.
+• NIGHT ELF TIER 5 [h00X], Gold Cost [ugol] — 12500 → 13500.
+• Undead Tier 1 [h00Z], Normal [uabi] — (empty) → AXT0.
+• Undead Tier 1 [h00Z], Gold Cost [ugol] — 500 → 800.
+• ORC TIER 5 [h011], Gold Cost [ugol] — 12500 → 13500.
+• UNDEAD TIER 5 [h012], Gold Cost [ugol] — 12500 → 13500.
+• HUMAN TIER 4 [h013], Normal [uabi] — (empty) → AXT2.
+• HUMAN TIER 4 [h013], Gold Cost [ugol] — 3500 → 4000.
+• ELINTIAN TIER 4 [h016], Gold Cost [ugol] — 3500 → 4000.
+• ELINTIAN TIER 5 [h017], Gold Cost [ugol] — 12500 → 13500.
+• h024 [h024], Normal [uabi] — (empty) → AXT3.
+• h02K [h02K], Normal [uabi] — (empty) → AXT1.
+• Undead Tier 1 [h02O], Normal [uabi] — (empty) → AXT0.
+• h041 [h041], Normal [uabi] — (empty) → AXT2.
+• h060 [h060], Speed Base [umvs] — 310 → 320.
+• hXMr [hXMr], object parent — no map override → hrif.
+• hXMr [hXMr], Attack 1 - Damage Base [ua1b] — no map override → 39.
+• hXMr [hXMr], Attack 1 - Cooldown Time [ua1c] — no map override → 1.25.
+• hXMr [hXMr], Attack 1 - Damage Number of Dice [ua1d] — no map override → 3.
+• hXMr [hXMr], Attack 1 - Range [ua1r] — no map override → 750.
+• hXMr [hXMr], Attack 1 - Damage Sides per Die [ua1s] — no map override → 3.
+• hXMr [hXMr], Attack 1 - Attack Type [ua1t] — no map override → normal.
+• hXMr [hXMr], Attack 1 - Weapon Type [ua1w] — no map override → instant.
+• hXMr [hXMr], Normal [uabi] — no map override → A071,A0A2,AXSt.
+• hXMr [hXMr], Acquisition Range [uacq] — no map override → 800.
+• hXMr [hXMr], Gold Bounty Awarded - Base [ubba] — no map override → 37.
+• hXMr [hXMr], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 1.
+• hXMr [hXMr], Build Time [ubld] — no map override → 28.
+• hXMr [hXMr], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.40000001.
+• hXMr [hXMr], Gold Bounty Awarded - Sides per Die [ubsi] — no map override → 2.
+• hXMr [hXMr], Collision Size [ucol] — no map override → 31.
+• hXMr [hXMr], Attack 1 - Animation Damage Point [udp1] — no map override → 0.15000001.
+• hXMr [hXMr], Defense Type [udty] — no map override → medium.
+• hXMr [hXMr], Food Cost [ufoo] — no map override → 0.
+• hXMr [hXMr], Formation Rank [ufor] — no map override → 0.
+• hXMr [hXMr], Gold Cost [ugol] — no map override → 170.
+• hXMr [hXMr], Hit Points Maximum (Base) [uhpm] — no map override → 600.
+• hXMr [hXMr], Hit Points Regeneration Type [uhrt] — no map override → day.
+• hXMr [hXMr], Lumber Bounty Awarded - Sides per Die [ulbs] — no map override → 100.
+• hXMr [hXMr], Level [ulev] — no map override → 2.
+• hXMr [hXMr], Lumber Cost [ulum] — no map override → 0.
+• hXMr [hXMr], Turn Rate [umvr] — no map override → 0.69999999.
+• hXMr [hXMr], Speed Base [umvs] — no map override → 340.
+• hXMr [hXMr], Upgrades Used [upgr] — no map override → Rhme,Rhar,Rhan.
+• hXMr [hXMr], Requirements [ureq] — no map override → (empty).
+• FOOTMAN [hfoo], Speed Base [umvs] — 310 → 320.
+• MILITIA [hmil], Attack 1 - Cooldown Time [ua1c] — 1.2222222 → 1.1.
+• BURNING ARCHER UD TIER 1 [nskf], Attack 1 - Damage Base [ua1b] — no map override → 28.
+• BURNING ARCHER UD TIER 1 [nskf], Hit Points Maximum (Base) [uhpm] — no map override → 540.
+• BURNING ARCHER UD TIER 1 [nskf], Mana Initial Amount [umpi] — 150 → 125.
+• BURNING ARCHER UD TIER 1 [nskf], Mana Maximum [umpm] — 150 → 125.
+• oXKd [oXKd], object parent — no map override → okod.
+• oXKd [oXKd], Attack 1 - Damage Base [ua1b] — no map override → 34.
+• oXKd [oXKd], Attack 1 - Cooldown Time [ua1c] — no map override → 1.2000001.
+• oXKd [oXKd], Attack 1 - Damage Number of Dice [ua1d] — no map override → 1.
+• oXKd [oXKd], Attack 1 - Range [ua1r] — no map override → 475.
+• oXKd [oXKd], Attack 1 - Damage Sides per Die [ua1s] — no map override → 2.
+• oXKd [oXKd], Attack 1 - Attack Type [ua1t] — no map override → normal.
+• oXKd [oXKd], Attack 1 - Projectile Speed [ua1z] — no map override → 1400.
+• oXKd [oXKd], Normal [uabi] — no map override → AKfz,A097,A071,A0A2.
+• oXKd [oXKd], Acquisition Range [uacq] — no map override → 475.
+• oXKd [oXKd], Attacks Enabled [uaen] — no map override → 1.
+• oXKd [oXKd], Gold Bounty Awarded - Base [ubba] — no map override → 43.
+• oXKd [oXKd], Gold Bounty Awarded - Number of Dice [ubdi] — no map override → 1.
+• oXKd [oXKd], Attack 1 - Animation Backswing Point [ubs1] — no map override → 0.30000001.
+• oXKd [oXKd], Animation - Cast Backswing [ucbs] — no map override → 0.40000001.
+• oXKd [oXKd], Collision Size [ucol] — no map override → 30.
+• oXKd [oXKd], Defense Base [udef] — no map override → 1.
+• oXKd [oXKd], Attack 1 - Animation Damage Point [udp1] — no map override → 0.30000001.
+• oXKd [oXKd], Defense Type [udty] — no map override → large.
+• oXKd [oXKd], Food Cost [ufoo] — no map override → 0.
+• oXKd [oXKd], Gold Cost [ugol] — no map override → 250.
+• oXKd [oXKd], Repair Gold Cost [ugor] — no map override → 0.
+• oXKd [oXKd], Hit Points Maximum (Base) [uhpm] — no map override → 775.
+• oXKd [oXKd], Hit Points Regeneration Rate [uhpr] — no map override → 2.
+• oXKd [oXKd], Lumber Bounty Awarded - Sides per Die [ulbs] — no map override → 230.
+• oXKd [oXKd], Level [ulev] — no map override → 3.
+• oXKd [oXKd], Mana Initial Amount [umpi] — no map override → 50.
+• oXKd [oXKd], Mana Maximum [umpm] — no map override → 75.
+• oXKd [oXKd], Mana Regeneration [umpr] — no map override → 0.5.
+• oXKd [oXKd], Turn Rate [umvr] — no map override → 0.69999999.
+• oXKd [oXKd], Speed Base [umvs] — no map override → 340.
+• oXKd [oXKd], Upgrades Used [upgr] — no map override → Rhme,Rhar,Robs.
+• oXKd [oXKd], Priority [upri] — no map override → 3.
+• oXKd [oXKd], Animation - Run Speed [urun] — no map override → 250.
+• oXKd [oXKd], Animation - Walk Speed [uwal] — no map override → 160.
+• GRUNT [ogru], Attack 1 - Damage Base [ua1b] — 27 → 30.
+• GRUNT [ogru], Attack 1 - Cooldown Time [ua1c] — 1.2 → 1.1.
+• GRUNT [ogru], Attack 1 - Range [ua1r] — 0 → 115.
+• GRUNT [ogru], Defense Base [udef] — 3 → 2.
+• GRUNT [ogru], Hit Points Maximum (Base) [uhpm] — 900 → 1000.
+• GRUNT [ogru], Speed Base [umvs] — 330 → 345.
+• ELINTIAN TIER 1 [u00B], Gold Cost [ugol] — 500 → 800.
+• GHOUL [ugho], Attack 1 - Damage Base [ua1b] — 16 → 18.
+• GHOUL [ugho], Attack 1 - Cooldown Time [ua1c] — 1.0476191 → 0.89999998.
+• GHOUL [ugho], Attack 1 - Range [ua1r] — 0 → 125.
+• GHOUL [ugho], Attack 2 - Damage Base [ua2b] — 6 → 10.
+• GHOUL [ugho], Attack 2 - Cooldown Time [ua2c] — 0.95238096 → 0.81999999.
+• GHOUL [ugho], Attack 2 - Damage Number of Dice [ua2d] — 2 → 1.
+• GHOUL [ugho], Attack 2 - Range [ua2r] — no map override → 125.
+• GHOUL [ugho], Attack 2 - Damage Sides per Die [ua2s] — 3 → 2.
+• GHOUL [ugho], Speed Base [umvs] — 360 → 370.

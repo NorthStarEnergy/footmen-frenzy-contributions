@@ -1,0 +1,6 @@
+PR #14 · Heroes and spells
+799X | appearance and tooltip data | unit
+
+• oh75 [oh75], Normal Skin [uabs] — no map override → Ah75.
+• oh76 [oh76], object parent — no map override → ohwd.
+• oh76 [oh76], Normal Skin [uabs] — no map override → Ah76.

@@ -1,0 +1,40 @@
+PR #15 · Army, bounties and Public XP
+799X | appearance and tooltip data | unit
+
+• Elintian Tier 3 [e00G], Tooltip - Extended [utub] — Spawned Unit: Warlock ↵ Range: 650 ↵ Damage Type: Normal  ↵ Armor Type: Medium (15% Magic Resistance) ↵ Health: 575 ↵ Spawn Interval: 6.25s ↵ Abilities: Unholy Frenzy ↵ Racial Upgrade: Berserker Strength (+HP & Damage) ↵  → Produces Warlock. Use the production switch on this building to produce Kodo Beast instead. Both use the same 60-troop cap..
+• Elintian Tier 3 [e013], Tooltip - Extended [utub] — Spawned Unit: Warlock ↵ Range: 650 ↵ Damage Type: Normal  ↵ Armor Type: Medium (15% Magic Resistance) ↵ Health: 575 ↵ Spawn Interval: 6.25s ↵ Abilities: Unholy Frenzy ↵ Racial Upgrade: Berserker Strength (+HP & Damage) ↵  → Produces Warlock. Use the production switch on this building to produce Kodo Beast instead. Both use the same 60-troop cap..
+• Mountain Giant [eXMg], object parent — no map override → emtg.
+• Mountain Giant [eXMg], Caster Upgrade Art [ucua] — no map override → ReplaceableTextures\CommandButtons\BTNHardenedSkin.blp.
+• Mountain Giant [eXMg], Caster Upgrade Names [ucun] — no map override → Stone Skin 0/6,Stone Skin 1/6,Stone Skin 2/6,Stone Skin 3/6,Stone Skin 4/6,Stone Skin 5/6,Stone Skin 6/6.
+• Mountain Giant [eXMg], Caster Upgrade Tips [ucut] — no map override → Blocks 8 damage per attack (minimum 3 damage taken). 0% bonus magic resistance.,Blocks 10 damage per attack (minimum 3 damage taken). 5% bonus magic resistance.,Blocks 12 damage per attack (minimum 3 damage taken). 10% bonus magic resistance.,Blocks 14 damage per attack (minimum 3 damage taken). 15% bonus magic resistance.,Blocks 16 damage per attack (minimum 3 damage taken). 20% bonus magic resistance.,Blocks 18 damage per attack (minimum 3 damage taken). 25% bonus magic resistance.,Blocks 20 damage per attack (minimum 3 damage taken). 30% bonus magic resistance..
+• Mountain Giant [eXMg], Name [unam] — no map override → Mountain Giant.
+• Mountain Giant [eXMg], Tooltip - Basic [utip] — no map override → Mountain Giant.
+• Mountain Giant [eXMg], Tooltip - Extended [utub] — no map override → 2000 HP. Medium armor. Normal melee attack. Taunt, Hardened Skin and Resistant Skin. Night Elf research improves Stone Skin..
+• Orc Tier 2 [h00C], Tooltip - Extended [utub] — Spawned Units: Berserker ↵ Range: 660 ↵ Damage Type: Piercing ↵ Armor Type: Medium  ↵ Health: 660 ↵ Spawn Interval: 6s ↵ Abilities: Berserk, Troll Regeneration → Produces Berserker. Use the production switch on this building to produce Grunt instead. Both use the same 60-troop cap..
+• Night Elf Tier 2 [h00D], Tooltip - Extended [utub] — Spawned Unit: Huntress ↵ Range: 550 ↵ Damage Type: Normal ↵ Armor Type: Medium  ↵ Health: 670 ↵ Spawn Interval: 6.5s ↵ Abilities: Phase Shift, 10% MR → Produces Huntresses..
+• Orc Tier 1 [h00H], Tooltip - Extended [utub] — Spawns Grunt units. 800 HP; 2 heavy armor. Evasion and Charge. → Produces Headhunters. Ranged Orc infantry..
+• Night Elf Tier 4 [h00L], Tooltip - Extended [utub] — Spawned Unit: Dryad ↵ Range: 550 ↵ Damage Type: Normal ↵ Armor Type: Medium (15% Magic Resistance) ↵ Health: 900 ↵ Spawn Interval: 6.5s ↵ Racial Upgrade: Improved Range (+Attack Range) ↵ Abilities: Phase Shift, Poison Attack, 15% MR → Produces Dryads. Switch this building to Mountain Giants for one Giant every 15 seconds..
+• Undead Tier 1 [h00Z], Tooltip - Extended [utub] — Spawns Ghoul units. 675 HP; 1 heavy armor. Cleaving Attack, Evasion and Charge. → Produces Ghoul. Use the production switch on this building to produce Burning Archer instead. Both use the same 60-troop cap..
+• Human Tier 4 [h013], Tooltip - Extended [utub] — Spawned Units: Knight ↵ Range: Melee ↵ Damage Type: Normal  ↵ Armor Type: Heavy (15% Magic Resistance) ↵ Health: 1350 ↵ Spawn Interval: 6.5s  ↵ Spawn Racial Update: Animal War Training (+HP & +Attack Speed) ↵ Abilities: Charge, Bash(15%), Evasion(10%), and Sundering Blades → Produces Knight. Use the production switch on this building to produce Marine instead. Both use the same 60-troop cap..
+• Orc Tier 1 [h023], Tooltip - Extended [utub] — Spawns Grunt units. 800 HP; 2 heavy armor. Evasion and Charge. → Produces Headhunters. Ranged Orc infantry..
+• Orc Tier 2 [h024], Tooltip - Extended [utub] — Spawned Units: Berserker ↵ Range: 660 ↵ Damage Type: Piercing ↵ Armor Type: Medium  ↵ Health: 660 ↵ Spawn Interval: 6s ↵ Abilities: Berserk, Troll Regeneration → Produces Berserker. Use the production switch on this building to produce Grunt instead. Both use the same 60-troop cap..
+• Night Elf Tier 2 [h027], Tooltip - Extended [utub] — Spawned Unit: Huntress ↵ Range: 550 ↵ Damage Type: Normal ↵ Armor Type: Medium  ↵ Health: 670 ↵ Spawn Interval: 6.5s ↵ Abilities: Phase Shift, 10% MR → Produces Huntresses..
+• Night Elf Tier 4 [h02K], Tooltip - Extended [utub] — Spawned Unit: Dryad ↵ Range: 550 ↵ Damage Type: Normal ↵ Armor Type: Medium (15% Magic Resistance) ↵ Health: 900 ↵ Spawn Interval: 6.5s ↵ Racial Upgrade: Improved Range (+Attack Range) ↵ Abilities: Phase Shift, Poison Attack, 15% MR → Produces Dryads. Switch this building to Mountain Giants for one Giant every 15 seconds..
+• Undead Tier 1 [h02O], Tooltip - Extended [utub] — Spawns Ghoul units. 675 HP; 1 heavy armor. Cleaving Attack, Evasion and Charge. → Produces Ghoul. Use the production switch on this building to produce Burning Archer instead. Both use the same 60-troop cap..
+• Human Tier 4 [h041], Tooltip - Extended [utub] — Spawned Units: Knight ↵ Range: Melee ↵ Damage Type: Normal  ↵ Armor Type: Heavy (15% Magic Resistance) ↵ Health: 1350 ↵ Spawn Interval: 6.5s  ↵ Spawn Racial Update: Animal War Training (+HP & +Attack Speed) ↵ Abilities: Bash(15%), Evasion(10%), and Sundering Blades → Produces Knight. Use the production switch on this building to produce Marine instead. Both use the same 60-troop cap..
+• Marine [hXMr], object parent — no map override → hrif.
+• Marine [hXMr], Icon - Game Interface [uico] — no map override → ReplaceableTextures\CommandButtons\BTNSC2-Marine.blp.
+• Marine [hXMr], Model File [umdl] — no map override → war3mapImported\Marine-SC2.mdl.
+• Marine [hXMr], Name [unam] — no map override → Marine.
+• Marine [hXMr], Tooltip - Basic [utip] — no map override → Marine.
+• Marine [hXMr], Tooltip - Extended [utub] — no map override → 600 HP, 750 range. Stim activates on attack above 100 HP: costs 100 life, grants maximum movement and 50% attack speed for 10 seconds. 30-second cooldown..
+• Kodo Beast [oXKd], object parent — no map override → okod.
+• Kodo Beast [oXKd], Caster Upgrade Art [ucua] — no map override → ReplaceableTextures\CommandButtons\UPGBerserk.blp.
+• Kodo Beast [oXKd], Caster Upgrade Names [ucun] — no map override → Berserker ↵  Strength,Berserker ↵  Strength,Berserker ↵  Strength,Berserker ↵  Strength,Berserker ↵  Strength,Berserker ↵  Strength,Berserker ↵  Strength.
+• Kodo Beast [oXKd], Caster Upgrade Tips [ucut] — no map override → (empty).
+• Kodo Beast [oXKd], Icon - Game Interface [uico] — no map override → ReplaceableTextures\CommandButtons\BTNKotoBeast.blp.
+• Kodo Beast [oXKd], Name [unam] — no map override → Kodo Beast.
+• Kodo Beast [oXKd], Scaling Value [usca] — no map override → 0.68000001.
+• Kodo Beast [oXKd], Selection Scale [ussc] — no map override → 1.6.
+• Kodo Beast [oXKd], Tooltip - Basic [utip] — no map override → Kodo Beast.
+• Kodo Beast [oXKd], Tooltip - Extended [utub] — no map override → Ranged Elintian unit with Frenzy, Blink, and 15% spell resistance..

@@ -1,0 +1,11 @@
+PR #15 · Army, bounties and Public XP
+799X | game data | upgrade
+
+• RXMg [RXMg], Class [gcls] — no map override → caster.
+• RXMg [RXMg], Effect 1 [gef1] — no map override → _.
+• RXMg [RXMg], Effect 2 [gef2] — no map override → _.
+• RXMg [RXMg], Effect 3 [gef3] — no map override → _.
+• RXMg [RXMg], Effect 4 [gef4] — no map override → _.
+• RXMg [RXMg], Levels [glvl] — no map override → 6.
+• RXMg [RXMg], Race [grac] — no map override → nightelf.
+• RXMg [RXMg], object parent — no map override → Rers.
