@@ -9,7 +9,7 @@
 | 3 | [#14 Heroes and spells](https://github.com/CptBeefheart42/footmen-frenzy/pull/14) · [review only these changes](https://github.com/NorthStarEnergy/footmen-frenzy-contributions/compare/e62a0e8de66995a9e603173c4a6a8de4de9731c1...a4a937bfa3230a4857e08b4d52e0d725e3cadc2f) | Akama, Cat, per-caster Pounce, other hero and spell adjustments, Solo icons and regression tests. | `a4a937b` |
 | 4 | [#15 Army and Public XP](https://github.com/CptBeefheart42/footmen-frenzy/pull/15) · [review only these changes](https://github.com/NorthStarEnergy/footmen-frenzy-contributions/compare/a4a937bfa3230a4857e08b4d52e0d725e3cadc2f...e9ae3ede06069ff5312c44e138e9fb29430e0600) | Five alternate troops, army cap and one-hero safeguard, troop stats, gold bounties, reinforcements and Public XP. 799X only. | `e9ae3ed` |
 
-Skip #8 and #9. Wiki #10 is independent. The four-step rebase rehearsal matched the reviewed source tree after each step against league main `5aa4982`. Recheck on the actual forge head before merging. The two follow-ups were opened as drafts pending the forge check.
+Skip #8 and #9. Wiki #10 is independent. The four-step rebase rehearsal matched the reviewed source tree after each step against league main `5aa4982`. Recheck on the actual forge head before merging. All four PRs are open for human review. Maintainer edits are enabled. Auto-merge is off. The maintainer still needs a green forge check before merging.
 
 ## Review the numbers
 
