@@ -1,0 +1,61 @@
+**Tonight’s map changes | December 5–6**
+• For review in 799X and Solo. These are test changes. No league test map has been released.
+• NEW · Akama — Shadow Clone replaced by Veil of Silence. The field follows Akama for up to 15 seconds and ends early if he dies. Silence radius is 500/600/700 at ranks 1–3. Each pulse applies 1.10 seconds of silence.
+• NEW · The Craziest Cat Ever — Cleaving Attack replaced by Drunken Haze. At ranks 1–6, chance to miss is 10/20/30/40/50/60% and radius is 250/350/400/450/500/550.
+• FIX · Pounce — simultaneous casts keep their own damage. The three Pounce variants still deal 75/100/175. One caster can no longer overwrite the other caster’s damage.
+• Akama’s Veil costs 150 mana at every rank. Cooldown is 220/210/200 seconds. His Life Drain now awards its 20% bonus heal only for his own damaging pulse, including when two Akamas channel on the same target.
+• Witch Doctor — Forked Bolt and Phase Shift leave the kit. The league buttons are Serpent Ward (Z), Sentry Ward (X), Healing Ward (C) and Transmute (V).
+• Healing Ward — 50 HP and 500 healing radius. Healing per rank is 1/1.5/3/3.8/4.5/5% of max HP per second.
+• Sentry Ward — 50/100/125/175/200/250 HP, with 600 sight by day and night. Serpent Ward’s skin now uses the abilities actually assigned to the summoned ward.
+• 799X Shere-Khan — starting STR/AGI/INT 19/20/17 → 17/19/14. Growth per level 1.8/2.4/1.7 → 2.0/2.5/1.5.
+• Solo Keeper of the Grove — starting STR/AGI/INT 17/17/19 → 17/18/21. Growth per level 2.0/1.8/2.2 → 1.8/1.8/2.3.
+
+---
+
+**Spell damage and items | selected before-and-after values**
+• 799X Chain Lightning — damage per target at ranks 4–6 increased from 265/330/575 to 275/350/580.
+• Solo Chain Lightning — damage per target at ranks 4–6 increased from 265/330/565 to 275/350/580.
+• 799X and Solo Tiger Strike — damage multiplier at ranks 2–6 reduced from 3/4/5.5/6/6.5× to 2.5/3/4/5/6×.
+• Solo Breath of Fire [ANbf] — direct damage at ranks 1–6 increased from 65/125/170/200/250/550 to 85/135/190/250/325/570.
+• Solo Breath of Fire [ANbf] — damage per second at ranks 1–3 increased from 7/14/21 to 10/20/22.
+• Solo Breath of Fire [A0H4] — this separate spell version increased from 100/125/175 to 125/150/200 direct damage at ranks 1–3.
+• Solo Breath of Frost — direct damage at ranks 1–6 increased from 80/125/190/250/325/565 to 85/135/200/275/350/575.
+• 799X Ring of J33Bus — purchase cost increased from 30,000 to 50,000 gold.
+
+---
+
+**799X | five new army choices**
+• Ghoul ↔ Burning Archer — the new Archer has 540 HP, hits for 29–31, gives 24–26 gold and spawns every 6.25 seconds. Searing Arrows starts on autocast.
+• Dryad ↔ Mountain Giant — the new Giant has 2,000 HP, hits for 53–65, gives 69–73 gold and spawns every 12 seconds. Its defenses update on existing Giants when the owner researches the upgrade.
+• Knight ↔ Marine — the new Marine has 600 HP, hits for 42–48, gives 56–59 gold and spawns every 7 seconds.
+• Marine Stim — attacking an enemy can spend 100 HP for 10 seconds of +50% attack speed and 435 movement speed (normally 340). Stim can trigger again after 30 seconds.
+• Berserker ↔ Grunt — the alternate Grunt has 1,000 HP, hits for 31–34, gives 38–40 gold and spawns every 6 seconds.
+• Warlock ↔ Kodo Beast — the alternate Kodo has 775 HP, hits for 35–36, gives 50–52 gold and spawns every 6.75 seconds.
+• Each production switch locks that base’s switch for 60 seconds. Normal production remains selected until a player switches.
+• Normal army production caps at 60 counted troops per player. The food display tracks the army. Normal tavern purchases still allow only one hero, even while that hero is dead.
+
+---
+
+**799X | existing troops, Mass and Public XP**
+• Footman — gold per kill 20–21 → 26–27. Movement speed 310 → 320.
+• Knight — spawn interval 6.50 → 7.00 seconds. Dark Knight — gold per kill 97–107 → 104–114.
+• Night Elf Archer — gold per kill 36–38 → 35–37. Spawn interval 6.00 → 6.25 seconds.
+• Dryad — gold per kill 58–62 → 64–68. Spawn interval 6.50 → 7.00 seconds.
+• Raider — gold per kill 43–45 → 52–54. Spawn interval 6.25 → 6.75 seconds.
+• Public Mass — with 45 seconds left, each eligible active player gets up to five extra Footmen at their base, subject to the army cap.
+• Public XP — flagged first-wave side Ogres grant 7 extra base XP. The Footman adjustment subtracts 1 base XP per kill.
+• Public hero XP — when a hero reaches level 4 during Mass, heroes below 4 receive 200%. When a hero reaches level 6 during Mass, heroes below 5 receive 200%. Level 5 earns 150% before the first Colossal wave.
+• After the first Colossal wave, heroes below 7 receive 200%. At the level-13 milestone, heroes below 10 receive 200%. At the level-16 milestone, heroes below 13 receive 200%. The normal rate is 100%. The existing anti-cheat rate of 25% takes priority.
+
+---
+
+**799X | lobby, gold and items**
+• Recognized bot-hosted lobbies skip the dialogs and start Public Single Draft with endless Colossal waves and the standard gold delay.
+• Player-hosted lobbies choose Public, Pro or Private by dialog. Public goes directly to the hero-mode vote. Public Colossal waves are endless.
+• Pro — vote for 5 or 10 Colossal waves. A tied vote resolves to 10.
+• Private — the host chooses Off or 1–10 Colossal waves, then the game starts in Single Draft.
+• Public gold — allied transfers unlock at 3:50 from match start, matching 799WRC6. Pro and Private open at 0:00.
+• Optional hosting-bot rule — a recognized hosting bot can send -nopool before 3:50 to keep gold transfers closed for that Public match. The map receiver is implemented. The live fleet sender still needs verification.
+• Item handoffs remain open in every mode, including between heroes and packhorses. The bot’s gold lock does not bind items.
+• Review order — #6 Witch Doctor → #13 lobby and gold → #14 heroes and spells → #15 armies and Public XP. Skip the superseded #8 and #9.
+• The attached detailed list covers the other heroes, spells, troops, items and upgrades. FFA is labeled separately as local-only. The attached build history identifies intermediate experiments.

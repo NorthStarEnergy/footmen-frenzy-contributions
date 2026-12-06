@@ -1,25 +1,28 @@
-# Footmen Frenzy maintainer handoff
+# Footmen Frenzy · maintainer review for December 5–6
 
-## League maps
+**Merge queue: #6 → #13 → #14 → #15.** Use the league forge for each merge. This page and the original authoring branch are reference material. Neither needs to be merged.
 
-1. Review and land [Witch Doctor #6](https://github.com/CptBeefheart42/footmen-frenzy/pull/6) through the league forge. Its head is `562f788`. The [Serpent Ward follow-up](https://github.com/NorthStarEnergy/footmen-frenzy-contributions/pull/1) already merged into that branch.
-2. Review and land [gold timing and lobby choices #13](https://github.com/CptBeefheart42/footmen-frenzy/pull/13), head `46c5f3f`, on top of the updated main. This supersedes [#8](https://github.com/CptBeefheart42/footmen-frenzy/pull/8) and its stacked [#9](https://github.com/CptBeefheart42/footmen-frenzy/pull/9). Skip both. #11 and #12 are closed. The maintainer is already requested on #6 and #13.
-3. After integration, run the combined check on the actual release head. Verify the deployed parser interprets Colossal values as −1 for endless, 0 for Off and the positive wave cap otherwise. Check bot-hosted and human lobbies in Warcraft III, both gold settings, gear handoffs and Witch Doctor wards. Keep 1v1 and 9v3 separate this cycle.
+| Order | Review and approve | What changed | Published head |
+| --- | --- | --- | --- |
+| 1 | [#6 Witch Doctor](https://github.com/CptBeefheart42/footmen-frenzy/pull/6) | Ward kit, ward skin alignment and tests. The [Serpent Ward follow-up](https://github.com/NorthStarEnergy/footmen-frenzy-contributions/pull/1) is already included. | `562f788` |
+| 2 | [#13 Lobby modes and gold](https://github.com/CptBeefheart42/footmen-frenzy/pull/13) | Public gold unlocks after 230 seconds. Pro and Private open immediately. Only a recognized bot can keep Public gold closed. Heroes and packhorses can share items in every mode. | `46c5f3f` |
+| 3 | [#14 Heroes and spells](https://github.com/CptBeefheart42/footmen-frenzy/pull/14) · [review only these changes](https://github.com/NorthStarEnergy/footmen-frenzy-contributions/compare/e62a0e8de66995a9e603173c4a6a8de4de9731c1...a4a937bfa3230a4857e08b4d52e0d725e3cadc2f) | Akama, Cat, per-caster Pounce, other hero and spell adjustments, Solo icons and regression tests. | `a4a937b` |
+| 4 | [#15 Army and Public XP](https://github.com/CptBeefheart42/footmen-frenzy/pull/15) · [review only these changes](https://github.com/NorthStarEnergy/footmen-frenzy-contributions/compare/a4a937bfa3230a4857e08b4d52e0d725e3cadc2f...e9ae3ede06069ff5312c44e138e9fb29430e0600) | Five alternate troops, army cap and one-hero safeguard, troop stats, gold bounties, reinforcements and Public XP. 799X only. | `e9ae3ed` |
 
-**Release status:** hold. At the two reviewed heads, both maps built and passed JASS and archive verification. The combined run passed 335 gameplay simulation checks, 74 result-document checks and three Witch Doctor tests. Tool tests still fail on this local setup. The fleet sender, deployed parser and live match were not verified.
+Skip #8 and #9. Wiki #10 is independent. The four-step rebase rehearsal matched the reviewed source tree after each step against league main `5aa4982`. Recheck on the actual forge head before merging. The two follow-ups were opened as drafts pending the forge check.
 
-**Gold and items.** Standard Public gold unlocks at 3:50 (230 game seconds from match start). Pro and Private open at 0:00. A recognized hosting bot may send `-nopool` before the unlock to disable gold sharing for that Public match. All modes allow item handoffs, including packhorses. See the [bot receiver instructions](https://github.com/NorthStarEnergy/footmen-frenzy-contributions/blob/46c5f3fd76ed07bc142eea17da493217c4a3db2c/docs/799x-bot-pooling.md).
+## Review the numbers
 
-## Verified merge preview
+- [Discord posts by heroes, spells, units and items](discord/README.md) — map-specific old and new values.
+- [League editor changes by PR](discord/league-fields-by-pr.txt) — old and new values on the league baseline.
+- [Complete changelog and intermediate build history](discord/complete-review.zip) — downloadable archive.
+- [Original authoring inputs](https://github.com/NorthStarEnergy/Footmen-Frenzy/tree/dd6c9b7e9b1b3ca400f2062a0536dd3842743b5d/overnight-authoring) and [verified native map diffs](tonight-source/). Local-only FFA is recorded separately. Older experiments are not additional merge requests.
 
-Starting from league main 5aa4982, both PRs rebased in the order above without conflicts. The [combined source at e62a0e8](https://github.com/NorthStarEnergy/footmen-frenzy-contributions/tree/e62a0e8de66995a9e603173c4a6a8de4de9731c1) matches the complete Git tree used for the combined tests, 5214ef4. The preview is a reference for review. Keep the two original PRs as the merge targets.
+## Before a test map
 
-## Separate changes
+1. Seed the offline checker's cache in the **maintainer checkout**, including the [ten pinned assets](https://github.com/NorthStarEnergy/Footmen-Frenzy/blob/f37b7f659d540bd12da5601c82574f162b963e80/manifest.json). Four are needed for #14 and all ten for #15. From a checkout of the reviewed source, `python tools/cache_overnight_art.py` verifies each file under `.tools/blobs/`. Copy the verified blobs into the maintainer cache before `ff pr check`. No credential is needed to download these ten files. Mirror them to the normal league asset store before release.
+2. Follow the normal forge flow, one PR at a time. Fetch and review the indicated PR, run `ff pr check N`, and, once approved, use `ff pr land N` to open the forge PR. Fast-forward only after forge CI passes. Keep 799X and Solo separate this cycle.
+3. At #15 both maps built and passed JASS and packed-map verification. The combined run passed 343 gameplay checks and 74 result-format checks. The full Windows check still has the five tooling failures also seen on the baseline. #14 had 341 gameplay checks and 74 result-format checks pass.
+4. Verify both maps in Warcraft III. Check overlapping hero casts, ward buttons, army switching, the one-hero limit, gold timing and hero/packhorse item handoffs. Verify the real bot sender and the deployed results parser for endless, off and capped Colossals. Those live checks have not been performed.
 
-The [December 5–6 source review](tonight-source/README.md) contains the verified gameplay script patches and decoded object changes for the installed 799X, Solo and FFA maps. A maintainer can use these files to review the local work that extends beyond #6 and #13.
-
-[Wiki cleanup #10](https://github.com/CptBeefheart42/footmen-frenzy/pull/10) is an independent review. It changes the wiki export and does not gate the map cut.
-
-The [Discord changelog](Discord-changelog.md) and [itemized local comparisons](local-comparisons/) include the separate NorthStar test maps. Those local hero, troop, bounty and XP changes are **not all in #6 or #13**. The comparison files give the old and new values for reviewing any additional ports. The local Solo and FFA Hero Trigger Fixes builds are separate as well. No FFA binary or local 799X binary is part of the league PRs.
-
-This branch is documentation for review. It does not need to be merged into the game.
+No league map has been released by these changes.
