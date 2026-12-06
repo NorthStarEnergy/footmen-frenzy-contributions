@@ -1,5 +1,9 @@
 # Discord changelog · December 5–6
 
+**Latest balance revision** · [Itemized changelog and handoff](https://github.com/NorthStarEnergy/footmen-frenzy-contributions/blob/bb26d0cf11959eef5dbc22995cbc654197d40118/docs/shared-balance-review/README.md) · [Copy-ready Discord summary](https://github.com/NorthStarEnergy/footmen-frenzy-contributions/blob/bb26d0cf11959eef5dbc22995cbc654197d40118/docs/shared-balance-review/Discord%20summary.txt)
+
+The final stack uses the 799W War Stomps and troop rolls, keeps the Chain Lightning buff, and gives Solo the 799X hero kits and army choices. Earlier overnight numbers below are historical.
+
 [Five opening posts with the new features](opening-posts.txt)
 
 ## Copyable posts for 799X and Solo
