@@ -1,0 +1,5 @@
+["record","BkSv",null,[1,"BNsi","0100000000000000"]]
+["field",["BkSv","fnam",0,0,1],null,["Veil of Silence",3,"00000000"]]
+["field",["BkSv","ftat",0,0,1],null,["",3,"00000000"]]
+["field",["BkSv","ftip",0,0,1],null,["Silenced",3,"00000000"]]
+["field",["BkSv","fube",0,0,1],null,["Cannot cast spells and moves 25% slower.",3,"00000000"]]

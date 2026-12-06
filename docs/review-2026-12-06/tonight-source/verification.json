@@ -1,0 +1,82 @@
+{
+  "799X": {
+    "baseline_map": "799X PR5 Wheel Zoom.w3x",
+    "baseline_sha256": "40f72db3048c024513332f17bec6bffa6e107127b6d9569d3ac5ffc01b14141a",
+    "final_map": "799X RC6 Pooling.w3x",
+    "final_sha256": "1707d4198251301f6d7c3b2b170667f39fc137daf93f0138e0c27b89d4b28c14",
+    "text": {
+      "war3map.j": {
+        "baseline_lf_sha256": "380c9674fb460f395bb329c36e68eef94d3a951bee76f793cf09f7b2d188a908",
+        "final_lf_sha256": "5e935f0a50db9621c7d11ae00791431fe7826edbb6e9d3a07efc87afec9b0d06",
+        "patch_sha256": "d22ca58438f3f391827f9f68dcbfb03d6c6fc13c23a90b1e30cec590db76366b"
+      },
+      "war3map.wts": {
+        "baseline_lf_sha256": "96d6ba12ff9e809a0992b5fe0e149573b036a7ec1c8310722d765b716f89ab22",
+        "final_lf_sha256": "4dc80b5b693e813dc5e793a0026a83b82ae848a0c141681629e77fad81625702",
+        "patch_sha256": "69b70b1d0c56cc0f16b2533bac97d575a08871e95e3b0eae792a7ef2691cafab"
+      }
+    },
+    "object_rows": {
+      "war3map.w3a": 2284,
+      "war3mapSkin.w3a": 2290,
+      "war3map.w3u": 994,
+      "war3mapSkin.w3u": 203,
+      "war3map.w3h": 16,
+      "war3map.w3t": 1,
+      "war3map.w3q": 8
+    }
+  },
+  "Solo Foots": {
+    "baseline_map": "Solo Foots PR5 Wheel Zoom.w3x",
+    "baseline_sha256": "e28b3bb82b436b35dca28c9cc5b882a8f77e3f36cc976b93918348ef3ad73f2f",
+    "final_map": "Solo Foots Hero Trigger Fixes.w3x",
+    "final_sha256": "8a6f7509f5384eaf96a27449ae7ce5acb038f40806bb9921d685a2f007dbac48",
+    "text": {
+      "war3map.j": {
+        "baseline_lf_sha256": "af5ac7cdb815817f7c586fbc239f1ad9f2d2e698018a4a94afe9c0422f4cbfa9",
+        "final_lf_sha256": "c544a6359cb5f4c02401f1872aba4ce2b216193583111fc20b7ce13cc2c1c61c",
+        "patch_sha256": "722e055db941cf221e68a36f6278901ae669089dc1ed7e4279ed365555170a2f"
+      },
+      "war3map.wts": {
+        "baseline_lf_sha256": "29a9f368525ed6148a53cd413383dc81ea9b215ce268735a8eb917a58e3d6b4a",
+        "final_lf_sha256": "4b9030a1b150c5ebc6427bea45d8f8ea6fe820c55721efdcbada149e6b1a044e",
+        "patch_sha256": "e577957d5d77495a5562dd3d7186bf15c089ef178d6dabb847e66f0d8d8615f6"
+      }
+    },
+    "object_rows": {
+      "war3map.w3a": 4302,
+      "war3mapSkin.w3a": 3394,
+      "war3map.w3u": 1060,
+      "war3mapSkin.w3u": 301,
+      "war3map.w3h": 13,
+      "war3mapSkin.w3h": 9,
+      "war3map.w3t": 1
+    }
+  },
+  "FFA Foots": {
+    "baseline_map": "FFA Foots v110 Wheel Zoom.w3x",
+    "baseline_sha256": "eb6d33d873c8bebf7073a569e15a0398b691e8085c49f5b709a1637e1499f83f",
+    "final_map": "FFA Foots Hero Trigger Fixes.w3x",
+    "final_sha256": "7bfa52f15f9e45e30b09ffd1ff0450e26ee5f0a6622e5fa2788391a376350ff1",
+    "text": {
+      "war3map.j": {
+        "baseline_lf_sha256": "ee3fbd4080ebf3c2c81ac068fecb57abf004f208283e18406752cfdcb0f251fe",
+        "final_lf_sha256": "001c2e98c369b98b0f82fc0c5714e58e2e2dd3d46fff84c4607ef8589d7761a1",
+        "patch_sha256": "d0acaac2dceedfd342efaa7bdee524be75df6cfa50f433dbac91db8187f72d7d"
+      },
+      "war3map.wts": {
+        "baseline_lf_sha256": "3a1f549c412fb6402f9cf8e1d2f6894bfb6735ad34f441be06f478cc80655e9f",
+        "final_lf_sha256": "c029c28a8f3c3a823b76fd05a2eeb31a5695cbb056b0bc699dbd27a672b6b960",
+        "patch_sha256": "d5571c800126619e55510c23c871f9df0ca7ee408bd951b3ad874041163e726f"
+      }
+    },
+    "object_rows": {
+      "war3map.w3a": 2356,
+      "war3mapSkin.w3a": 2534,
+      "war3map.w3u": 590,
+      "war3mapSkin.w3u": 179,
+      "war3map.w3h": 5,
+      "war3map.w3t": 1
+    }
+  }
+}

@@ -16,6 +16,8 @@ Starting from league main 5aa4982, both PRs rebased in the order above without c
 
 ## Separate changes
 
+The [December 5–6 source review](tonight-source/README.md) contains the verified gameplay script patches and decoded object changes for the installed 799X, Solo and FFA maps. A maintainer can use these files to review the local work that extends beyond #6 and #13.
+
 [Wiki cleanup #10](https://github.com/CptBeefheart42/footmen-frenzy/pull/10) is an independent review. It changes the wiki export and does not gate the map cut.
 
 The [Discord changelog](Discord-changelog.md) and [itemized local comparisons](local-comparisons/) include the separate NorthStar test maps. Those local hero, troop, bounty and XP changes are **not all in #6 or #13**. The comparison files give the old and new values for reviewing any additional ports. The local Solo and FFA Hero Trigger Fixes builds are separate as well. No FFA binary or local 799X binary is part of the league PRs.
